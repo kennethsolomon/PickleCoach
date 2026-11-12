@@ -55,6 +55,7 @@ struct CoachView: View {
                     .padding()
                 }
                 .scrollDismissesKeyboard(.interactively)
+                .simultaneousGesture(TapGesture().onEnded { inputFocused = false })
                 .onChange(of: coach.messages.last?.text) {
                     if let last = coach.messages.last { proxy.scrollTo(last.id, anchor: .bottom) }
                 }
@@ -106,6 +107,7 @@ struct CoachView: View {
     private func send() {
         let question = draft
         draft = ""
+        inputFocused = false
         Task { await appState.coach.send(question) }
     }
 
