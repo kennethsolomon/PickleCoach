@@ -7,6 +7,7 @@ final class AppState {
     let content: AppContent
     let coach: CoachModel
     let ruleIndex: KnowledgeBase
+    let narrator = AudioNarrator()
 
     init(content: AppContent) {
         self.content = content

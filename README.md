@@ -43,6 +43,14 @@
 
 Each animation has play/pause, a scrubber and ½× speed. It starts paused when Reduce Motion is on.
 
+Every drill has a **Position & form** section: a setup animation showing where players stand and what to do, plus the matching technique animations.
+
+### Narration (MP3)
+
+- **Narrated animations:** tap the speaker button on any animation to hear it explained. The animation is time-mapped to the voice-over. It slows down slightly, or holds on the key moment, until each explanation finishes, so speech and visuals stay in sync.
+- **Listen to rules and lessons:** every rule topic and lesson has a **Listen** button. It plays an audio walkthrough and highlights each point on screen as it's spoken.
+- Only one narration plays at a time, and it keeps playing when the silent switch is on.
+
 ## Requirements
 
 - Xcode 26+
@@ -99,6 +107,11 @@ xcodebuild -project PickleCoach.xcodeproj -scheme PickleCoach \
 
 - **Edit content:** change the JSON in `PickleCoach/Resources/Content/`. The content tests check that every reference resolves (diagrams, drills, levels, quiz answers).
 - **Add an animation:** add a `Diagram` to `DiagramLibrary.swift`, then reference its `id` from a lesson's `diagrams` or a rule's `diagram`.
+- **Regenerate narration** after changing captions, rules or lessons (a test fails if the audio is out of date). This needs macOS `say` and `ffmpeg`. Clips are cached in `build/narration-cache`, so re-runs are fast.
+  ```sh
+  python3 scripts/generate_narration.py --voice "Ava (Premium)"
+  ```
+  Premium voices are free: System Settings > Accessibility > Spoken Content > System Voice > Manage Voices.
 - **Change the logo:** edit `docs/logo-mark.svg`, then regenerate the icon:
   ```sh
   rsvg-convert -w 1024 -h 1024 docs/logo-mark.svg \

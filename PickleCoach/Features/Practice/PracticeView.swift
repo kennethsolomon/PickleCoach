@@ -95,6 +95,13 @@ struct DrillDetailView: View {
                 .font(.footnote)
                 .foregroundStyle(.secondary)
 
+                if !drill.diagrams.isEmpty {
+                    VStack(alignment: .leading, spacing: 14) {
+                        Label("Position & form", systemImage: "figure.pickleball").font(.headline)
+                        DiagramList(ids: drill.diagrams)
+                    }
+                }
+
                 DrillTimerPanel(model: timerModel)
 
                 VStack(alignment: .leading, spacing: 8) {

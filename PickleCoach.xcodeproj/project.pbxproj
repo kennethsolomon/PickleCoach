@@ -7,33 +7,128 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		00EA6CB46E82EF791C83AAC6 /* rule-side-out-scoring.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 95E2E5F5C2805AF8DD213DF2 /* rule-side-out-scoring.mp3 */; };
+		033535865589FBAA7BD54E7D /* lesson-speed-ups.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3E674FBF289C1FF7838F7662 /* lesson-speed-ups.mp3 */; };
 		0521FB7D2B65CB0B5748D7A9 /* DiagramRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6121F36DD8DA4EC5C3262089 /* DiagramRenderer.swift */; };
+		054BA6235CB249FEDCF83E6B /* rule-paddle-rules.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5DAA2A11040B0D325986BD75 /* rule-paddle-rules.mp3 */; };
 		0569ADA4FC7ECFC40D050643 /* ScoreEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CD2E9E54D09B163AB76798A /* ScoreEngine.swift */; };
+		088BBE3A053D497512210963 /* diagram-drill-wall-rally.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = DCD01C1AE33EAA09A2F93457 /* diagram-drill-wall-rally.mp3 */; };
 		08AC6946AC33F025B50EBBF4 /* DiagramLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BAFC38EA8FEF567E2D7DF40 /* DiagramLibrary.swift */; };
+		08BCCFE341E63605DD7C2F81 /* diagram-volley-punch.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = C1C3E50F80879FAF53B68A81 /* diagram-volley-punch.mp3 */; };
+		08F6EC7CF484EE1E95E8B121 /* diagram-court-overview.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 15C90CAFD34170BA0172143C /* diagram-court-overview.mp3 */; };
+		0E3E51FC9E612F1142AF9CE6 /* rule-doubles-rotation.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 1A52065EA2ED94A32433C088 /* rule-doubles-rotation.mp3 */; };
+		0F426B83FB7E2F19B0121E34 /* lesson-stacking.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 075EACD93915E7DF9846D309 /* lesson-stacking.mp3 */; };
 		10EACEA8870B44A389F306C6 /* ScoreEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1284FC49225C1140E3490059 /* ScoreEngineTests.swift */; };
+		118FF4ADB2974BB59EE62518 /* diagram-return-and-approach.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = DBF20A1B2CEF817F49A295B2 /* diagram-return-and-approach.mp3 */; };
+		12F71B2529CE54EDD14B5EFA /* lesson-third-shot-drop.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = E486AC8C8D4EB0980408BEA1 /* lesson-third-shot-drop.mp3 */; };
 		169D0D1FFDCB6CF4966E54A2 /* DiagramModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78ED2AF92D93FCB898129D66 /* DiagramModel.swift */; };
+		1AE1B6999DD85C8831737745 /* lesson-reset.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 8B3BCED0C759A4A3219B376F /* lesson-reset.mp3 */; };
+		1DBD4E62D1F704C0F3B98116 /* rule-etiquette.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = E0D4C08582DDCF2829AA0FA9 /* rule-etiquette.mp3 */; };
+		1E16975A11B46B2C00476AD2 /* diagram-drill-volley-hands.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 73069813ED83164C8E3E724B /* diagram-drill-volley-hands.mp3 */; };
 		1EE4DFD0C9E05EB07E833010 /* LearnView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0640CFC5A6C23DED4C1214 /* LearnView.swift */; };
 		23A93BF7C5F466A70403227B /* quiz.json in Resources */ = {isa = PBXBuildFile; fileRef = 6F9F88BFAADF0A1463C6FA35 /* quiz.json */; };
+		2684273789604A9EC4B8B36D /* diagram-groundstroke.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 0B3FF58C5FA24A2238DA16A8 /* diagram-groundstroke.mp3 */; };
+		2AEE7DCD90403D8B67B9D8D9 /* rule-player-and-net.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 641EFFEF8BA6F3BF7EE45545 /* rule-player-and-net.mp3 */; };
+		2BC7FB0157C968D0B7D79EE4 /* diagram-dink.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 1EF357197101DD810315DBB5 /* diagram-dink.mp3 */; };
+		2D586BED61B665C8025419E3 /* diagram-third-shot-drop.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = ECAE252467E63184987CB7CE /* diagram-third-shot-drop.mp3 */; };
+		2E1D39D6F855B8B91DF86AA3 /* lesson-return.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A7C7A4C28C5618DF25EC426D /* lesson-return.mp3 */; };
 		30E214E4720A2DB9BCD01BE4 /* DrillTimerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56CF6BBF06C0BC1A158305BF /* DrillTimerModel.swift */; };
+		31D656167BE58DD381D0D160 /* diagram-drill-pressure-start.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 46FF29E728D27D37419171F8 /* diagram-drill-pressure-start.mp3 */; };
+		323444FFC43129A7C5C5ABCA /* lesson-get-to-line.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B01DC7FA63EA14BE0C24141 /* lesson-get-to-line.mp3 */; };
+		32B1688992369FC8E942B1C4 /* diagram-drill-skinny-singles.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4D7DBC57CAE3EB00AC7BABB2 /* diagram-drill-skinny-singles.mp3 */; };
+		32E11D8FB7920F970B867573 /* rule-kitchen-myths.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 40B715BC0D03434C95F69DE8 /* rule-kitchen-myths.mp3 */; };
+		33B9B9FCB895219CF5764615 /* lesson-grip.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A2E734FCD9070CCBEC90263C /* lesson-grip.mp3 */; };
 		34FC89F598A12EC470F0DBAD /* ScoreKeeperView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E83BA6202659898F7F4610D /* ScoreKeeperView.swift */; };
+		36CDE0812D170045517A1FD0 /* lesson-groundstrokes.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 52EC3CE72FACEC2ABA4FFE1B /* lesson-groundstrokes.mp3 */; };
+		396301CA563D0F3085B6381A /* rule-calling-score.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 7FE6C09E678E011BC120ACD2 /* rule-calling-score.mp3 */; };
+		3986983B639969D66DE069C1 /* rule-equipment.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3838A23C25A585564E6438BD /* rule-equipment.mp3 */; };
+		3A3CE90B057995C606D92A12 /* rule-serve-placement.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 1CDC966FF4914E657F493918 /* rule-serve-placement.mp3 */; };
+		3C1782FE267DF46158EDE1D9 /* rule-ball-and-net.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 9AEA6BEB200D22650E1BE5E6 /* rule-ball-and-net.mp3 */; };
 		3C902B53491BCA0641A7421B /* PickleCoachApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D274BD7C7BB5709DF88842 /* PickleCoachApp.swift */; };
+		3FBD73C5F164786F02FA8B24 /* rule-tournament-basics.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 6C9DE80C218E9ECD990303B0 /* rule-tournament-basics.mp3 */; };
+		40B0893AA988B97A6541CC6F /* diagram-kitchen-volley.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 8A4B588C96F86485B07D12EF /* diagram-kitchen-volley.mp3 */; };
+		4147EED51BD0B81A7A5EC3B6 /* diagram-transition-reset.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = AD6BFAC23068B14A7DDC68C8 /* diagram-transition-reset.mp3 */; };
+		43E2E25C2C86BF05439C0A2A /* diagram-stacking.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3F7C97B028EC1782749CAE9E /* diagram-stacking.mp3 */; };
 		477DF100718F90EA4F4B69A2 /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D26AABD5A066C9E95F64F4 /* QuizView.swift */; };
+		4ADB1911DA7019403AE5C351 /* diagram-erne.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = DB5E9D651D3141BE1E91F440 /* diagram-erne.mp3 */; };
+		4B53476FE1492384E2C94D88 /* diagram-drive.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = BDCA458216F4B16F84B1370C /* diagram-drive.mp3 */; };
 		51993A57328FF72397F837F4 /* drills.json in Resources */ = {isa = PBXBuildFile; fileRef = 527D6F4E41F5E393382BBE2D /* drills.json */; };
+		5655E583E3ACABFD46760D10 /* rule-kitchen-exit.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 1897E7A2B6C28F5F10AC6334 /* rule-kitchen-exit.mp3 */; };
 		5714AD64E4B05313EDAFF1AE /* ContentTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8F478C8B90F92CF4284F9C9 /* ContentTests.swift */; };
+		589DD00E0A0E14CEAE9E68CE /* diagram-drill-drop-ladder.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 0E71ECAEEEC0F5610FCBD163 /* diagram-drill-drop-ladder.mp3 */; };
 		59FDF108247D124525E06771 /* KnowledgeBaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E558AD66FBA6CAC1F65DC205 /* KnowledgeBaseTests.swift */; };
+		6007F94E63CB007B9BE655C0 /* diagram-serve-diagonal.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = E40149BC51519D15A332D8BA /* diagram-serve-diagonal.mp3 */; };
+		6172E09CEB8D741E084886B9 /* lesson-lob-overhead.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 788E125225E67825D470BABC /* lesson-lob-overhead.mp3 */; };
+		620B165C194CB93350F6C254 /* lesson-dink.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 19F123CFD46D7FB1A0AFFE2C /* lesson-dink.mp3 */; };
+		6462B7B9386166BFD5A57862 /* diagram-split-step.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 191FE01D0DFCA6EC3D1D6039 /* diagram-split-step.mp3 */; };
+		64941194B669C2AE7FB140B4 /* rule-hinders.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 716B3B35C8929FDC6219A757 /* rule-hinders.mp3 */; };
+		66D0925F55E41925BA7B3C96 /* diagram-partner-shift.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = D7786499489F4A1D74F3CB12 /* diagram-partner-shift.mp3 */; };
 		67D1679CF75D4A7464EC1096 /* Poses.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44A831D83A96173F6A9EBC2A /* Poses.swift */; };
+		6A8E06B64D22E493899D25D6 /* rule-line-call-ethics.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = D52513885A1DF66F49130902 /* rule-line-call-ethics.mp3 */; };
+		6C39F62F8F105394E54D70E0 /* diagram-drill-coop-rally.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 69608B4A934B9B9F31CD3247 /* diagram-drill-coop-rally.mp3 */; };
+		6D44FB09C834CEFDC45E0A56 /* lesson-serve.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 6BF8D22CD9B4E63C95E348CC /* lesson-serve.mp3 */; };
+		70872E4D177DEF9E9299A7FE /* rule-mini-singles.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 068B38DEE4CA78962E90779E /* rule-mini-singles.mp3 */; };
+		721FF8834A2FCA48EAEE0510 /* rule-ball-hits-player.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 857C96AA2331ECDCE72CDF3F /* rule-ball-hits-player.mp3 */; };
 		73718478C71AEE2C25D41BE1 /* RulesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D094A6E01233E8F8BA9E54DE /* RulesView.swift */; };
+		755F2C20A12D5D1345815DBE /* rule-game-overview.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 2D8D50ADBF9D3150D0A25C1E /* rule-game-overview.mp3 */; };
+		788167D277EE13AE1293EA65 /* lesson-poaching.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F1DC2A60172510EADBB5591E /* lesson-poaching.mp3 */; };
+		799FDC09BA2401A9770C2055 /* diagram-doubles-rotation.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F9EB6309F63D5112232FE183 /* diagram-doubles-rotation.mp3 */; };
+		7CF4BA510E812C4E2E6CF6BE /* lesson-lateral-movement.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 07AD7ABE5D46AEFD81DDE248 /* lesson-lateral-movement.mp3 */; };
+		8066B11346F90F84CEB99738 /* lesson-partner-positioning.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = E5DE15FDCE599918A7F60EDC /* lesson-partner-positioning.mp3 */; };
+		831440D07D285FBCB40CD626 /* lesson-volley.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 7897B6FBFE8FDC25FF9F1390 /* lesson-volley.mp3 */; };
 		8450103514A2618A19442309 /* KnowledgeBase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88CC7B43B631153847678505 /* KnowledgeBase.swift */; };
 		84E3C92A63CAB43343E88DB8 /* CoachView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5589B6F8B6D7B11DB48D1DA4 /* CoachView.swift */; };
+		881B5B448066A174751DCE6D /* AudioNarrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EDB41E632BD96124CFF03 /* AudioNarrator.swift */; };
+		8850FD67FC4FAA20BE84F576 /* lesson-atp.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A91A1E434FAA625BC9E88535 /* lesson-atp.mp3 */; };
 		8AC7DC442223564A7E467D45 /* lessons.json in Resources */ = {isa = PBXBuildFile; fileRef = 61FAC0A43EF049938F31E0A7 /* lessons.json */; };
 		8BABA90D2C5537867D873539 /* CoachModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F1CDD86B8E550709DDF00BB /* CoachModel.swift */; };
+		8C78AA7C5BAD73CD106C3A2A /* diagram-drill-serve-targets.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = CEE202F2F423065F888FE65E /* diagram-drill-serve-targets.mp3 */; };
+		90AD27F4CB381976BCA50658 /* rule-court-dimensions.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 8C72959A7E20FE53F49092F7 /* rule-court-dimensions.mp3 */; };
+		929F00B44C89AAD5305317A8 /* rule-volley-serve.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 91A75A60764CF644821F94A0 /* rule-volley-serve.mp3 */; };
+		9692EEEB4744A79DF307BF5E /* diagram-two-bounce.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A2CAF26384EA6B60970D169 /* diagram-two-bounce.mp3 */; };
+		9B645C7979E6B57266BC44ED /* rule-kitchen-basics.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5D32736DAA92284F0A925EA1 /* rule-kitchen-basics.mp3 */; };
+		9B9A54F14CCC48516139AA30 /* rule-rally-scoring.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = AEEF8F9AF06DC49D3F755626 /* rule-rally-scoring.mp3 */; };
+		9C39ADD154BAD78DF135C450 /* diagram-shuffle-step.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 22E039B2D061B44D6FE2D206 /* diagram-shuffle-step.mp3 */; };
+		A070D3EFD49C240931B164AC /* rule-readiness.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 422833FBA8854DCB2237D90B /* rule-readiness.mp3 */; };
+		A2B92219A793DE6A7FF0E6EB /* lesson-ready-position.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = CE4DB1131856D82BA3A59512 /* lesson-ready-position.mp3 */; };
+		A3099090D9AA5AD5A46BD69E /* lesson-court-zones.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 24AA4350CD9829CC4C7DF73F /* lesson-court-zones.mp3 */; };
 		A485C369B2C39EEF894D9123 /* levels.json in Resources */ = {isa = PBXBuildFile; fileRef = 6B71600F86054B1E6128590A /* levels.json */; };
 		A757C83F752241255F274803 /* DiagramPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF825107353985E8772F01AB /* DiagramPlayerView.swift */; };
+		A86E2B6A5023260B09E1E7DA /* diagram-ready-stance.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = BE86E8F637F618C5B738D833 /* diagram-ready-stance.mp3 */; };
+		A9BE5A8AA14CDC7A3C884802 /* rule-singles-positions.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 990FF257035D22BDCAAF0790 /* rule-singles-positions.mp3 */; };
+		ABC32B323847D755F8E6B43F /* rule-wrong-server.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = D65FD89E83B016C1BF657D14 /* rule-wrong-server.mp3 */; };
+		AF0E601ED9B9BFE8F4541CD1 /* rule-two-bounce.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5878D9145DB921B79BED8082 /* rule-two-bounce.mp3 */; };
+		AF81939B46B623FD8D641BA8 /* rule-kitchen-volley-fault.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = B24818F94990BA7F3129958B /* rule-kitchen-volley-fault.mp3 */; };
+		AFA2953A04C1C49176529BE9 /* rule-common-faults.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = B38098A4BADC80E6794CB80D /* rule-common-faults.mp3 */; };
+		B0070B80652741B17A05690B /* rule-drop-serve.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = BDB79C8FA35C810446AAD971 /* rule-drop-serve.mp3 */; };
+		B45774FFE8E86BBA55B0FC9B /* rule-double-hit-carry.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 59B3176E4438A0B87B2A09CB /* rule-double-hit-carry.mp3 */; };
+		B51D829EFABA59B38211D093 /* rule-rally-misc.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = FB52923A3A297FB48AFAF78D /* rule-rally-misc.mp3 */; };
+		B552AAE9A5FAA7B8B8FA3BDE /* diagram-lob-overhead.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 7AA8FDCC30ADE169D32A940F /* diagram-lob-overhead.mp3 */; };
+		B6A5D092DD5C192C6DEB7630 /* rule-kitchen-momentum.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 809AD17C80F1BE6F54EDDC17 /* rule-kitchen-momentum.mp3 */; };
+		B8EE2C63B0EAC18FA3E73AD1 /* narration.json in Resources */ = {isa = PBXBuildFile; fileRef = C039D7A0B59C19D8F3A6396F /* narration.json */; };
+		BBD4D1CD6EA21C42E047FE6C /* NarrationManifest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43E5F8DC9B94682180F8698C /* NarrationManifest.swift */; };
+		BFDE0C9CD3AFE7075265DD05 /* ListenViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED742B5D700BC2B89845787 /* ListenViews.swift */; };
 		C350532D20BF1B43B2AC5731 /* Content.swift in Sources */ = {isa = PBXBuildFile; fileRef = 055A559F0CC495CEEF8C5357 /* Content.swift */; };
+		C6B98C6353AC26D58BC76AA8 /* diagram-serve-motion.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 788997F35D69E585EDF4A89B /* diagram-serve-motion.mp3 */; };
+		CAF56C844A2BE70112BC5C68 /* diagram-kitchen-momentum.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 9389875BF6F4979FCFFEFF2C /* diagram-kitchen-momentum.mp3 */; };
+		CFDA3AC6981DD2E4F73BA073 /* lesson-spin.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = AA51E1584AC91087BE3E4472 /* lesson-spin.mp3 */; };
 		D4A0AE58C3A01C4BC7D3D3A1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A43CD660B4FC44A808A40F25 /* Assets.xcassets */; };
+		D8DF986C176BD26FA89DF85F /* diagram-drill-crosscourt-dink.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = DFD8EA5D823C686F021FFD9B /* diagram-drill-crosscourt-dink.mp3 */; };
 		DA7C51EEF9A7432F7D268300 /* ProgressModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34016E1B2E6699FC2133EF83 /* ProgressModels.swift */; };
+		DB09530A595A7892D0D15C8B /* lesson-split-step.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = AA814AF81B906B43342C7D51 /* lesson-split-step.mp3 */; };
+		DD7A450CDD6FDCD6B0E65C98 /* diagram-drill-speedup-counter.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = B579343B418595B15B5DB461 /* diagram-drill-speedup-counter.mp3 */; };
+		DE0DA3AEF0FF8890C51CAC1D /* lesson-erne.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 74CE4FA5811875B3609CB4A9 /* lesson-erne.mp3 */; };
+		DE8339432754757E59752539 /* rule-in-or-out.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4735AD67A3D1241512D95CC7 /* rule-in-or-out.mp3 */; };
+		E0A64AF9DA749962736B9DDE /* rule-ball-release.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F4A552AEA7ED9E86D2255139 /* rule-ball-release.mp3 */; };
 		E0EED7A23A9EEBB78FEE6943 /* ContentLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 088D4C98AB8E482E4172E73F /* ContentLoader.swift */; };
+		E343E2DF07378C96988185C8 /* lesson-mental-game.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F644A5FDC01B0E434E63EC64 /* lesson-mental-game.mp3 */; };
+		E395F7E9FFBF29397926E19C /* rule-serve-position.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F41684A1B1B4157D6C363478 /* rule-serve-position.mp3 */; };
+		E4A5AEB63A898FF622A7E094 /* NarrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B1D101D57BA43EDBEFF0177 /* NarrationTests.swift */; };
+		E64EF04B7D9F74C94C651B3A /* rule-who-calls-faults.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = C5D47C0EE1BD9B1193A07FC7 /* rule-who-calls-faults.mp3 */; };
+		E7271F82474AB4E363A24AD1 /* diagram-atp.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 1FF1C8254C5A80C7C435938E /* diagram-atp.mp3 */; };
 		E8B386D696A44E07C7F780C5 /* PracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 198B71722DB148E6D66AA5C8 /* PracticeView.swift */; };
+		EFF873D098D293B62A153C37 /* lesson-drive.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = B6B1FDC2B626833F603CDD31 /* lesson-drive.mp3 */; };
+		F372664BDA4C76B08E8A204C /* diagram-crossover-step.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = FD5FB437D5EE149FFEF6DDCF /* diagram-crossover-step.mp3 */; };
 		F573F50D4F583379BBD8C47C /* rules.json in Resources */ = {isa = PBXBuildFile; fileRef = CD396B15247CD1499D6F992B /* rules.json */; };
 /* End PBXBuildFile section */
 
@@ -50,34 +145,129 @@
 /* Begin PBXFileReference section */
 		00D274BD7C7BB5709DF88842 /* PickleCoachApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PickleCoachApp.swift; sourceTree = "<group>"; };
 		055A559F0CC495CEEF8C5357 /* Content.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Content.swift; sourceTree = "<group>"; };
+		068B38DEE4CA78962E90779E /* rule-mini-singles.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-mini-singles.mp3"; sourceTree = "<group>"; };
+		075EACD93915E7DF9846D309 /* lesson-stacking.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-stacking.mp3"; sourceTree = "<group>"; };
+		07AD7ABE5D46AEFD81DDE248 /* lesson-lateral-movement.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-lateral-movement.mp3"; sourceTree = "<group>"; };
 		088D4C98AB8E482E4172E73F /* ContentLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentLoader.swift; sourceTree = "<group>"; };
+		0B3FF58C5FA24A2238DA16A8 /* diagram-groundstroke.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-groundstroke.mp3"; sourceTree = "<group>"; };
 		0CD2E9E54D09B163AB76798A /* ScoreEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreEngine.swift; sourceTree = "<group>"; };
+		0E71ECAEEEC0F5610FCBD163 /* diagram-drill-drop-ladder.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-drill-drop-ladder.mp3"; sourceTree = "<group>"; };
 		1284FC49225C1140E3490059 /* ScoreEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreEngineTests.swift; sourceTree = "<group>"; };
+		15C90CAFD34170BA0172143C /* diagram-court-overview.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-court-overview.mp3"; sourceTree = "<group>"; };
+		1897E7A2B6C28F5F10AC6334 /* rule-kitchen-exit.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-kitchen-exit.mp3"; sourceTree = "<group>"; };
+		191FE01D0DFCA6EC3D1D6039 /* diagram-split-step.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-split-step.mp3"; sourceTree = "<group>"; };
 		198B71722DB148E6D66AA5C8 /* PracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeView.swift; sourceTree = "<group>"; };
+		19F123CFD46D7FB1A0AFFE2C /* lesson-dink.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-dink.mp3"; sourceTree = "<group>"; };
+		1A52065EA2ED94A32433C088 /* rule-doubles-rotation.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-doubles-rotation.mp3"; sourceTree = "<group>"; };
+		1CDC966FF4914E657F493918 /* rule-serve-placement.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-serve-placement.mp3"; sourceTree = "<group>"; };
+		1ED742B5D700BC2B89845787 /* ListenViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenViews.swift; sourceTree = "<group>"; };
+		1EF357197101DD810315DBB5 /* diagram-dink.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-dink.mp3"; sourceTree = "<group>"; };
 		1F1CDD86B8E550709DDF00BB /* CoachModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachModel.swift; sourceTree = "<group>"; };
+		1FF1C8254C5A80C7C435938E /* diagram-atp.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-atp.mp3"; sourceTree = "<group>"; };
+		22E039B2D061B44D6FE2D206 /* diagram-shuffle-step.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-shuffle-step.mp3"; sourceTree = "<group>"; };
+		24AA4350CD9829CC4C7DF73F /* lesson-court-zones.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-court-zones.mp3"; sourceTree = "<group>"; };
+		2D8D50ADBF9D3150D0A25C1E /* rule-game-overview.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-game-overview.mp3"; sourceTree = "<group>"; };
 		2E83BA6202659898F7F4610D /* ScoreKeeperView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreKeeperView.swift; sourceTree = "<group>"; };
+		302EDB41E632BD96124CFF03 /* AudioNarrator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioNarrator.swift; sourceTree = "<group>"; };
 		34016E1B2E6699FC2133EF83 /* ProgressModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressModels.swift; sourceTree = "<group>"; };
 		34C14D3E81800EDE6AE27BAA /* PickleCoach.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PickleCoach.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3838A23C25A585564E6438BD /* rule-equipment.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-equipment.mp3"; sourceTree = "<group>"; };
+		3A2CAF26384EA6B60970D169 /* diagram-two-bounce.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-two-bounce.mp3"; sourceTree = "<group>"; };
+		3E674FBF289C1FF7838F7662 /* lesson-speed-ups.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-speed-ups.mp3"; sourceTree = "<group>"; };
+		3F7C97B028EC1782749CAE9E /* diagram-stacking.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-stacking.mp3"; sourceTree = "<group>"; };
+		40B715BC0D03434C95F69DE8 /* rule-kitchen-myths.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-kitchen-myths.mp3"; sourceTree = "<group>"; };
+		422833FBA8854DCB2237D90B /* rule-readiness.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-readiness.mp3"; sourceTree = "<group>"; };
+		43E5F8DC9B94682180F8698C /* NarrationManifest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NarrationManifest.swift; sourceTree = "<group>"; };
 		44A831D83A96173F6A9EBC2A /* Poses.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Poses.swift; sourceTree = "<group>"; };
+		46FF29E728D27D37419171F8 /* diagram-drill-pressure-start.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-drill-pressure-start.mp3"; sourceTree = "<group>"; };
+		4735AD67A3D1241512D95CC7 /* rule-in-or-out.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-in-or-out.mp3"; sourceTree = "<group>"; };
+		4D7DBC57CAE3EB00AC7BABB2 /* diagram-drill-skinny-singles.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-drill-skinny-singles.mp3"; sourceTree = "<group>"; };
 		527D6F4E41F5E393382BBE2D /* drills.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = drills.json; sourceTree = "<group>"; };
+		52EC3CE72FACEC2ABA4FFE1B /* lesson-groundstrokes.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-groundstrokes.mp3"; sourceTree = "<group>"; };
 		5589B6F8B6D7B11DB48D1DA4 /* CoachView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachView.swift; sourceTree = "<group>"; };
 		56CF6BBF06C0BC1A158305BF /* DrillTimerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillTimerModel.swift; sourceTree = "<group>"; };
 		57D26AABD5A066C9E95F64F4 /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizView.swift; sourceTree = "<group>"; };
+		5878D9145DB921B79BED8082 /* rule-two-bounce.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-two-bounce.mp3"; sourceTree = "<group>"; };
+		59B3176E4438A0B87B2A09CB /* rule-double-hit-carry.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-double-hit-carry.mp3"; sourceTree = "<group>"; };
+		5B01DC7FA63EA14BE0C24141 /* lesson-get-to-line.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-get-to-line.mp3"; sourceTree = "<group>"; };
+		5D32736DAA92284F0A925EA1 /* rule-kitchen-basics.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-kitchen-basics.mp3"; sourceTree = "<group>"; };
+		5DAA2A11040B0D325986BD75 /* rule-paddle-rules.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-paddle-rules.mp3"; sourceTree = "<group>"; };
 		6121F36DD8DA4EC5C3262089 /* DiagramRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagramRenderer.swift; sourceTree = "<group>"; };
 		61FAC0A43EF049938F31E0A7 /* lessons.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lessons.json; sourceTree = "<group>"; };
+		641EFFEF8BA6F3BF7EE45545 /* rule-player-and-net.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-player-and-net.mp3"; sourceTree = "<group>"; };
+		69608B4A934B9B9F31CD3247 /* diagram-drill-coop-rally.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-drill-coop-rally.mp3"; sourceTree = "<group>"; };
 		6B71600F86054B1E6128590A /* levels.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = levels.json; sourceTree = "<group>"; };
+		6BF8D22CD9B4E63C95E348CC /* lesson-serve.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-serve.mp3"; sourceTree = "<group>"; };
+		6C9DE80C218E9ECD990303B0 /* rule-tournament-basics.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-tournament-basics.mp3"; sourceTree = "<group>"; };
 		6F9F88BFAADF0A1463C6FA35 /* quiz.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = quiz.json; sourceTree = "<group>"; };
+		716B3B35C8929FDC6219A757 /* rule-hinders.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-hinders.mp3"; sourceTree = "<group>"; };
+		73069813ED83164C8E3E724B /* diagram-drill-volley-hands.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-drill-volley-hands.mp3"; sourceTree = "<group>"; };
+		74CE4FA5811875B3609CB4A9 /* lesson-erne.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-erne.mp3"; sourceTree = "<group>"; };
+		788997F35D69E585EDF4A89B /* diagram-serve-motion.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-serve-motion.mp3"; sourceTree = "<group>"; };
+		788E125225E67825D470BABC /* lesson-lob-overhead.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-lob-overhead.mp3"; sourceTree = "<group>"; };
+		7897B6FBFE8FDC25FF9F1390 /* lesson-volley.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-volley.mp3"; sourceTree = "<group>"; };
 		78ED2AF92D93FCB898129D66 /* DiagramModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagramModel.swift; sourceTree = "<group>"; };
+		7AA8FDCC30ADE169D32A940F /* diagram-lob-overhead.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-lob-overhead.mp3"; sourceTree = "<group>"; };
 		7F0640CFC5A6C23DED4C1214 /* LearnView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnView.swift; sourceTree = "<group>"; };
+		7FE6C09E678E011BC120ACD2 /* rule-calling-score.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-calling-score.mp3"; sourceTree = "<group>"; };
+		809AD17C80F1BE6F54EDDC17 /* rule-kitchen-momentum.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-kitchen-momentum.mp3"; sourceTree = "<group>"; };
+		857C96AA2331ECDCE72CDF3F /* rule-ball-hits-player.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-ball-hits-player.mp3"; sourceTree = "<group>"; };
 		88CC7B43B631153847678505 /* KnowledgeBase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeBase.swift; sourceTree = "<group>"; };
+		8A4B588C96F86485B07D12EF /* diagram-kitchen-volley.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-kitchen-volley.mp3"; sourceTree = "<group>"; };
+		8B3BCED0C759A4A3219B376F /* lesson-reset.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-reset.mp3"; sourceTree = "<group>"; };
 		8BAFC38EA8FEF567E2D7DF40 /* DiagramLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagramLibrary.swift; sourceTree = "<group>"; };
+		8C72959A7E20FE53F49092F7 /* rule-court-dimensions.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-court-dimensions.mp3"; sourceTree = "<group>"; };
+		91A75A60764CF644821F94A0 /* rule-volley-serve.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-volley-serve.mp3"; sourceTree = "<group>"; };
+		9389875BF6F4979FCFFEFF2C /* diagram-kitchen-momentum.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-kitchen-momentum.mp3"; sourceTree = "<group>"; };
+		95E2E5F5C2805AF8DD213DF2 /* rule-side-out-scoring.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-side-out-scoring.mp3"; sourceTree = "<group>"; };
+		990FF257035D22BDCAAF0790 /* rule-singles-positions.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-singles-positions.mp3"; sourceTree = "<group>"; };
+		9AEA6BEB200D22650E1BE5E6 /* rule-ball-and-net.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-ball-and-net.mp3"; sourceTree = "<group>"; };
+		9B1D101D57BA43EDBEFF0177 /* NarrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NarrationTests.swift; sourceTree = "<group>"; };
+		A2E734FCD9070CCBEC90263C /* lesson-grip.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-grip.mp3"; sourceTree = "<group>"; };
 		A43CD660B4FC44A808A40F25 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A7C7A4C28C5618DF25EC426D /* lesson-return.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-return.mp3"; sourceTree = "<group>"; };
 		A8F478C8B90F92CF4284F9C9 /* ContentTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentTests.swift; sourceTree = "<group>"; };
+		A91A1E434FAA625BC9E88535 /* lesson-atp.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-atp.mp3"; sourceTree = "<group>"; };
+		AA51E1584AC91087BE3E4472 /* lesson-spin.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-spin.mp3"; sourceTree = "<group>"; };
+		AA814AF81B906B43342C7D51 /* lesson-split-step.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-split-step.mp3"; sourceTree = "<group>"; };
+		AD6BFAC23068B14A7DDC68C8 /* diagram-transition-reset.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-transition-reset.mp3"; sourceTree = "<group>"; };
+		AEEF8F9AF06DC49D3F755626 /* rule-rally-scoring.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-rally-scoring.mp3"; sourceTree = "<group>"; };
 		AF825107353985E8772F01AB /* DiagramPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagramPlayerView.swift; sourceTree = "<group>"; };
+		B24818F94990BA7F3129958B /* rule-kitchen-volley-fault.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-kitchen-volley-fault.mp3"; sourceTree = "<group>"; };
+		B38098A4BADC80E6794CB80D /* rule-common-faults.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-common-faults.mp3"; sourceTree = "<group>"; };
+		B579343B418595B15B5DB461 /* diagram-drill-speedup-counter.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-drill-speedup-counter.mp3"; sourceTree = "<group>"; };
+		B6B1FDC2B626833F603CDD31 /* lesson-drive.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-drive.mp3"; sourceTree = "<group>"; };
+		BDB79C8FA35C810446AAD971 /* rule-drop-serve.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-drop-serve.mp3"; sourceTree = "<group>"; };
+		BDCA458216F4B16F84B1370C /* diagram-drive.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-drive.mp3"; sourceTree = "<group>"; };
+		BE86E8F637F618C5B738D833 /* diagram-ready-stance.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-ready-stance.mp3"; sourceTree = "<group>"; };
+		C039D7A0B59C19D8F3A6396F /* narration.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = narration.json; sourceTree = "<group>"; };
+		C1C3E50F80879FAF53B68A81 /* diagram-volley-punch.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-volley-punch.mp3"; sourceTree = "<group>"; };
+		C5D47C0EE1BD9B1193A07FC7 /* rule-who-calls-faults.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-who-calls-faults.mp3"; sourceTree = "<group>"; };
 		CD396B15247CD1499D6F992B /* rules.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = rules.json; sourceTree = "<group>"; };
+		CE4DB1131856D82BA3A59512 /* lesson-ready-position.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-ready-position.mp3"; sourceTree = "<group>"; };
+		CEE202F2F423065F888FE65E /* diagram-drill-serve-targets.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-drill-serve-targets.mp3"; sourceTree = "<group>"; };
 		CF88DB0438989CC652014431 /* PickleCoachTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PickleCoachTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D094A6E01233E8F8BA9E54DE /* RulesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RulesView.swift; sourceTree = "<group>"; };
+		D52513885A1DF66F49130902 /* rule-line-call-ethics.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-line-call-ethics.mp3"; sourceTree = "<group>"; };
+		D65FD89E83B016C1BF657D14 /* rule-wrong-server.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-wrong-server.mp3"; sourceTree = "<group>"; };
+		D7786499489F4A1D74F3CB12 /* diagram-partner-shift.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-partner-shift.mp3"; sourceTree = "<group>"; };
+		DB5E9D651D3141BE1E91F440 /* diagram-erne.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-erne.mp3"; sourceTree = "<group>"; };
+		DBF20A1B2CEF817F49A295B2 /* diagram-return-and-approach.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-return-and-approach.mp3"; sourceTree = "<group>"; };
+		DCD01C1AE33EAA09A2F93457 /* diagram-drill-wall-rally.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-drill-wall-rally.mp3"; sourceTree = "<group>"; };
+		DFD8EA5D823C686F021FFD9B /* diagram-drill-crosscourt-dink.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-drill-crosscourt-dink.mp3"; sourceTree = "<group>"; };
+		E0D4C08582DDCF2829AA0FA9 /* rule-etiquette.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-etiquette.mp3"; sourceTree = "<group>"; };
+		E40149BC51519D15A332D8BA /* diagram-serve-diagonal.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-serve-diagonal.mp3"; sourceTree = "<group>"; };
+		E486AC8C8D4EB0980408BEA1 /* lesson-third-shot-drop.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-third-shot-drop.mp3"; sourceTree = "<group>"; };
 		E558AD66FBA6CAC1F65DC205 /* KnowledgeBaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeBaseTests.swift; sourceTree = "<group>"; };
+		E5DE15FDCE599918A7F60EDC /* lesson-partner-positioning.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-partner-positioning.mp3"; sourceTree = "<group>"; };
+		ECAE252467E63184987CB7CE /* diagram-third-shot-drop.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-third-shot-drop.mp3"; sourceTree = "<group>"; };
+		F1DC2A60172510EADBB5591E /* lesson-poaching.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-poaching.mp3"; sourceTree = "<group>"; };
+		F41684A1B1B4157D6C363478 /* rule-serve-position.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-serve-position.mp3"; sourceTree = "<group>"; };
+		F4A552AEA7ED9E86D2255139 /* rule-ball-release.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-ball-release.mp3"; sourceTree = "<group>"; };
+		F644A5FDC01B0E434E63EC64 /* lesson-mental-game.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-mental-game.mp3"; sourceTree = "<group>"; };
+		F9EB6309F63D5112232FE183 /* diagram-doubles-rotation.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-doubles-rotation.mp3"; sourceTree = "<group>"; };
+		FB52923A3A297FB48AFAF78D /* rule-rally-misc.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-rally-misc.mp3"; sourceTree = "<group>"; };
+		FD5FB437D5EE149FFEF6DDCF /* diagram-crossover-step.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-crossover-step.mp3"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -106,6 +296,103 @@
 			path = App;
 			sourceTree = "<group>";
 		};
+		3ABFAB8E61DFAC0A5DF8F310 /* Narration */ = {
+			isa = PBXGroup;
+			children = (
+				1FF1C8254C5A80C7C435938E /* diagram-atp.mp3 */,
+				15C90CAFD34170BA0172143C /* diagram-court-overview.mp3 */,
+				FD5FB437D5EE149FFEF6DDCF /* diagram-crossover-step.mp3 */,
+				1EF357197101DD810315DBB5 /* diagram-dink.mp3 */,
+				F9EB6309F63D5112232FE183 /* diagram-doubles-rotation.mp3 */,
+				69608B4A934B9B9F31CD3247 /* diagram-drill-coop-rally.mp3 */,
+				DFD8EA5D823C686F021FFD9B /* diagram-drill-crosscourt-dink.mp3 */,
+				0E71ECAEEEC0F5610FCBD163 /* diagram-drill-drop-ladder.mp3 */,
+				46FF29E728D27D37419171F8 /* diagram-drill-pressure-start.mp3 */,
+				CEE202F2F423065F888FE65E /* diagram-drill-serve-targets.mp3 */,
+				4D7DBC57CAE3EB00AC7BABB2 /* diagram-drill-skinny-singles.mp3 */,
+				B579343B418595B15B5DB461 /* diagram-drill-speedup-counter.mp3 */,
+				73069813ED83164C8E3E724B /* diagram-drill-volley-hands.mp3 */,
+				DCD01C1AE33EAA09A2F93457 /* diagram-drill-wall-rally.mp3 */,
+				BDCA458216F4B16F84B1370C /* diagram-drive.mp3 */,
+				DB5E9D651D3141BE1E91F440 /* diagram-erne.mp3 */,
+				0B3FF58C5FA24A2238DA16A8 /* diagram-groundstroke.mp3 */,
+				9389875BF6F4979FCFFEFF2C /* diagram-kitchen-momentum.mp3 */,
+				8A4B588C96F86485B07D12EF /* diagram-kitchen-volley.mp3 */,
+				7AA8FDCC30ADE169D32A940F /* diagram-lob-overhead.mp3 */,
+				D7786499489F4A1D74F3CB12 /* diagram-partner-shift.mp3 */,
+				BE86E8F637F618C5B738D833 /* diagram-ready-stance.mp3 */,
+				DBF20A1B2CEF817F49A295B2 /* diagram-return-and-approach.mp3 */,
+				E40149BC51519D15A332D8BA /* diagram-serve-diagonal.mp3 */,
+				788997F35D69E585EDF4A89B /* diagram-serve-motion.mp3 */,
+				22E039B2D061B44D6FE2D206 /* diagram-shuffle-step.mp3 */,
+				191FE01D0DFCA6EC3D1D6039 /* diagram-split-step.mp3 */,
+				3F7C97B028EC1782749CAE9E /* diagram-stacking.mp3 */,
+				ECAE252467E63184987CB7CE /* diagram-third-shot-drop.mp3 */,
+				AD6BFAC23068B14A7DDC68C8 /* diagram-transition-reset.mp3 */,
+				3A2CAF26384EA6B60970D169 /* diagram-two-bounce.mp3 */,
+				C1C3E50F80879FAF53B68A81 /* diagram-volley-punch.mp3 */,
+				A91A1E434FAA625BC9E88535 /* lesson-atp.mp3 */,
+				24AA4350CD9829CC4C7DF73F /* lesson-court-zones.mp3 */,
+				19F123CFD46D7FB1A0AFFE2C /* lesson-dink.mp3 */,
+				B6B1FDC2B626833F603CDD31 /* lesson-drive.mp3 */,
+				74CE4FA5811875B3609CB4A9 /* lesson-erne.mp3 */,
+				5B01DC7FA63EA14BE0C24141 /* lesson-get-to-line.mp3 */,
+				A2E734FCD9070CCBEC90263C /* lesson-grip.mp3 */,
+				52EC3CE72FACEC2ABA4FFE1B /* lesson-groundstrokes.mp3 */,
+				07AD7ABE5D46AEFD81DDE248 /* lesson-lateral-movement.mp3 */,
+				788E125225E67825D470BABC /* lesson-lob-overhead.mp3 */,
+				F644A5FDC01B0E434E63EC64 /* lesson-mental-game.mp3 */,
+				E5DE15FDCE599918A7F60EDC /* lesson-partner-positioning.mp3 */,
+				F1DC2A60172510EADBB5591E /* lesson-poaching.mp3 */,
+				CE4DB1131856D82BA3A59512 /* lesson-ready-position.mp3 */,
+				8B3BCED0C759A4A3219B376F /* lesson-reset.mp3 */,
+				A7C7A4C28C5618DF25EC426D /* lesson-return.mp3 */,
+				6BF8D22CD9B4E63C95E348CC /* lesson-serve.mp3 */,
+				3E674FBF289C1FF7838F7662 /* lesson-speed-ups.mp3 */,
+				AA51E1584AC91087BE3E4472 /* lesson-spin.mp3 */,
+				AA814AF81B906B43342C7D51 /* lesson-split-step.mp3 */,
+				075EACD93915E7DF9846D309 /* lesson-stacking.mp3 */,
+				E486AC8C8D4EB0980408BEA1 /* lesson-third-shot-drop.mp3 */,
+				7897B6FBFE8FDC25FF9F1390 /* lesson-volley.mp3 */,
+				9AEA6BEB200D22650E1BE5E6 /* rule-ball-and-net.mp3 */,
+				857C96AA2331ECDCE72CDF3F /* rule-ball-hits-player.mp3 */,
+				F4A552AEA7ED9E86D2255139 /* rule-ball-release.mp3 */,
+				7FE6C09E678E011BC120ACD2 /* rule-calling-score.mp3 */,
+				B38098A4BADC80E6794CB80D /* rule-common-faults.mp3 */,
+				8C72959A7E20FE53F49092F7 /* rule-court-dimensions.mp3 */,
+				59B3176E4438A0B87B2A09CB /* rule-double-hit-carry.mp3 */,
+				1A52065EA2ED94A32433C088 /* rule-doubles-rotation.mp3 */,
+				BDB79C8FA35C810446AAD971 /* rule-drop-serve.mp3 */,
+				3838A23C25A585564E6438BD /* rule-equipment.mp3 */,
+				E0D4C08582DDCF2829AA0FA9 /* rule-etiquette.mp3 */,
+				2D8D50ADBF9D3150D0A25C1E /* rule-game-overview.mp3 */,
+				716B3B35C8929FDC6219A757 /* rule-hinders.mp3 */,
+				4735AD67A3D1241512D95CC7 /* rule-in-or-out.mp3 */,
+				5D32736DAA92284F0A925EA1 /* rule-kitchen-basics.mp3 */,
+				1897E7A2B6C28F5F10AC6334 /* rule-kitchen-exit.mp3 */,
+				809AD17C80F1BE6F54EDDC17 /* rule-kitchen-momentum.mp3 */,
+				40B715BC0D03434C95F69DE8 /* rule-kitchen-myths.mp3 */,
+				B24818F94990BA7F3129958B /* rule-kitchen-volley-fault.mp3 */,
+				D52513885A1DF66F49130902 /* rule-line-call-ethics.mp3 */,
+				068B38DEE4CA78962E90779E /* rule-mini-singles.mp3 */,
+				5DAA2A11040B0D325986BD75 /* rule-paddle-rules.mp3 */,
+				641EFFEF8BA6F3BF7EE45545 /* rule-player-and-net.mp3 */,
+				FB52923A3A297FB48AFAF78D /* rule-rally-misc.mp3 */,
+				AEEF8F9AF06DC49D3F755626 /* rule-rally-scoring.mp3 */,
+				422833FBA8854DCB2237D90B /* rule-readiness.mp3 */,
+				1CDC966FF4914E657F493918 /* rule-serve-placement.mp3 */,
+				F41684A1B1B4157D6C363478 /* rule-serve-position.mp3 */,
+				95E2E5F5C2805AF8DD213DF2 /* rule-side-out-scoring.mp3 */,
+				990FF257035D22BDCAAF0790 /* rule-singles-positions.mp3 */,
+				6C9DE80C218E9ECD990303B0 /* rule-tournament-basics.mp3 */,
+				5878D9145DB921B79BED8082 /* rule-two-bounce.mp3 */,
+				91A75A60764CF644821F94A0 /* rule-volley-serve.mp3 */,
+				C5D47C0EE1BD9B1193A07FC7 /* rule-who-calls-faults.mp3 */,
+				D65FD89E83B016C1BF657D14 /* rule-wrong-server.mp3 */,
+			);
+			path = Narration;
+			sourceTree = "<group>";
+		};
 		435E0F07DD33C30345632913 /* Rules */ = {
 			isa = PBXGroup;
 			children = (
@@ -119,6 +406,7 @@
 			children = (
 				055A559F0CC495CEEF8C5357 /* Content.swift */,
 				088D4C98AB8E482E4172E73F /* ContentLoader.swift */,
+				43E5F8DC9B94682180F8698C /* NarrationManifest.swift */,
 				34016E1B2E6699FC2133EF83 /* ProgressModels.swift */,
 			);
 			path = Models;
@@ -130,6 +418,15 @@
 				7F0640CFC5A6C23DED4C1214 /* LearnView.swift */,
 			);
 			path = Learn;
+			sourceTree = "<group>";
+		};
+		8AD1D8D360E8AAD4EFB92AFF /* Narration */ = {
+			isa = PBXGroup;
+			children = (
+				302EDB41E632BD96124CFF03 /* AudioNarrator.swift */,
+				1ED742B5D700BC2B89845787 /* ListenViews.swift */,
+			);
+			path = Narration;
 			sourceTree = "<group>";
 		};
 		8F2503D95AB470597145CB7C /* Score */ = {
@@ -146,6 +443,7 @@
 				527D6F4E41F5E393382BBE2D /* drills.json */,
 				61FAC0A43EF049938F31E0A7 /* lessons.json */,
 				6B71600F86054B1E6128590A /* levels.json */,
+				C039D7A0B59C19D8F3A6396F /* narration.json */,
 				6F9F88BFAADF0A1463C6FA35 /* quiz.json */,
 				CD396B15247CD1499D6F992B /* rules.json */,
 			);
@@ -195,6 +493,7 @@
 			children = (
 				A43CD660B4FC44A808A40F25 /* Assets.xcassets */,
 				95948D5A25C914D7C7E511CF /* Content */,
+				3ABFAB8E61DFAC0A5DF8F310 /* Narration */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -206,6 +505,7 @@
 				C3EDFD1AFF2F53D03EF0827C /* Diagrams */,
 				F0C40174A3409DFBD8AB52EF /* Features */,
 				560D6060B9B00FA12D99B835 /* Models */,
+				8AD1D8D360E8AAD4EFB92AFF /* Narration */,
 				E61836404E723528D5D3EEC5 /* Resources */,
 				8F2503D95AB470597145CB7C /* Score */,
 				0C86E4439410AF3E60E3BF0E /* Search */,
@@ -218,6 +518,7 @@
 			children = (
 				A8F478C8B90F92CF4284F9C9 /* ContentTests.swift */,
 				E558AD66FBA6CAC1F65DC205 /* KnowledgeBaseTests.swift */,
+				9B1D101D57BA43EDBEFF0177 /* NarrationTests.swift */,
 				1284FC49225C1140E3490059 /* ScoreEngineTests.swift */,
 			);
 			path = PickleCoachTests;
@@ -329,10 +630,101 @@
 			buildActionMask = 2147483647;
 			files = (
 				D4A0AE58C3A01C4BC7D3D3A1 /* Assets.xcassets in Resources */,
+				E7271F82474AB4E363A24AD1 /* diagram-atp.mp3 in Resources */,
+				08F6EC7CF484EE1E95E8B121 /* diagram-court-overview.mp3 in Resources */,
+				F372664BDA4C76B08E8A204C /* diagram-crossover-step.mp3 in Resources */,
+				2BC7FB0157C968D0B7D79EE4 /* diagram-dink.mp3 in Resources */,
+				799FDC09BA2401A9770C2055 /* diagram-doubles-rotation.mp3 in Resources */,
+				6C39F62F8F105394E54D70E0 /* diagram-drill-coop-rally.mp3 in Resources */,
+				D8DF986C176BD26FA89DF85F /* diagram-drill-crosscourt-dink.mp3 in Resources */,
+				589DD00E0A0E14CEAE9E68CE /* diagram-drill-drop-ladder.mp3 in Resources */,
+				31D656167BE58DD381D0D160 /* diagram-drill-pressure-start.mp3 in Resources */,
+				8C78AA7C5BAD73CD106C3A2A /* diagram-drill-serve-targets.mp3 in Resources */,
+				32B1688992369FC8E942B1C4 /* diagram-drill-skinny-singles.mp3 in Resources */,
+				DD7A450CDD6FDCD6B0E65C98 /* diagram-drill-speedup-counter.mp3 in Resources */,
+				1E16975A11B46B2C00476AD2 /* diagram-drill-volley-hands.mp3 in Resources */,
+				088BBE3A053D497512210963 /* diagram-drill-wall-rally.mp3 in Resources */,
+				4B53476FE1492384E2C94D88 /* diagram-drive.mp3 in Resources */,
+				4ADB1911DA7019403AE5C351 /* diagram-erne.mp3 in Resources */,
+				2684273789604A9EC4B8B36D /* diagram-groundstroke.mp3 in Resources */,
+				CAF56C844A2BE70112BC5C68 /* diagram-kitchen-momentum.mp3 in Resources */,
+				40B0893AA988B97A6541CC6F /* diagram-kitchen-volley.mp3 in Resources */,
+				B552AAE9A5FAA7B8B8FA3BDE /* diagram-lob-overhead.mp3 in Resources */,
+				66D0925F55E41925BA7B3C96 /* diagram-partner-shift.mp3 in Resources */,
+				A86E2B6A5023260B09E1E7DA /* diagram-ready-stance.mp3 in Resources */,
+				118FF4ADB2974BB59EE62518 /* diagram-return-and-approach.mp3 in Resources */,
+				6007F94E63CB007B9BE655C0 /* diagram-serve-diagonal.mp3 in Resources */,
+				C6B98C6353AC26D58BC76AA8 /* diagram-serve-motion.mp3 in Resources */,
+				9C39ADD154BAD78DF135C450 /* diagram-shuffle-step.mp3 in Resources */,
+				6462B7B9386166BFD5A57862 /* diagram-split-step.mp3 in Resources */,
+				43E2E25C2C86BF05439C0A2A /* diagram-stacking.mp3 in Resources */,
+				2D586BED61B665C8025419E3 /* diagram-third-shot-drop.mp3 in Resources */,
+				4147EED51BD0B81A7A5EC3B6 /* diagram-transition-reset.mp3 in Resources */,
+				9692EEEB4744A79DF307BF5E /* diagram-two-bounce.mp3 in Resources */,
+				08BCCFE341E63605DD7C2F81 /* diagram-volley-punch.mp3 in Resources */,
 				51993A57328FF72397F837F4 /* drills.json in Resources */,
+				8850FD67FC4FAA20BE84F576 /* lesson-atp.mp3 in Resources */,
+				A3099090D9AA5AD5A46BD69E /* lesson-court-zones.mp3 in Resources */,
+				620B165C194CB93350F6C254 /* lesson-dink.mp3 in Resources */,
+				EFF873D098D293B62A153C37 /* lesson-drive.mp3 in Resources */,
+				DE0DA3AEF0FF8890C51CAC1D /* lesson-erne.mp3 in Resources */,
+				323444FFC43129A7C5C5ABCA /* lesson-get-to-line.mp3 in Resources */,
+				33B9B9FCB895219CF5764615 /* lesson-grip.mp3 in Resources */,
+				36CDE0812D170045517A1FD0 /* lesson-groundstrokes.mp3 in Resources */,
+				7CF4BA510E812C4E2E6CF6BE /* lesson-lateral-movement.mp3 in Resources */,
+				6172E09CEB8D741E084886B9 /* lesson-lob-overhead.mp3 in Resources */,
+				E343E2DF07378C96988185C8 /* lesson-mental-game.mp3 in Resources */,
+				8066B11346F90F84CEB99738 /* lesson-partner-positioning.mp3 in Resources */,
+				788167D277EE13AE1293EA65 /* lesson-poaching.mp3 in Resources */,
+				A2B92219A793DE6A7FF0E6EB /* lesson-ready-position.mp3 in Resources */,
+				1AE1B6999DD85C8831737745 /* lesson-reset.mp3 in Resources */,
+				2E1D39D6F855B8B91DF86AA3 /* lesson-return.mp3 in Resources */,
+				6D44FB09C834CEFDC45E0A56 /* lesson-serve.mp3 in Resources */,
+				033535865589FBAA7BD54E7D /* lesson-speed-ups.mp3 in Resources */,
+				CFDA3AC6981DD2E4F73BA073 /* lesson-spin.mp3 in Resources */,
+				DB09530A595A7892D0D15C8B /* lesson-split-step.mp3 in Resources */,
+				0F426B83FB7E2F19B0121E34 /* lesson-stacking.mp3 in Resources */,
+				12F71B2529CE54EDD14B5EFA /* lesson-third-shot-drop.mp3 in Resources */,
+				831440D07D285FBCB40CD626 /* lesson-volley.mp3 in Resources */,
 				8AC7DC442223564A7E467D45 /* lessons.json in Resources */,
 				A485C369B2C39EEF894D9123 /* levels.json in Resources */,
+				B8EE2C63B0EAC18FA3E73AD1 /* narration.json in Resources */,
 				23A93BF7C5F466A70403227B /* quiz.json in Resources */,
+				3C1782FE267DF46158EDE1D9 /* rule-ball-and-net.mp3 in Resources */,
+				721FF8834A2FCA48EAEE0510 /* rule-ball-hits-player.mp3 in Resources */,
+				E0A64AF9DA749962736B9DDE /* rule-ball-release.mp3 in Resources */,
+				396301CA563D0F3085B6381A /* rule-calling-score.mp3 in Resources */,
+				AFA2953A04C1C49176529BE9 /* rule-common-faults.mp3 in Resources */,
+				90AD27F4CB381976BCA50658 /* rule-court-dimensions.mp3 in Resources */,
+				B45774FFE8E86BBA55B0FC9B /* rule-double-hit-carry.mp3 in Resources */,
+				0E3E51FC9E612F1142AF9CE6 /* rule-doubles-rotation.mp3 in Resources */,
+				B0070B80652741B17A05690B /* rule-drop-serve.mp3 in Resources */,
+				3986983B639969D66DE069C1 /* rule-equipment.mp3 in Resources */,
+				1DBD4E62D1F704C0F3B98116 /* rule-etiquette.mp3 in Resources */,
+				755F2C20A12D5D1345815DBE /* rule-game-overview.mp3 in Resources */,
+				64941194B669C2AE7FB140B4 /* rule-hinders.mp3 in Resources */,
+				DE8339432754757E59752539 /* rule-in-or-out.mp3 in Resources */,
+				9B645C7979E6B57266BC44ED /* rule-kitchen-basics.mp3 in Resources */,
+				5655E583E3ACABFD46760D10 /* rule-kitchen-exit.mp3 in Resources */,
+				B6A5D092DD5C192C6DEB7630 /* rule-kitchen-momentum.mp3 in Resources */,
+				32E11D8FB7920F970B867573 /* rule-kitchen-myths.mp3 in Resources */,
+				AF81939B46B623FD8D641BA8 /* rule-kitchen-volley-fault.mp3 in Resources */,
+				6A8E06B64D22E493899D25D6 /* rule-line-call-ethics.mp3 in Resources */,
+				70872E4D177DEF9E9299A7FE /* rule-mini-singles.mp3 in Resources */,
+				054BA6235CB249FEDCF83E6B /* rule-paddle-rules.mp3 in Resources */,
+				2AEE7DCD90403D8B67B9D8D9 /* rule-player-and-net.mp3 in Resources */,
+				B51D829EFABA59B38211D093 /* rule-rally-misc.mp3 in Resources */,
+				9B9A54F14CCC48516139AA30 /* rule-rally-scoring.mp3 in Resources */,
+				A070D3EFD49C240931B164AC /* rule-readiness.mp3 in Resources */,
+				3A3CE90B057995C606D92A12 /* rule-serve-placement.mp3 in Resources */,
+				E395F7E9FFBF29397926E19C /* rule-serve-position.mp3 in Resources */,
+				00EA6CB46E82EF791C83AAC6 /* rule-side-out-scoring.mp3 in Resources */,
+				A9BE5A8AA14CDC7A3C884802 /* rule-singles-positions.mp3 in Resources */,
+				3FBD73C5F164786F02FA8B24 /* rule-tournament-basics.mp3 in Resources */,
+				AF0E601ED9B9BFE8F4541CD1 /* rule-two-bounce.mp3 in Resources */,
+				929F00B44C89AAD5305317A8 /* rule-volley-serve.mp3 in Resources */,
+				E64EF04B7D9F74C94C651B3A /* rule-who-calls-faults.mp3 in Resources */,
+				ABC32B323847D755F8E6B43F /* rule-wrong-server.mp3 in Resources */,
 				F573F50D4F583379BBD8C47C /* rules.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -344,6 +736,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				881B5B448066A174751DCE6D /* AudioNarrator.swift in Sources */,
 				8BABA90D2C5537867D873539 /* CoachModel.swift in Sources */,
 				84E3C92A63CAB43343E88DB8 /* CoachView.swift in Sources */,
 				C350532D20BF1B43B2AC5731 /* Content.swift in Sources */,
@@ -355,6 +748,8 @@
 				30E214E4720A2DB9BCD01BE4 /* DrillTimerModel.swift in Sources */,
 				8450103514A2618A19442309 /* KnowledgeBase.swift in Sources */,
 				1EE4DFD0C9E05EB07E833010 /* LearnView.swift in Sources */,
+				BFDE0C9CD3AFE7075265DD05 /* ListenViews.swift in Sources */,
+				BBD4D1CD6EA21C42E047FE6C /* NarrationManifest.swift in Sources */,
 				3C902B53491BCA0641A7421B /* PickleCoachApp.swift in Sources */,
 				67D1679CF75D4A7464EC1096 /* Poses.swift in Sources */,
 				E8B386D696A44E07C7F780C5 /* PracticeView.swift in Sources */,
@@ -372,6 +767,7 @@
 			files = (
 				5714AD64E4B05313EDAFF1AE /* ContentTests.swift in Sources */,
 				59FDF108247D124525E06771 /* KnowledgeBaseTests.swift in Sources */,
+				E4A5AEB63A898FF622A7E094 /* NarrationTests.swift in Sources */,
 				10EACEA8870B44A389F306C6 /* ScoreEngineTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

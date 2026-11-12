@@ -77,17 +77,23 @@ struct RuleDetailView: View {
                 Text(topic.refLabel)
                     .font(.footnote.weight(.semibold))
                     .foregroundStyle(.tint)
-                Text(topic.summary)
-                    .font(.title3)
+                ListenBar(key: narrationKey, title: topic.title)
+                NarrationHighlight(key: narrationKey, kind: .summary, index: nil) {
+                    Text(topic.summary)
+                        .font(.title3)
+                }
                 if let diagramId = topic.diagram {
                     DiagramList(ids: [diagramId])
                 }
-                VStack(alignment: .leading, spacing: 10) {
+                VStack(alignment: .leading, spacing: 6) {
                     Text("Key points").font(.headline)
-                    ForEach(topic.points, id: \.self) { point in
-                        HStack(alignment: .firstTextBaseline, spacing: 10) {
-                            Image(systemName: "circle.fill").font(.system(size: 6)).foregroundStyle(.tint)
-                            Text(point)
+                    ForEach(Array(topic.points.enumerated()), id: \.offset) { index, point in
+                        NarrationHighlight(key: narrationKey, kind: .point, index: index) {
+                            HStack(alignment: .firstTextBaseline, spacing: 10) {
+                                Image(systemName: "circle.fill").font(.system(size: 6)).foregroundStyle(.tint)
+                                Text(point)
+                            }
+                            .frame(maxWidth: .infinity, alignment: .leading)
                         }
                     }
                 }
@@ -98,6 +104,8 @@ struct RuleDetailView: View {
         .navigationTitle(topic.title)
         .navigationBarTitleDisplayMode(.inline)
     }
+
+    private var narrationKey: String { NarrationManifest.ruleKey(topic.id) }
 
     @ViewBuilder
     private var relatedQuiz: some View {

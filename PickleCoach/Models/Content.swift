@@ -63,6 +63,7 @@ struct Drill: Codable, Identifiable, Hashable {
     let setup: String
     let steps: [String]
     let goal: String
+    let diagrams: [String]
     let timer: DrillTimer
 
     var totalMinutes: Int {
@@ -86,6 +87,7 @@ struct AppContent {
     let lessons: [Lesson]
     let drills: [Drill]
     let quiz: [QuizQuestion]
+    let narration: NarrationManifest
 
     var allRuleTopics: [RuleTopic] { ruleCategories.flatMap(\.topics) }
 

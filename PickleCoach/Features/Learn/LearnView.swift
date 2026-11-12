@@ -188,18 +188,24 @@ struct LessonDetailView: View {
                         Text("· \(level.rating) \(level.name)").font(.caption).foregroundStyle(.secondary)
                     }
                 }
-                Text(lesson.summary).font(.title3)
+                ListenBar(key: narrationKey, title: lesson.title)
+                NarrationHighlight(key: narrationKey, kind: .summary, index: nil) {
+                    Text(lesson.summary).font(.title3)
+                }
 
                 DiagramList(ids: lesson.diagrams)
 
                 section("How to do it", symbol: "list.number") {
                     ForEach(Array(lesson.steps.enumerated()), id: \.offset) { index, step in
-                        HStack(alignment: .firstTextBaseline, spacing: 10) {
-                            Text("\(index + 1)")
-                                .font(.caption.bold())
-                                .frame(width: 22, height: 22)
-                                .background(Color.accentColor.opacity(0.2), in: .circle)
-                            Text(step)
+                        NarrationHighlight(key: narrationKey, kind: .step, index: index) {
+                            HStack(alignment: .firstTextBaseline, spacing: 10) {
+                                Text("\(index + 1)")
+                                    .font(.caption.bold())
+                                    .frame(width: 22, height: 22)
+                                    .background(Color.accentColor.opacity(0.2), in: .circle)
+                                Text(step)
+                            }
+                            .frame(maxWidth: .infinity, alignment: .leading)
                         }
                     }
                 }
@@ -207,8 +213,12 @@ struct LessonDetailView: View {
                     ForEach(lesson.cues, id: \.self) { Text("“\($0)”").italic() }
                 }
                 section("Common mistakes", symbol: "exclamationmark.triangle") {
-                    ForEach(lesson.mistakes, id: \.self) { mistake in
-                        Label(mistake, systemImage: "xmark").foregroundStyle(.primary)
+                    ForEach(Array(lesson.mistakes.enumerated()), id: \.offset) { index, mistake in
+                        NarrationHighlight(key: narrationKey, kind: .mistake, index: index) {
+                            Label(mistake, systemImage: "xmark")
+                                .foregroundStyle(.primary)
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                        }
                     }
                 }
                 let drills = lesson.drillIds.compactMap { appState.content.drill(id: $0) }
@@ -243,6 +253,8 @@ struct LessonDetailView: View {
             Text(saveError ?? "")
         }
     }
+
+    private var narrationKey: String { NarrationManifest.lessonKey(lesson.id) }
 
     private func section<Content: View>(_ title: String, symbol: String, @ViewBuilder content: () -> Content) -> some View {
         VStack(alignment: .leading, spacing: 10) {

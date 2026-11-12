@@ -24,7 +24,8 @@ enum ContentLoader {
             levels: try decode([SkillLevel].self, named: "levels", in: bundle),
             lessons: try decode([Lesson].self, named: "lessons", in: bundle),
             drills: try decode([Drill].self, named: "drills", in: bundle),
-            quiz: try decode([QuizQuestion].self, named: "quiz", in: bundle)
+            quiz: try decode([QuizQuestion].self, named: "quiz", in: bundle),
+            narration: try decode(NarrationManifest.self, named: "narration", in: bundle)
         )
     }
 

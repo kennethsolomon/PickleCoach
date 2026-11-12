@@ -23,17 +23,27 @@ struct ContentTests {
         #expect(Set(ids).count == ids.count)
     }
 
+    private var referencedDiagrams: [String] {
+        content.lessons.flatMap(\.diagrams) + content.allRuleTopics.compactMap(\.diagram) + content.drills.flatMap(\.diagrams)
+    }
+
     @Test func everyReferencedDiagramExists() {
-        let referenced = content.lessons.flatMap(\.diagrams) + content.allRuleTopics.compactMap(\.diagram)
+        let referenced = referencedDiagrams
         for id in referenced {
             #expect(DiagramLibrary.diagram(id: id) != nil, "Missing diagram \(id)")
         }
     }
 
     @Test func everyDiagramIsUsed() {
-        let referenced = Set(content.lessons.flatMap(\.diagrams) + content.allRuleTopics.compactMap(\.diagram))
+        let referenced = Set(referencedDiagrams)
         for diagram in DiagramLibrary.all {
             #expect(referenced.contains(diagram.id), "Unused diagram \(diagram.id)")
+        }
+    }
+
+    @Test func everyDrillHasPositionAndFormAnimation() {
+        for drill in content.drills {
+            #expect(!drill.diagrams.isEmpty, "Drill \(drill.id) has no diagram")
         }
     }
 

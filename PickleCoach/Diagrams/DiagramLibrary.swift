@@ -6,6 +6,8 @@ enum DiagramLibrary {
         readyStance, splitStep, shuffleStep, crossoverStep, serveMotion, returnAndApproach,
         dink, thirdShotDrop, volleyPunch, transitionReset, lobOverhead, drive, stacking,
         erne, atp, partnerShift, groundstroke,
+        drillServeTargets, drillWallRally, drillCoopRally, drillCrosscourtDink, drillSkinnySingles,
+        drillDropLadder, drillVolleyHands, drillSpeedupCounter, drillPressureStart,
     ]
 
     private static let byId: [String: Diagram] = Dictionary(uniqueKeysWithValues: all.map { ($0.id, $0) })
@@ -637,5 +639,232 @@ private let crossoverStep = Diagram(
         Caption(0.9, 2.2, "Cross the trail foot in front to cover ground fast."),
         Caption(2.2, 3.3, "Plant and square up to hit."),
         Caption(3.3, 6, "Recover toward the middle with shuffle steps."),
+    ]
+)
+
+// MARK: - Drill setups
+
+private let drillServeTargets = Diagram(
+    id: "drill-serve-targets", title: "Drill Setup: Serve Targets", duration: 8, stage: .fullCourt,
+    elements: [
+        zone(CGRect(x: 0, y: 39, width: 10, height: 5), .good, "Target", 0, 4.4),
+        zone(CGRect(x: 10, y: 39, width: 10, height: 5), .good, "Target", 4.4, 8),
+        moving("S", .us, [(0, pt(15, -1.4)), (4.4, pt(15, -1.4)), (5.0, pt(5, -1.4))]),
+        ball([
+            .court(0.6, 1.9, from: (15, -0.4, 2), to: (5, 41.5, 0), apex: 7, bounce: "IN"),
+            .court(2.6, 3.9, from: (15, -0.4, 2), to: (3.5, 42, 0), apex: 7, bounce: "IN"),
+            .court(5.4, 6.7, from: (5, -0.4, 2), to: (15, 41.5, 0), apex: 7, bounce: "IN"),
+        ]),
+        text("Back third", pt(-2, 41.5), .good, 0, 8),
+    ],
+    captions: [
+        Caption(0, 2.4, "Aim deep: the back third of the service court, about 3 feet inside the baseline."),
+        Caption(2.4, 4.4, "Serve 10 from the right side and count how many land in the target."),
+        Caption(4.4, 8, "Then switch to the left side and repeat."),
+    ]
+)
+
+private let drillWallRally = Diagram(
+    id: "drill-wall-rally", title: "Drill Setup: Wall Rally", duration: 5,
+    stage: .side(viewport: CGRect(x: -3, y: -0.5, width: 15, height: 8), netX: nil, kitchenSpans: [], baselines: []),
+    elements: [
+        zone(CGRect(x: 10, y: 0, width: 0.7, height: 7.5), .neutral, nil, 0, 5),
+        .arrow(ArrowMark(from: pt(8.6, 2.83), to: pt(10, 2.83), tone: .highlight, dashed: true, showsHead: false)),
+        text("Net-height line", pt(8.2, 2.2), .highlight),
+        text("Wall", pt(10.35, 7.0)),
+        figure(.us, root: [(0, pt(0, 0))],
+               poses: [(0, Poses.contactFront), (0.3, Poses.followHigh), (1.2, Poses.ready), (2.1, Poses.backswing), (2.5, Poses.contactFront),
+                       (2.8, Poses.followHigh), (3.7, Poses.ready), (4.6, Poses.backswing), (5, Poses.contactFront)]),
+        ball([
+            .side(0, 0.9, from: (1.8, 2.8), to: (10, 4.0), apex: 0.6),
+            .side(0.9, 1.9, from: (10, 4.0), to: (5, 0), apex: 0.4, marks: true),
+            .side(1.9, 2.5, from: (5, 0), to: (1.8, 2.8), apex: 0.8),
+            .side(2.5, 3.4, from: (1.8, 2.8), to: (10, 4.0), apex: 0.6),
+            .side(3.4, 4.4, from: (10, 4.0), to: (5, 0), apex: 0.4),
+            .side(4.4, 5.0, from: (5, 0), to: (1.8, 2.8), apex: 0.8),
+        ]),
+    ],
+    captions: [
+        Caption(0, 2.5, "Stand about 10 feet from a wall and mark a line at net height, 34 inches."),
+        Caption(2.5, 5, "Hit soft forehands above the line, letting the ball bounce once each time."),
+    ]
+)
+
+private let drillCoopRally = Diagram(
+    id: "drill-coop-rally", title: "Drill Setup: Cooperative Rally", duration: 9, stage: .fullCourt,
+    elements: [
+        moving("A", .us, [(0, pt(10, -1.5)), (4.6, pt(10, -1.5)), (5.2, pt(15, -1.5))]),
+        moving("B", .them, [(0, pt(10, 45.5)), (4.6, pt(10, 45.5)), (5.2, pt(5, 45.5))]),
+        ball([
+            .court(0, 1.4, from: (10, -0.5, 2.2), to: (10, 36, 0), apex: 7, marks: true),
+            .court(1.4, 1.9, from: (10, 36, 0), to: (10, 44.5, 2.2), apex: 1.2),
+            .court(1.9, 3.3, from: (10, 44.5, 2.2), to: (10, 8, 0), apex: 7, marks: true),
+            .court(3.3, 3.8, from: (10, 8, 0), to: (10, -0.5, 2.2), apex: 1.2),
+            .court(5.4, 6.8, from: (15, -0.5, 2.2), to: (6, 36, 0), apex: 7, marks: true),
+            .court(6.8, 7.3, from: (6, 36, 0), to: (5, 44.5, 2.2), apex: 1.2),
+            .court(7.3, 8.7, from: (5, 44.5, 2.2), to: (14, 8, 0), apex: 7, marks: true),
+        ]),
+    ],
+    captions: [
+        Caption(0, 2.2, "Both players start at the baseline. Rally down the middle at medium pace and let every ball bounce."),
+        Caption(2.2, 4.6, "Count your shots out loud as a team."),
+        Caption(4.6, 9, "Once you reach 10, rally cross-court only."),
+    ]
+)
+
+private let drillCrosscourtDink = Diagram(
+    id: "drill-crosscourt-dink", title: "Drill Setup: Cross-Court Dinking", duration: 8.4, stage: .fullCourt,
+    elements: [
+        zone(CGRect(x: 0, y: 15, width: 20, height: 7), .good, nil, 0, 8.4),
+        zone(CGRect(x: 0, y: 22, width: 20, height: 7), .good, nil, 0, 8.4),
+        still("A1", .us, pt(15, 14.2)),
+        still("A2", .us, pt(5, 14.2)),
+        still("O1", .them, pt(5, 29.8)),
+        still("O2", .them, pt(15, 29.8)),
+        text("Toes behind the line", pt(10, 11.5), .highlight, 0, 2.8),
+        ball([
+            .court(0, 1.5, from: (14.6, 15.4, 1.8), to: (7, 24.5, 0), apex: 3, marks: true),
+            .court(1.5, 2.1, from: (7, 24.5, 0), to: (5.6, 28.6, 1.8), apex: 0.6),
+            .court(2.1, 3.6, from: (5.6, 28.6, 1.8), to: (13, 19.5, 0), apex: 3, marks: true),
+            .court(3.6, 4.2, from: (13, 19.5, 0), to: (14.6, 15.4, 1.8), apex: 0.6),
+            .court(4.2, 5.7, from: (14.6, 15.4, 1.8), to: (7.5, 25, 0), apex: 3),
+            .court(5.7, 6.3, from: (7.5, 25, 0), to: (5.6, 28.6, 1.8), apex: 0.6),
+            .court(6.3, 7.8, from: (5.6, 28.6, 1.8), to: (12.5, 19, 0), apex: 3),
+            .court(7.8, 8.4, from: (12.5, 19, 0), to: (14.6, 15.4, 1.8), apex: 0.6),
+        ]),
+    ],
+    captions: [
+        Caption(0, 2.8, "Stand diagonally across from your partner, toes just behind the kitchen line."),
+        Caption(2.8, 5.6, "Dink cross-court only. Every ball must land in the kitchen."),
+        Caption(5.6, 8.4, "Stay low, and count how many you hit in a row."),
+    ]
+)
+
+private let drillSkinnySingles = Diagram(
+    id: "drill-skinny-singles", title: "Drill Setup: Skinny Singles", duration: 8, stage: .fullCourt,
+    elements: [
+        zone(CGRect(x: 0, y: 0, width: 10, height: 22), .bad, "Out", 0, 8),
+        zone(CGRect(x: 10, y: 22, width: 10, height: 22), .bad, "Out", 0, 8),
+        .arrow(ArrowMark(from: pt(10, 15), to: pt(10, 29), tone: .highlight, dashed: true, showsHead: false)),
+        text("Extra line", pt(-2, 22), .highlight, 1.8, 8),
+        still("A", .us, pt(15, -1.4)),
+        still("B", .them, pt(5, 45.6)),
+        ball([
+            .court(0.8, 2.1, from: (15, -0.4, 2), to: (5, 38, 0), apex: 7, marks: true),
+            .court(2.1, 2.6, from: (5, 38, 0), to: (5, 44.5, 2.2), apex: 1.2),
+            .court(2.6, 4.2, from: (5, 44.5, 2.2), to: (14, 9, 0), apex: 7, marks: true),
+            .court(4.2, 4.7, from: (14, 9, 0), to: (15, -0.4, 2.2), apex: 1.2),
+            .court(4.7, 6.4, from: (15, -0.4, 2.2), to: (7, 26, 0), apex: 6, marks: true),
+        ]),
+    ],
+    captions: [
+        Caption(0, 1.8, "Mini-singles uses only half the court, chosen by each player's score."),
+        Caption(1.8, 4.7, "Even score means the right half. An extra line extends the centerline through the kitchen."),
+        Caption(4.7, 8, "Play to 11 with rally scoring, and win with patient dinks and drops."),
+    ]
+)
+
+private let drillDropLadder: Diagram = {
+    let stations: [Double] = [14.2, 10, 5, -1]
+    var flights: [Flight] = []
+    var hitterKeys: [(Double, CGPoint)] = []
+    for (i, y) in stations.enumerated() {
+        let t = Double(i) * 2.4
+        hitterKeys.append((t, pt(10, y)))
+        hitterKeys.append((t + 2.2, pt(10, y)))
+        flights.append(.court(t, t + 0.8, from: (10, 28.6, 1.8), to: (10, y + 5, 0), apex: 2))
+        flights.append(.court(t + 0.8, t + 1.1, from: (10, y + 5, 0), to: (10.4, y + 1.2, 1.8), apex: 0.6))
+        flights.append(.court(t + 1.1, t + 2.2, from: (10.4, y + 1.2, 1.8), to: (10.5, 25.5, 0), apex: 2 + (14.2 - y) * 0.3, bounce: "drop"))
+    }
+    return Diagram(
+        id: "drill-drop-ladder", title: "Drill Setup: Drop Ladder", duration: 10, stage: .fullCourt,
+        elements: [
+            zone(CGRect(x: 0, y: 22, width: 20, height: 7), .good, "Drop target", 0, 10),
+            still("F", .them, pt(10, 29.8)),
+            .player(PlayerMark(label: "H", team: .us, position: Track(hitterKeys))),
+            .ball(BallPath(flights: flights)),
+            text("Step back", pt(-2, 10), .highlight, 2.2, 7.4),
+        ],
+        captions: [
+            Caption(0, 2.4, "Start at the kitchen line. The feeder sends easy balls, and you drop them into the kitchen."),
+            Caption(2.4, 4.8, "After 3 good drops in a row, take a step back."),
+            Caption(4.8, 7.2, "Keep moving back. The farther away you are, the more arc you need."),
+            Caption(7.2, 10, "Finish at the baseline. That's a real third-shot drop."),
+        ]
+    )
+}()
+
+private let drillVolleyHands: Diagram = {
+    var flights: [Flight] = []
+    var usPoses: [(Double, Pose)] = [(0, Poses.volleyReach)]
+    var themPoses: [(Double, Pose)] = [(0, Poses.ready)]
+    for i in 0..<8 {
+        let t = Double(i) * 0.55
+        let outbound = i.isMultiple(of: 2)
+        flights.append(.side(t, t + 0.55, from: outbound ? (1.04, 4.65) : (12.96, 4.65), to: outbound ? (12.96, 4.65) : (1.04, 4.65), apex: 0.3))
+        let contact = t + 0.55
+        if outbound {
+            themPoses += [(contact - 0.15, Poses.ready), (contact, Poses.volleyReach), (contact + 0.2, Poses.ready)]
+        } else {
+            usPoses += [(contact - 0.15, Poses.ready), (contact, Poses.volleyReach), (contact + 0.2, Poses.ready)]
+        }
+    }
+    usPoses.insert((0.2, Poses.ready), at: 1)
+    return Diagram(
+        id: "drill-volley-hands", title: "Drill Setup: Volley Hands", duration: 4.4, stage: closeUp(minX: -3, maxX: 17),
+        elements: [
+            figure(.us, root: [(0, pt(-1.0, 0))], poses: usPoses),
+            figure(.them, facesRight: false, root: [(0, pt(15, 0))], poses: themPoses),
+            .ball(BallPath(flights: flights)),
+            text("Paddle up, compact swing", pt(7, 6.8), .highlight),
+        ],
+        captions: [
+            Caption(0, 2.2, "Both players stand a step behind the kitchen line, paddles up in front."),
+            Caption(2.2, 4.4, "Volley back and forth without letting the ball bounce. Keep the swing short."),
+        ]
+    )
+}()
+
+private let drillSpeedupCounter = Diagram(
+    id: "drill-speedup-counter", title: "Drill Setup: Speed-Up & Counter", duration: 6, stage: closeUp(minX: -2.5, maxX: 16.5),
+    elements: [
+        figure(.us, root: [(0, pt(-0.6, 0))],
+               poses: [(0, Poses.dinkReady), (0.35, Poses.dinkLift), (1.2, Poses.ready), (2.3, Poses.ready), (2.5, Poses.punch), (3.0, Poses.ready)]),
+        figure(.them, facesRight: false, root: [(0, pt(14.6, 0))],
+               poses: [(0, Poses.ready), (1.9, Poses.ready), (2.1, Poses.punch), (2.6, Poses.ready)]),
+        ball([
+            .side(0, 1.5, from: (0.92, 1.76), to: (11.2, 0), apex: 3.6, marks: true),
+            .side(1.5, 2.1, from: (11.2, 0), to: (12.5, 4.7), apex: 1.2),
+            .side(2.1, 2.5, from: (12.5, 4.7), to: (1.5, 4.3), apex: 0),
+            .side(2.5, 3.1, from: (1.5, 4.3), to: (12.2, 0), apex: 0.2, bounce: "feet"),
+        ]),
+        text("Popped up!", pt(11, 6.2), .bad, 1.3, 2.1),
+        text("Above net height: attack the hip", pt(7, 6.9), .highlight, 2.0, 2.6),
+        text("Block or counter, paddle in front", pt(6, 6.9), .good, 2.6, 6),
+    ],
+    captions: [
+        Caption(0, 1.6, "Dink until someone gives you a ball above net height."),
+        Caption(1.6, 2.5, "That player speeds it up at the opponent's paddle-side hip."),
+        Caption(2.5, 6, "Defend with a compact block or counter aimed at their feet."),
+    ]
+)
+
+private let drillPressureStart = Diagram(
+    id: "drill-pressure-start", title: "Drill Setup: Pressure Points", duration: 6.5, stage: .fullCourt,
+    elements: [
+        still("A1", .us, pt(15, -1.4)),
+        still("A2", .us, pt(5, -1.4)),
+        still("B1", .them, pt(5, 45.6)),
+        still("B2", .them, pt(15, 45.6)),
+        text("8-8-2", pt(-2.2, 22), .highlight),
+        text("Breathe out · cue word", pt(10, 6), .good, 2.2, 4.2),
+        ball([
+            .court(4.2, 5.4, from: (15, -0.4, 2), to: (6, 37, 0), apex: 7, marks: true),
+        ]),
+    ],
+    captions: [
+        Caption(0, 2.2, "Start every game at 8-8-2 to practice close endings."),
+        Caption(2.2, 4.2, "Before every point, breathe out slowly and say your cue word."),
+        Caption(4.2, 6.5, "Play to 11, win by 2, and count each player's unforced errors."),
     ]
 )

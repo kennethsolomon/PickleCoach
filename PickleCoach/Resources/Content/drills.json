@@ -13,7 +13,15 @@
       "Rest, then repeat while aiming at the opponent's backhand corner."
     ],
     "goal": "8 out of 10 in, and 5 out of 10 in the back third.",
-    "timer": { "rounds": 4, "workSeconds": 180, "restSeconds": 45 }
+    "diagrams": [
+      "drill-serve-targets",
+      "serve-motion"
+    ],
+    "timer": {
+      "rounds": 4,
+      "workSeconds": 180,
+      "restSeconds": 45
+    }
   },
   {
     "id": "d-wall-rally",
@@ -29,7 +37,15 @@
       "Advanced: move 7 ft from the wall and volley without letting it bounce."
     ],
     "goal": "20 shots in a row without a miss.",
-    "timer": { "rounds": 4, "workSeconds": 120, "restSeconds": 30 }
+    "diagrams": [
+      "drill-wall-rally",
+      "groundstroke"
+    ],
+    "timer": {
+      "rounds": 4,
+      "workSeconds": 120,
+      "restSeconds": 30
+    }
   },
   {
     "id": "d-shadow-footwork",
@@ -45,7 +61,17 @@
       "Finish at the kitchen line. Walk back to the baseline and repeat."
     ],
     "goal": "Smooth, balanced movement with your knees bent the whole time.",
-    "timer": { "rounds": 5, "workSeconds": 40, "restSeconds": 20 }
+    "diagrams": [
+      "ready-stance",
+      "split-step",
+      "shuffle-step",
+      "crossover-step"
+    ],
+    "timer": {
+      "rounds": 5,
+      "workSeconds": 40,
+      "restSeconds": 20
+    }
   },
   {
     "id": "d-cooperative-rally",
@@ -61,7 +87,15 @@
       "Then rally only to backhands."
     ],
     "goal": "Rally 15+ shots in a row.",
-    "timer": { "rounds": 3, "workSeconds": 180, "restSeconds": 60 }
+    "diagrams": [
+      "drill-coop-rally",
+      "groundstroke"
+    ],
+    "timer": {
+      "rounds": 3,
+      "workSeconds": 180,
+      "restSeconds": 60
+    }
   },
   {
     "id": "d-return-approach",
@@ -77,7 +111,15 @@
       "Play the point out. Switch roles after 10 serves."
     ],
     "goal": "Reach the line and be set (split step) before the 3rd shot arrives, 8 out of 10 times.",
-    "timer": { "rounds": 4, "workSeconds": 180, "restSeconds": 45 }
+    "diagrams": [
+      "return-and-approach",
+      "split-step"
+    ],
+    "timer": {
+      "rounds": 4,
+      "workSeconds": 180,
+      "restSeconds": 45
+    }
   },
   {
     "id": "d-crosscourt-dink",
@@ -93,7 +135,15 @@
       "Round 3: play points where a ball above net height may be attacked."
     ],
     "goal": "20 dinks in a row cross-court.",
-    "timer": { "rounds": 4, "workSeconds": 150, "restSeconds": 30 }
+    "diagrams": [
+      "drill-crosscourt-dink",
+      "dink"
+    ],
+    "timer": {
+      "rounds": 4,
+      "workSeconds": 150,
+      "restSeconds": 30
+    }
   },
   {
     "id": "d-skinny-singles",
@@ -108,7 +158,14 @@
       "Round 2: dink-only start, where the first 3 shots must land in the kitchen."
     ],
     "goal": "Win points by being patient, not by attacking low balls.",
-    "timer": { "rounds": 2, "workSeconds": 600, "restSeconds": 120 }
+    "diagrams": [
+      "drill-skinny-singles"
+    ],
+    "timer": {
+      "rounds": 2,
+      "workSeconds": 600,
+      "restSeconds": 120
+    }
   },
   {
     "id": "d-drop-ladder",
@@ -124,7 +181,15 @@
       "If you miss 3 in a row, move one step forward."
     ],
     "goal": "Reach the baseline and land 5 out of 10 drops from there.",
-    "timer": { "rounds": 3, "workSeconds": 240, "restSeconds": 60 }
+    "diagrams": [
+      "drill-drop-ladder",
+      "third-shot-drop"
+    ],
+    "timer": {
+      "rounds": 3,
+      "workSeconds": 240,
+      "restSeconds": 60
+    }
   },
   {
     "id": "d-transition-reset",
@@ -140,7 +205,14 @@
       "Once at the line, play out the point with dinks."
     ],
     "goal": "Go from the baseline to the line in 4 or fewer resets without popping one up.",
-    "timer": { "rounds": 4, "workSeconds": 180, "restSeconds": 45 }
+    "diagrams": [
+      "transition-reset"
+    ],
+    "timer": {
+      "rounds": 4,
+      "workSeconds": 180,
+      "restSeconds": 45
+    }
   },
   {
     "id": "d-volley-hands",
@@ -156,7 +228,15 @@
       "Switch roles."
     ],
     "goal": "30 volleys in a row with a compact swing.",
-    "timer": { "rounds": 4, "workSeconds": 90, "restSeconds": 30 }
+    "diagrams": [
+      "drill-volley-hands",
+      "volley-punch"
+    ],
+    "timer": {
+      "rounds": 4,
+      "workSeconds": 90,
+      "restSeconds": 30
+    }
   },
   {
     "id": "d-lob-overhead",
@@ -171,7 +251,14 @@
       "After 10 lobs, switch roles."
     ],
     "goal": "Lobs land in the back 5 ft. Overheads stay in with control.",
-    "timer": { "rounds": 4, "workSeconds": 150, "restSeconds": 45 }
+    "diagrams": [
+      "lob-overhead"
+    ],
+    "timer": {
+      "rounds": 4,
+      "workSeconds": 150,
+      "restSeconds": 45
+    }
   },
   {
     "id": "d-drive-drop",
@@ -187,7 +274,14 @@
       "Work your way to the line and play out the point."
     ],
     "goal": "Reach the kitchen line within 2 shots after the drive.",
-    "timer": { "rounds": 4, "workSeconds": 240, "restSeconds": 60 }
+    "diagrams": [
+      "drive"
+    ],
+    "timer": {
+      "rounds": 4,
+      "workSeconds": 240,
+      "restSeconds": 60
+    }
   },
   {
     "id": "d-speedup-counter",
@@ -203,7 +297,14 @@
       "Any speed-up of a ball below net height costs a point."
     ],
     "goal": "Only attack balls you can hit down on.",
-    "timer": { "rounds": 4, "workSeconds": 180, "restSeconds": 45 }
+    "diagrams": [
+      "drill-speedup-counter"
+    ],
+    "timer": {
+      "rounds": 4,
+      "workSeconds": 180,
+      "restSeconds": 45
+    }
   },
   {
     "id": "d-stack-walkthrough",
@@ -219,7 +320,14 @@
       "Use a hand signal behind your back for 'switch' and 'stay'."
     ],
     "goal": "A full game with no position errors.",
-    "timer": { "rounds": 1, "workSeconds": 900, "restSeconds": 0 }
+    "diagrams": [
+      "stacking"
+    ],
+    "timer": {
+      "rounds": 1,
+      "workSeconds": 900,
+      "restSeconds": 0
+    }
   },
   {
     "id": "d-erne-feed",
@@ -235,7 +343,14 @@
       "Check your landing every time: both feet outside the kitchen."
     ],
     "goal": "5 legal ernes in a row.",
-    "timer": { "rounds": 3, "workSeconds": 120, "restSeconds": 60 }
+    "diagrams": [
+      "erne"
+    ],
+    "timer": {
+      "rounds": 3,
+      "workSeconds": 120,
+      "restSeconds": 60
+    }
   },
   {
     "id": "d-atp-feed",
@@ -251,7 +366,14 @@
       "If the ball isn't wide enough, reset with a dink instead."
     ],
     "goal": "Pick the right shot (ATP or dink) and land 3 out of 5 ATPs.",
-    "timer": { "rounds": 3, "workSeconds": 120, "restSeconds": 60 }
+    "diagrams": [
+      "atp"
+    ],
+    "timer": {
+      "rounds": 3,
+      "workSeconds": 120,
+      "restSeconds": 60
+    }
   },
   {
     "id": "d-pressure-points",
@@ -267,6 +389,13 @@
       "Play 3 games and compare error counts."
     ],
     "goal": "Fewer unforced errors in game 3 than in game 1.",
-    "timer": { "rounds": 3, "workSeconds": 480, "restSeconds": 90 }
+    "diagrams": [
+      "drill-pressure-start"
+    ],
+    "timer": {
+      "rounds": 3,
+      "workSeconds": 480,
+      "restSeconds": 90
+    }
   }
 ]
