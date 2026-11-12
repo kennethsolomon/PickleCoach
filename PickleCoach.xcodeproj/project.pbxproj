@@ -1,0 +1,634 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0521FB7D2B65CB0B5748D7A9 /* DiagramRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6121F36DD8DA4EC5C3262089 /* DiagramRenderer.swift */; };
+		0569ADA4FC7ECFC40D050643 /* ScoreEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CD2E9E54D09B163AB76798A /* ScoreEngine.swift */; };
+		08AC6946AC33F025B50EBBF4 /* DiagramLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BAFC38EA8FEF567E2D7DF40 /* DiagramLibrary.swift */; };
+		10EACEA8870B44A389F306C6 /* ScoreEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1284FC49225C1140E3490059 /* ScoreEngineTests.swift */; };
+		169D0D1FFDCB6CF4966E54A2 /* DiagramModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78ED2AF92D93FCB898129D66 /* DiagramModel.swift */; };
+		1EE4DFD0C9E05EB07E833010 /* LearnView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0640CFC5A6C23DED4C1214 /* LearnView.swift */; };
+		23A93BF7C5F466A70403227B /* quiz.json in Resources */ = {isa = PBXBuildFile; fileRef = 6F9F88BFAADF0A1463C6FA35 /* quiz.json */; };
+		30E214E4720A2DB9BCD01BE4 /* DrillTimerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56CF6BBF06C0BC1A158305BF /* DrillTimerModel.swift */; };
+		34FC89F598A12EC470F0DBAD /* ScoreKeeperView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E83BA6202659898F7F4610D /* ScoreKeeperView.swift */; };
+		3C902B53491BCA0641A7421B /* PickleCoachApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D274BD7C7BB5709DF88842 /* PickleCoachApp.swift */; };
+		477DF100718F90EA4F4B69A2 /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D26AABD5A066C9E95F64F4 /* QuizView.swift */; };
+		51993A57328FF72397F837F4 /* drills.json in Resources */ = {isa = PBXBuildFile; fileRef = 527D6F4E41F5E393382BBE2D /* drills.json */; };
+		5714AD64E4B05313EDAFF1AE /* ContentTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8F478C8B90F92CF4284F9C9 /* ContentTests.swift */; };
+		59FDF108247D124525E06771 /* KnowledgeBaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E558AD66FBA6CAC1F65DC205 /* KnowledgeBaseTests.swift */; };
+		67D1679CF75D4A7464EC1096 /* Poses.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44A831D83A96173F6A9EBC2A /* Poses.swift */; };
+		73718478C71AEE2C25D41BE1 /* RulesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D094A6E01233E8F8BA9E54DE /* RulesView.swift */; };
+		8450103514A2618A19442309 /* KnowledgeBase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88CC7B43B631153847678505 /* KnowledgeBase.swift */; };
+		84E3C92A63CAB43343E88DB8 /* CoachView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5589B6F8B6D7B11DB48D1DA4 /* CoachView.swift */; };
+		8AC7DC442223564A7E467D45 /* lessons.json in Resources */ = {isa = PBXBuildFile; fileRef = 61FAC0A43EF049938F31E0A7 /* lessons.json */; };
+		8BABA90D2C5537867D873539 /* CoachModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F1CDD86B8E550709DDF00BB /* CoachModel.swift */; };
+		A485C369B2C39EEF894D9123 /* levels.json in Resources */ = {isa = PBXBuildFile; fileRef = 6B71600F86054B1E6128590A /* levels.json */; };
+		A757C83F752241255F274803 /* DiagramPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF825107353985E8772F01AB /* DiagramPlayerView.swift */; };
+		C350532D20BF1B43B2AC5731 /* Content.swift in Sources */ = {isa = PBXBuildFile; fileRef = 055A559F0CC495CEEF8C5357 /* Content.swift */; };
+		D4A0AE58C3A01C4BC7D3D3A1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A43CD660B4FC44A808A40F25 /* Assets.xcassets */; };
+		DA7C51EEF9A7432F7D268300 /* ProgressModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34016E1B2E6699FC2133EF83 /* ProgressModels.swift */; };
+		E0EED7A23A9EEBB78FEE6943 /* ContentLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 088D4C98AB8E482E4172E73F /* ContentLoader.swift */; };
+		E8B386D696A44E07C7F780C5 /* PracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 198B71722DB148E6D66AA5C8 /* PracticeView.swift */; };
+		F573F50D4F583379BBD8C47C /* rules.json in Resources */ = {isa = PBXBuildFile; fileRef = CD396B15247CD1499D6F992B /* rules.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0ABD531966EC0D1553EF05D2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 371C3C2DC46994038FCB337B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F637557692B6930074B3F45E;
+			remoteInfo = PickleCoach;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00D274BD7C7BB5709DF88842 /* PickleCoachApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PickleCoachApp.swift; sourceTree = "<group>"; };
+		055A559F0CC495CEEF8C5357 /* Content.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Content.swift; sourceTree = "<group>"; };
+		088D4C98AB8E482E4172E73F /* ContentLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentLoader.swift; sourceTree = "<group>"; };
+		0CD2E9E54D09B163AB76798A /* ScoreEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreEngine.swift; sourceTree = "<group>"; };
+		1284FC49225C1140E3490059 /* ScoreEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreEngineTests.swift; sourceTree = "<group>"; };
+		198B71722DB148E6D66AA5C8 /* PracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeView.swift; sourceTree = "<group>"; };
+		1F1CDD86B8E550709DDF00BB /* CoachModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachModel.swift; sourceTree = "<group>"; };
+		2E83BA6202659898F7F4610D /* ScoreKeeperView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreKeeperView.swift; sourceTree = "<group>"; };
+		34016E1B2E6699FC2133EF83 /* ProgressModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressModels.swift; sourceTree = "<group>"; };
+		34C14D3E81800EDE6AE27BAA /* PickleCoach.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PickleCoach.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		44A831D83A96173F6A9EBC2A /* Poses.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Poses.swift; sourceTree = "<group>"; };
+		527D6F4E41F5E393382BBE2D /* drills.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = drills.json; sourceTree = "<group>"; };
+		5589B6F8B6D7B11DB48D1DA4 /* CoachView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachView.swift; sourceTree = "<group>"; };
+		56CF6BBF06C0BC1A158305BF /* DrillTimerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillTimerModel.swift; sourceTree = "<group>"; };
+		57D26AABD5A066C9E95F64F4 /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizView.swift; sourceTree = "<group>"; };
+		6121F36DD8DA4EC5C3262089 /* DiagramRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagramRenderer.swift; sourceTree = "<group>"; };
+		61FAC0A43EF049938F31E0A7 /* lessons.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lessons.json; sourceTree = "<group>"; };
+		6B71600F86054B1E6128590A /* levels.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = levels.json; sourceTree = "<group>"; };
+		6F9F88BFAADF0A1463C6FA35 /* quiz.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = quiz.json; sourceTree = "<group>"; };
+		78ED2AF92D93FCB898129D66 /* DiagramModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagramModel.swift; sourceTree = "<group>"; };
+		7F0640CFC5A6C23DED4C1214 /* LearnView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnView.swift; sourceTree = "<group>"; };
+		88CC7B43B631153847678505 /* KnowledgeBase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeBase.swift; sourceTree = "<group>"; };
+		8BAFC38EA8FEF567E2D7DF40 /* DiagramLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagramLibrary.swift; sourceTree = "<group>"; };
+		A43CD660B4FC44A808A40F25 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A8F478C8B90F92CF4284F9C9 /* ContentTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentTests.swift; sourceTree = "<group>"; };
+		AF825107353985E8772F01AB /* DiagramPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagramPlayerView.swift; sourceTree = "<group>"; };
+		CD396B15247CD1499D6F992B /* rules.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = rules.json; sourceTree = "<group>"; };
+		CF88DB0438989CC652014431 /* PickleCoachTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PickleCoachTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D094A6E01233E8F8BA9E54DE /* RulesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RulesView.swift; sourceTree = "<group>"; };
+		E558AD66FBA6CAC1F65DC205 /* KnowledgeBaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeBaseTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0B18CEE52D177E207BE18A91 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				34C14D3E81800EDE6AE27BAA /* PickleCoach.app */,
+				CF88DB0438989CC652014431 /* PickleCoachTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0C86E4439410AF3E60E3BF0E /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				88CC7B43B631153847678505 /* KnowledgeBase.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		1EC6DC919E9952DA7A6A9F6C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				00D274BD7C7BB5709DF88842 /* PickleCoachApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		435E0F07DD33C30345632913 /* Rules */ = {
+			isa = PBXGroup;
+			children = (
+				D094A6E01233E8F8BA9E54DE /* RulesView.swift */,
+			);
+			path = Rules;
+			sourceTree = "<group>";
+		};
+		560D6060B9B00FA12D99B835 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				055A559F0CC495CEEF8C5357 /* Content.swift */,
+				088D4C98AB8E482E4172E73F /* ContentLoader.swift */,
+				34016E1B2E6699FC2133EF83 /* ProgressModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6877F592FD92F71D4AE49798 /* Learn */ = {
+			isa = PBXGroup;
+			children = (
+				7F0640CFC5A6C23DED4C1214 /* LearnView.swift */,
+			);
+			path = Learn;
+			sourceTree = "<group>";
+		};
+		8F2503D95AB470597145CB7C /* Score */ = {
+			isa = PBXGroup;
+			children = (
+				0CD2E9E54D09B163AB76798A /* ScoreEngine.swift */,
+			);
+			path = Score;
+			sourceTree = "<group>";
+		};
+		95948D5A25C914D7C7E511CF /* Content */ = {
+			isa = PBXGroup;
+			children = (
+				527D6F4E41F5E393382BBE2D /* drills.json */,
+				61FAC0A43EF049938F31E0A7 /* lessons.json */,
+				6B71600F86054B1E6128590A /* levels.json */,
+				6F9F88BFAADF0A1463C6FA35 /* quiz.json */,
+				CD396B15247CD1499D6F992B /* rules.json */,
+			);
+			path = Content;
+			sourceTree = "<group>";
+		};
+		9B4601BB3593891059503122 = {
+			isa = PBXGroup;
+			children = (
+				EA9E60B7D30BE9B76660A54E /* PickleCoach */,
+				ED9466FF5086D5CD47EF4D8C /* PickleCoachTests */,
+				0B18CEE52D177E207BE18A91 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C3EDFD1AFF2F53D03EF0827C /* Diagrams */ = {
+			isa = PBXGroup;
+			children = (
+				8BAFC38EA8FEF567E2D7DF40 /* DiagramLibrary.swift */,
+				78ED2AF92D93FCB898129D66 /* DiagramModel.swift */,
+				AF825107353985E8772F01AB /* DiagramPlayerView.swift */,
+				6121F36DD8DA4EC5C3262089 /* DiagramRenderer.swift */,
+				44A831D83A96173F6A9EBC2A /* Poses.swift */,
+			);
+			path = Diagrams;
+			sourceTree = "<group>";
+		};
+		C6CF07DC8418D413DA2558BA /* Score */ = {
+			isa = PBXGroup;
+			children = (
+				2E83BA6202659898F7F4610D /* ScoreKeeperView.swift */,
+			);
+			path = Score;
+			sourceTree = "<group>";
+		};
+		D89871A91C0E992009347560 /* Coach */ = {
+			isa = PBXGroup;
+			children = (
+				1F1CDD86B8E550709DDF00BB /* CoachModel.swift */,
+				5589B6F8B6D7B11DB48D1DA4 /* CoachView.swift */,
+			);
+			path = Coach;
+			sourceTree = "<group>";
+		};
+		E61836404E723528D5D3EEC5 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A43CD660B4FC44A808A40F25 /* Assets.xcassets */,
+				95948D5A25C914D7C7E511CF /* Content */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EA9E60B7D30BE9B76660A54E /* PickleCoach */ = {
+			isa = PBXGroup;
+			children = (
+				1EC6DC919E9952DA7A6A9F6C /* App */,
+				C3EDFD1AFF2F53D03EF0827C /* Diagrams */,
+				F0C40174A3409DFBD8AB52EF /* Features */,
+				560D6060B9B00FA12D99B835 /* Models */,
+				E61836404E723528D5D3EEC5 /* Resources */,
+				8F2503D95AB470597145CB7C /* Score */,
+				0C86E4439410AF3E60E3BF0E /* Search */,
+			);
+			path = PickleCoach;
+			sourceTree = "<group>";
+		};
+		ED9466FF5086D5CD47EF4D8C /* PickleCoachTests */ = {
+			isa = PBXGroup;
+			children = (
+				A8F478C8B90F92CF4284F9C9 /* ContentTests.swift */,
+				E558AD66FBA6CAC1F65DC205 /* KnowledgeBaseTests.swift */,
+				1284FC49225C1140E3490059 /* ScoreEngineTests.swift */,
+			);
+			path = PickleCoachTests;
+			sourceTree = "<group>";
+		};
+		EE551744C1757FD1B85EF86C /* Practice */ = {
+			isa = PBXGroup;
+			children = (
+				56CF6BBF06C0BC1A158305BF /* DrillTimerModel.swift */,
+				198B71722DB148E6D66AA5C8 /* PracticeView.swift */,
+				57D26AABD5A066C9E95F64F4 /* QuizView.swift */,
+			);
+			path = Practice;
+			sourceTree = "<group>";
+		};
+		F0C40174A3409DFBD8AB52EF /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				D89871A91C0E992009347560 /* Coach */,
+				6877F592FD92F71D4AE49798 /* Learn */,
+				EE551744C1757FD1B85EF86C /* Practice */,
+				435E0F07DD33C30345632913 /* Rules */,
+				C6CF07DC8418D413DA2558BA /* Score */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		25C890CED80B9F7F80E67BC9 /* PickleCoachTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 17EAB9D3F63D914AF2574723 /* Build configuration list for PBXNativeTarget "PickleCoachTests" */;
+			buildPhases = (
+				4BA0329DCC3EDA3F2260E18C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				312F16E343459DA133CC6CC5 /* PBXTargetDependency */,
+			);
+			name = PickleCoachTests;
+			packageProductDependencies = (
+			);
+			productName = PickleCoachTests;
+			productReference = CF88DB0438989CC652014431 /* PickleCoachTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F637557692B6930074B3F45E /* PickleCoach */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 16D1EFAE943B8E2FBF4D7B70 /* Build configuration list for PBXNativeTarget "PickleCoach" */;
+			buildPhases = (
+				318FD0CB39FF7B576C4C9D66 /* Sources */,
+				FF6EF09B67AAC63CAD2FA535 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PickleCoach;
+			packageProductDependencies = (
+			);
+			productName = PickleCoach;
+			productReference = 34C14D3E81800EDE6AE27BAA /* PickleCoach.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		371C3C2DC46994038FCB337B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					25C890CED80B9F7F80E67BC9 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					F637557692B6930074B3F45E = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 6C3058532D46534BEE700127 /* Build configuration list for PBXProject "PickleCoach" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9B4601BB3593891059503122;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0B18CEE52D177E207BE18A91 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F637557692B6930074B3F45E /* PickleCoach */,
+				25C890CED80B9F7F80E67BC9 /* PickleCoachTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FF6EF09B67AAC63CAD2FA535 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4A0AE58C3A01C4BC7D3D3A1 /* Assets.xcassets in Resources */,
+				51993A57328FF72397F837F4 /* drills.json in Resources */,
+				8AC7DC442223564A7E467D45 /* lessons.json in Resources */,
+				A485C369B2C39EEF894D9123 /* levels.json in Resources */,
+				23A93BF7C5F466A70403227B /* quiz.json in Resources */,
+				F573F50D4F583379BBD8C47C /* rules.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		318FD0CB39FF7B576C4C9D66 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8BABA90D2C5537867D873539 /* CoachModel.swift in Sources */,
+				84E3C92A63CAB43343E88DB8 /* CoachView.swift in Sources */,
+				C350532D20BF1B43B2AC5731 /* Content.swift in Sources */,
+				E0EED7A23A9EEBB78FEE6943 /* ContentLoader.swift in Sources */,
+				08AC6946AC33F025B50EBBF4 /* DiagramLibrary.swift in Sources */,
+				169D0D1FFDCB6CF4966E54A2 /* DiagramModel.swift in Sources */,
+				A757C83F752241255F274803 /* DiagramPlayerView.swift in Sources */,
+				0521FB7D2B65CB0B5748D7A9 /* DiagramRenderer.swift in Sources */,
+				30E214E4720A2DB9BCD01BE4 /* DrillTimerModel.swift in Sources */,
+				8450103514A2618A19442309 /* KnowledgeBase.swift in Sources */,
+				1EE4DFD0C9E05EB07E833010 /* LearnView.swift in Sources */,
+				3C902B53491BCA0641A7421B /* PickleCoachApp.swift in Sources */,
+				67D1679CF75D4A7464EC1096 /* Poses.swift in Sources */,
+				E8B386D696A44E07C7F780C5 /* PracticeView.swift in Sources */,
+				DA7C51EEF9A7432F7D268300 /* ProgressModels.swift in Sources */,
+				477DF100718F90EA4F4B69A2 /* QuizView.swift in Sources */,
+				73718478C71AEE2C25D41BE1 /* RulesView.swift in Sources */,
+				0569ADA4FC7ECFC40D050643 /* ScoreEngine.swift in Sources */,
+				34FC89F598A12EC470F0DBAD /* ScoreKeeperView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4BA0329DCC3EDA3F2260E18C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5714AD64E4B05313EDAFF1AE /* ContentTests.swift in Sources */,
+				59FDF108247D124525E06771 /* KnowledgeBaseTests.swift in Sources */,
+				10EACEA8870B44A389F306C6 /* ScoreEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		312F16E343459DA133CC6CC5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F637557692B6930074B3F45E /* PickleCoach */;
+			targetProxy = 0ABD531966EC0D1553EF05D2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6F7B10B89FA12971E3D0E264 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PickleCoach;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kennethsolomon.PickleCoach;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		85AB699274E31E58D8B641E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kennethsolomon.PickleCoachTests;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PickleCoach.app/PickleCoach";
+			};
+			name = Debug;
+		};
+		A42C81FF1B3817A59877AB51 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PickleCoach;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kennethsolomon.PickleCoach;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BED32EA7F580787F61A7700A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		E78522A4181919D9F258A9C2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		FFCE38EDC4662BF485058F3D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kennethsolomon.PickleCoachTests;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PickleCoach.app/PickleCoach";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		16D1EFAE943B8E2FBF4D7B70 /* Build configuration list for PBXNativeTarget "PickleCoach" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A42C81FF1B3817A59877AB51 /* Debug */,
+				6F7B10B89FA12971E3D0E264 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		17EAB9D3F63D914AF2574723 /* Build configuration list for PBXNativeTarget "PickleCoachTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				85AB699274E31E58D8B641E3 /* Debug */,
+				FFCE38EDC4662BF485058F3D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6C3058532D46534BEE700127 /* Build configuration list for PBXProject "PickleCoach" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BED32EA7F580787F61A7700A /* Debug */,
+				E78522A4181919D9F258A9C2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 371C3C2DC46994038FCB337B /* Project object */;
+}

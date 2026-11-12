@@ -1,0 +1,405 @@
+[
+  {
+    "id": "court-zones",
+    "levelId": "l20",
+    "title": "The Court & Its Zones",
+    "category": "Fundamentals",
+    "summary": "Know where you are on the court. The baseline is for serving and returning, the transition zone is for moving through, and the kitchen line is where most points are won.",
+    "diagrams": ["court-overview"],
+    "steps": [
+      "Baseline: you serve from behind it, and you wait behind it for the return when your team is serving.",
+      "Transition zone ('no-man's land'): the middle of the court. Move through it quickly, and don't stay there.",
+      "Kitchen line: stand with your toes just behind it. This is the strongest position in pickleball.",
+      "Kitchen: no volleys here, but you can step in to hit balls that bounced short."
+    ],
+    "cues": ["Serve deep, return deep, then get to the line.", "Whoever controls the kitchen line usually wins the point."],
+    "mistakes": ["Staying back at the baseline after returning serve.", "Stopping in the middle of the court where balls land at your feet."],
+    "drillIds": ["d-shadow-footwork"]
+  },
+  {
+    "id": "grip",
+    "levelId": "l20",
+    "title": "Grip: Continental",
+    "category": "Fundamentals",
+    "summary": "The continental ('handshake') grip lets you hit forehands, backhands, volleys and serves without switching grips. That's exactly what you need in fast exchanges.",
+    "diagrams": [],
+    "steps": [
+      "Hold the paddle with the face on edge, perpendicular to the ground.",
+      "Shake hands with the handle. The V between your thumb and index finger sits on top of the handle's edge.",
+      "Grip pressure: about 3–4 out of 10. Loose hands give you soft shots and fast reactions.",
+      "Choke up slightly (hand a little up the handle) for more control at the kitchen line."
+    ],
+    "cues": ["Shake hands with the paddle.", "Hold it like a bird. Don't crush it."],
+    "mistakes": ["Frying-pan grip (paddle face flat to the sky), which wrecks your backhand.", "Squeezing hard, which makes soft shots pop up."],
+    "drillIds": ["d-wall-rally"]
+  },
+  {
+    "id": "ready-position",
+    "levelId": "l20",
+    "title": "Ready Position",
+    "category": "Footwork",
+    "summary": "A balanced athletic stance lets you react to anything. Set it up between every shot.",
+    "diagrams": ["ready-stance"],
+    "steps": [
+      "Feet slightly wider than your shoulders, weight on the balls of your feet.",
+      "Bend your knees, push your hips back a little, and keep your chest up. Picture sitting on a tall stool.",
+      "Hold the paddle out in front at chest height, with the tip up and slightly toward your backhand.",
+      "Keep your free hand up for balance.",
+      "Get back to this position after every shot, before your opponent hits."
+    ],
+    "cues": ["Knees bent, paddle up.", "Paddle in front, not at your side."],
+    "mistakes": ["Standing straight-legged.", "Letting the paddle drop to your knees between shots.", "Leaning on your heels."],
+    "drillIds": ["d-shadow-footwork"]
+  },
+  {
+    "id": "serve",
+    "levelId": "l20",
+    "title": "The Serve",
+    "category": "Shots",
+    "summary": "The serve only starts the point. Aim for a deep, consistent serve rather than an ace.",
+    "diagrams": ["serve-motion", "serve-diagonal"],
+    "steps": [
+      "Stand behind the baseline on the correct side for the score, turned slightly sideways to your target.",
+      "Hold the ball out in front at about waist height, away from your body.",
+      "Swing low to high, like a pendulum, with the paddle head below your wrist at contact.",
+      "Hit the ball below your waist and follow through toward the target.",
+      "Aim deep, about 3 ft from the opponent's baseline, near the middle or at their backhand."
+    ],
+    "cues": ["Low to high.", "Deep beats fast.", "Watch the ball hit the paddle."],
+    "mistakes": ["Hitting the ball above the waist, which is illegal.", "Trying to blast it and missing long.", "Serving short, which lets the returner rush the net easily."],
+    "drillIds": ["d-serve-targets"]
+  },
+  {
+    "id": "return",
+    "levelId": "l20",
+    "title": "Return of Serve",
+    "category": "Shots",
+    "summary": "Hit a deep, high return, then run to the kitchen line. The return buys you time to get there.",
+    "diagrams": ["return-and-approach", "two-bounce"],
+    "steps": [
+      "Stand a step or two behind your baseline so the serve doesn't jam you.",
+      "Let the serve bounce (two-bounce rule).",
+      "Hit a deep return with some height. Deep matters more than hard.",
+      "Move forward right away to the kitchen line while the ball travels.",
+      "Split step as the server's team hits their third shot."
+    ],
+    "cues": ["Deep and go.", "Return, run, split."],
+    "mistakes": ["Hitting a short, hard return that's easy to attack.", "Admiring your shot instead of moving forward."],
+    "drillIds": ["d-return-approach"]
+  },
+  {
+    "id": "split-step",
+    "levelId": "l25",
+    "title": "Split Step",
+    "category": "Footwork",
+    "summary": "A small hop timed to your opponent's contact. It loads your legs so you can push off in any direction.",
+    "diagrams": ["split-step"],
+    "steps": [
+      "As you move forward, watch your opponent's paddle.",
+      "Just before they hit, make a small hop, only an inch or two off the ground.",
+      "Land on the balls of both feet, slightly wider than your shoulders, knees bent.",
+      "Read where the ball is going and push off toward it."
+    ],
+    "cues": ["Hop when they hit.", "Land wide, land low."],
+    "mistakes": ["Running through your opponent's contact so you can't change direction.", "Jumping too high and landing late."],
+    "drillIds": ["d-shadow-footwork", "d-return-approach"]
+  },
+  {
+    "id": "lateral-movement",
+    "levelId": "l25",
+    "title": "Shuffle & Crossover Steps",
+    "category": "Footwork",
+    "summary": "Shuffle for short distances and stay square to the net. Use a crossover step to cover big distances fast.",
+    "diagrams": ["shuffle-step", "crossover-step"],
+    "steps": [
+      "Shuffle: step out with the lead foot, then bring the trail foot toward it. Never click your heels together.",
+      "Keep your hips and shoulders facing the net while you shuffle.",
+      "Crossover: for wide balls, turn your hips and cross the trail foot in front of the lead foot to cover more ground.",
+      "Recover with shuffles back toward the middle."
+    ],
+    "cues": ["Step–together, step–together.", "Wide ball: cross over."],
+    "mistakes": ["Crossing your feet on short moves and getting tangled.", "Reaching with your arm instead of moving your feet."],
+    "drillIds": ["d-shadow-footwork"]
+  },
+  {
+    "id": "groundstrokes",
+    "levelId": "l25",
+    "title": "Forehand & Backhand Groundstrokes",
+    "category": "Shots",
+    "summary": "These are smooth, compact swings from the baseline. Turn your shoulders, swing low to high, and finish toward your target.",
+    "diagrams": ["groundstroke"],
+    "steps": [
+      "Turn your shoulders early as the ball comes toward you.",
+      "Short backswing. Pickleball swings are smaller than tennis swings.",
+      "Contact the ball in front of your body, around knee to waist height.",
+      "Swing low to high and finish with the paddle pointing at your target.",
+      "Backhand: lead with your knuckles, keep the wrist firm, and use two hands if that helps."
+    ],
+    "cues": ["Turn, contact in front, finish high.", "Short back, long through."],
+    "mistakes": ["Hitting late beside or behind your body.", "Using too much wrist (flicking)."],
+    "drillIds": ["d-wall-rally", "d-cooperative-rally"]
+  },
+  {
+    "id": "dink",
+    "levelId": "l30",
+    "title": "The Dink",
+    "category": "Shots",
+    "summary": "A soft shot from the kitchen line that lands in your opponent's kitchen. Because it bounces low, they can't attack it.",
+    "diagrams": ["dink"],
+    "steps": [
+      "Stand at the kitchen line in a low, wide stance.",
+      "Paddle face slightly open, wrist firm.",
+      "Lift the ball with your shoulder like a pendulum, with no wrist flick.",
+      "Aim for the peak of the arc to be on your side of the net, so the ball drops into their kitchen.",
+      "Prefer cross-court dinks: the net is lower in the middle and you have more court to aim at."
+    ],
+    "cues": ["Lift, don't hit.", "Bend your knees, not your back.", "Peak on your side."],
+    "mistakes": ["Popping dinks up high so they get attacked.", "Standing straight and reaching with your arm.", "Dinking into the net by swinging down."],
+    "drillIds": ["d-crosscourt-dink", "d-skinny-singles"]
+  },
+  {
+    "id": "get-to-line",
+    "levelId": "l30",
+    "title": "Getting to the Kitchen Line",
+    "category": "Strategy",
+    "summary": "Most points are won by the team at the kitchen line. The receiving team gets there first. The serving team has to earn it with a good third shot.",
+    "diagrams": ["return-and-approach", "transition-reset"],
+    "steps": [
+      "Receiving team: return deep, then both players move up to the line.",
+      "Serving team: stay back until the return bounces, then hit a third shot that lets you move forward.",
+      "Move up during the time your shot is in the air. Stop and split step when the opponent hits.",
+      "If the ball comes at your feet in the middle of the court, reset it softly and keep moving forward."
+    ],
+    "cues": ["Hit, move, split.", "Earn the line."],
+    "mistakes": ["Charging the net behind a bad shot.", "Stopping halfway and staying there."],
+    "drillIds": ["d-return-approach", "d-transition-reset"]
+  },
+  {
+    "id": "partner-positioning",
+    "levelId": "l30",
+    "title": "Doubles Positioning: The Rope",
+    "category": "Strategy",
+    "summary": "Picture a 10 ft rope tied between you and your partner. Move together, so the gap in the middle stays closed.",
+    "diagrams": ["partner-shift"],
+    "steps": [
+      "When the ball goes to one sideline, both players shift that way.",
+      "The player closer to the ball covers the line. The other covers the middle.",
+      "Middle balls: the player with their forehand in the middle usually takes it. Call 'mine' or 'yours'.",
+      "Move up and back together, side by side, instead of one up and one back."
+    ],
+    "cues": ["Shift with the ball.", "Close the middle."],
+    "mistakes": ["One partner at the net and one at the baseline.", "Both players going for the middle ball, or neither."],
+    "drillIds": ["d-cooperative-rally"]
+  },
+  {
+    "id": "third-shot-drop",
+    "levelId": "l35",
+    "title": "Third-Shot Drop",
+    "category": "Shots",
+    "summary": "The serving team's key shot. It's a soft arc from the baseline that lands in the opponent's kitchen, which gives you time to move up.",
+    "diagrams": ["third-shot-drop"],
+    "steps": [
+      "Get behind the ball early, with your knees bent.",
+      "Open the paddle face slightly and swing low to high with your shoulder.",
+      "Aim for the peak of the arc to be a few feet above the net, on your side.",
+      "Aim cross-court or at the middle, about 1–2 ft into their kitchen.",
+      "Watch it: if it's good, move forward. If it's high, stay back and get ready to defend."
+    ],
+    "cues": ["Arc, don't drive.", "Lift through the ball.", "Good drop → go."],
+    "mistakes": ["Hitting it too flat so it lands in the net or at the opponent's feet for an easy volley.", "Running forward after a bad drop."],
+    "drillIds": ["d-drop-ladder", "d-drive-drop"]
+  },
+  {
+    "id": "volley",
+    "levelId": "l35",
+    "title": "Volleys: Block & Punch",
+    "category": "Shots",
+    "summary": "Volleys at the line are compact. Block hard balls back softly, and punch high balls with a short forward push.",
+    "diagrams": ["volley-punch"],
+    "steps": [
+      "Paddle up in front. Most volleys at the line are backhands, so keep the paddle slightly toward that side.",
+      "Block: meet the ball with a firm wrist and a soft grip, with almost no swing.",
+      "Punch: a short push forward (about 6 inches) through the ball, then reset.",
+      "Hit the ball in front of your body, not beside you."
+    ],
+    "cues": ["Short and in front.", "Firm wrist, soft grip."],
+    "mistakes": ["Taking a big backswing at the net.", "Swinging at balls that are going out. Let them go."],
+    "drillIds": ["d-volley-hands"]
+  },
+  {
+    "id": "reset",
+    "levelId": "l35",
+    "title": "The Reset",
+    "category": "Shots",
+    "summary": "A reset turns a hard, attacking ball into a soft one that lands in the kitchen. It neutralizes the point so you can get to the line.",
+    "diagrams": ["transition-reset"],
+    "steps": [
+      "Stay low and stop moving (split step) before the ball arrives.",
+      "Paddle out in front with a loose grip, face slightly open.",
+      "Absorb the pace, like catching an egg. There's almost no swing.",
+      "Aim the ball into the kitchen, then keep moving forward."
+    ],
+    "cues": ["Catch the egg.", "Soft hands, low body."],
+    "mistakes": ["Swinging hard at a hard ball.", "Resetting while still running forward."],
+    "drillIds": ["d-transition-reset"]
+  },
+  {
+    "id": "lob-overhead",
+    "levelId": "l35",
+    "title": "Lob & Overhead",
+    "category": "Shots",
+    "summary": "A good lob goes over a player at the kitchen line and lands deep. Against a lob, turn sideways, get under it, and smash it.",
+    "diagrams": ["lob-overhead"],
+    "steps": [
+      "Offensive lob: disguise it like a dink, then lift it high over your opponent's backhand shoulder.",
+      "Lob from the kitchen line when your opponents are leaning forward. It's risky from the baseline.",
+      "Overhead: turn sideways, point at the ball with your free hand, and move back with shuffle or crossover steps.",
+      "Hit the ball in front of you at full reach and snap down toward the opponent's feet or the middle.",
+      "Never backpedal facing the net. Turn and move."
+    ],
+    "cues": ["Lob over the backhand shoulder.", "Turn, point, smash."],
+    "mistakes": ["Short lobs that get smashed.", "Backpedaling and falling backward."],
+    "drillIds": ["d-lob-overhead"]
+  },
+  {
+    "id": "drive",
+    "levelId": "l40",
+    "title": "Drives & the Third-Shot Drive",
+    "category": "Shots",
+    "summary": "A low, fast topspin groundstroke. Use a third-shot drive to force a weak reply, then follow it with a drop.",
+    "diagrams": ["drive"],
+    "steps": [
+      "Turn your shoulders early and take a medium backswing.",
+      "Brush low to high for topspin so the ball dips after it crosses the net.",
+      "Aim low over the net, at a player's feet or their backhand hip.",
+      "Follow up with a 5th-shot drop (or another drive if their reply pops up).",
+      "Mix drives and drops so your opponents can't predict you."
+    ],
+    "cues": ["Brush up, keep it low.", "Drive, then drop."],
+    "mistakes": ["Driving every ball as hard as possible.", "Driving flat balls that sail long."],
+    "drillIds": ["d-drive-drop"]
+  },
+  {
+    "id": "speed-ups",
+    "levelId": "l40",
+    "title": "Speed-Ups & Counters",
+    "category": "Strategy",
+    "summary": "Attack balls that bounce above net height. Defend by keeping the paddle up and the swing compact.",
+    "diagrams": ["volley-punch"],
+    "steps": [
+      "Attack balls at net height or higher. Don't attack a low ball, because you'd have to hit up.",
+      "Target your opponent's paddle-side hip or shoulder. Those are the hardest spots to defend.",
+      "Speed-up: use a quick roll or punch, not a big swing.",
+      "Counter: paddle in front, block or counter-punch toward their feet.",
+      "After you attack, expect the ball to come back. Reset to the ready position."
+    ],
+    "cues": ["High ball: attack. Low ball: dink.", "Hip or shoulder."],
+    "mistakes": ["Attacking low dinks into the net or long.", "Watching your shot instead of resetting."],
+    "drillIds": ["d-speedup-counter"]
+  },
+  {
+    "id": "stacking",
+    "levelId": "l40",
+    "title": "Stacking",
+    "category": "Strategy",
+    "summary": "Stacking lets a team keep players on their preferred sides, like forehands in the middle or a lefty and righty arranged well, while still serving and receiving from the legal positions.",
+    "diagrams": ["stacking"],
+    "steps": [
+      "Both partners start on the same half of the court, behind or beside each other.",
+      "The correct server or receiver stands in the legal spot. Their partner waits just outside the court on the same side.",
+      "After the serve or return, the partner slides across to their preferred side.",
+      "Track who must serve and receive by score. Use a hand signal to tell your partner if you're switching.",
+      "Start with 'half stacking', where you only stack when serving, before stacking full games."
+    ],
+    "cues": ["Legal spot first, then switch.", "Call the switch."],
+    "mistakes": ["Losing track of the correct server or receiver.", "Switching too slowly so the middle is left open."],
+    "drillIds": ["d-stack-walkthrough"]
+  },
+  {
+    "id": "spin",
+    "levelId": "l45",
+    "title": "Spin: Topspin & Slice",
+    "category": "Shots",
+    "summary": "Topspin makes the ball dip and kick forward. Slice (backspin) makes it skid and stay low. Use spin to move and pressure your opponents.",
+    "diagrams": ["groundstroke"],
+    "steps": [
+      "Topspin: start with the paddle below the ball and brush up and forward. Use it for drives, rolls and topspin dinks.",
+      "Slice: start above the ball with the face slightly open and brush down and forward. Use it for low skidding dinks and drops.",
+      "Spin comes from the angle of your swing path, not from more power.",
+      "Practice controlled spin in dinks before using it on drives."
+    ],
+    "cues": ["Brush, don't bash.", "Low to high = topspin. High to low = slice."],
+    "mistakes": ["Trying to add spin with your wrist.", "Spin without any target."],
+    "drillIds": ["d-crosscourt-dink"]
+  },
+  {
+    "id": "erne",
+    "levelId": "l45",
+    "title": "The Erne",
+    "category": "Shots",
+    "summary": "An erne is a volley hit from outside the sideline, next to the net, after you jump over the kitchen corner or run around it. It catches opponents who dink down the line.",
+    "diagrams": ["erne"],
+    "steps": [
+      "Watch for an opponent dinking down your sideline.",
+      "Move outside the sideline, either by jumping over the kitchen corner or by stepping around it outside the court.",
+      "Both feet must land outside the kitchen. Being outside the sideline and beside the net is fine.",
+      "Volley the ball before it bounces, angled down toward their feet or the open court.",
+      "Don't touch the net or cross onto their side before you hit the ball."
+    ],
+    "cues": ["Read the line dink.", "Jump the corner, volley down."],
+    "mistakes": ["Landing in the kitchen, which is a fault.", "Going too early so they see it coming and change direction."],
+    "drillIds": ["d-erne-feed"]
+  },
+  {
+    "id": "poaching",
+    "levelId": "l45",
+    "title": "Poaching",
+    "category": "Strategy",
+    "summary": "Poaching means crossing into your partner's half to take a ball you can attack, usually a weak middle ball or a high third shot.",
+    "diagrams": ["partner-shift"],
+    "steps": [
+      "Look for high, soft balls drifting toward the middle.",
+      "Move early and decisively. A half poach is the worst choice.",
+      "Call 'switch', or agree on a signal beforehand.",
+      "Your partner fills your open side right away."
+    ],
+    "cues": ["Commit or don't go.", "Call it, then cover it."],
+    "mistakes": ["Poaching low balls you can't attack.", "Leaving your side open because your partner didn't know you were going."],
+    "drillIds": ["d-speedup-counter"]
+  },
+  {
+    "id": "atp",
+    "levelId": "l50",
+    "title": "Around the Post (ATP)",
+    "category": "Shots",
+    "summary": "When a ball bounces wide outside the sideline, you can hit it around the outside of the net post instead of over the net. It can land low in their court.",
+    "diagrams": ["atp"],
+    "steps": [
+      "Spot a ball bouncing wide, past the sideline, near the net.",
+      "Run outside the court along the sideline, staying on your side.",
+      "Let the ball travel past the net post, then hit it around the post with a flat or slightly topspin swing.",
+      "The ball doesn't need to go over the net, but it must land in their court."
+    ],
+    "cues": ["Wide ball: chase it out.", "Let it get past the post."],
+    "mistakes": ["Hitting the ball before it's wide enough and hitting the post.", "Touching the post or net during the shot."],
+    "drillIds": ["d-atp-feed"]
+  },
+  {
+    "id": "mental-game",
+    "levelId": "l50",
+    "title": "Mental Game & Match Strategy",
+    "category": "Strategy",
+    "summary": "At high levels, matches are won with patience, scouting and staying calm on big points.",
+    "diagrams": [],
+    "steps": [
+      "Warm-up scouting: check each opponent's backhand, how they handle speed, and whether they move well.",
+      "Game plan: decide on a default (for example, dink to the weaker player and drop the 3rd shot) and a backup plan.",
+      "Between points: breathe out slowly, reset your grip, and say one cue word ('low', 'patient').",
+      "Unforced errors lose more points than winners win. Play percentage shots when the score is close.",
+      "Use time-outs to stop the other team's momentum, not only when you're tired."
+    ],
+    "cues": ["Next point.", "Patient, then aggressive."],
+    "mistakes": ["Going for winners from bad positions.", "Dwelling on the last error."],
+    "drillIds": ["d-pressure-points"]
+  }
+]

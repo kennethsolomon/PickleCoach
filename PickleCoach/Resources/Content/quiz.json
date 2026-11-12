@@ -1,0 +1,202 @@
+[
+  {
+    "id": "q1",
+    "question": "What score is called to start a doubles game?",
+    "options": ["0-0", "0-0-1", "0-0-2", "0-0-start"],
+    "answerIndex": 2,
+    "explanation": "The team serving first only gets one server in its first turn, so the game starts at '0-0-2'.",
+    "ruleTopicId": "calling-score"
+  },
+  {
+    "id": "q2",
+    "question": "Your serve lands on the kitchen line. What happens?",
+    "options": ["It's in", "It's out (fault)", "Replay the serve", "It's in only in singles"],
+    "answerIndex": 1,
+    "explanation": "The kitchen line counts as part of the kitchen, and a serve must clear the kitchen. So a serve on the kitchen line is out.",
+    "ruleTopicId": "serve-placement"
+  },
+  {
+    "id": "q3",
+    "question": "A rally shot lands on the opponent's baseline. Is it in?",
+    "options": ["Yes, lines are in", "No, lines are out", "Only if both players agree", "Replay"],
+    "answerIndex": 0,
+    "explanation": "For rally shots, every line is in. The only line that's out is the kitchen line on a serve.",
+    "ruleTopicId": "in-or-out"
+  },
+  {
+    "id": "q4",
+    "question": "Your serve clips the top of the net and lands in the correct service court. What now?",
+    "options": ["Let, serve again", "Fault", "Ball is in play", "Point to the server"],
+    "answerIndex": 2,
+    "explanation": "There are no lets in pickleball. A serve that touches the net and lands in the correct court is in play.",
+    "ruleTopicId": "serve-placement"
+  },
+  {
+    "id": "q5",
+    "question": "Which of these is NOT required for a legal volley serve?",
+    "options": ["Paddle moving in an upward arc", "Contact below the waist", "Paddle head not above the wrist", "Ball must bounce first"],
+    "answerIndex": 3,
+    "explanation": "A volley serve is hit out of the air. The bounce is what defines a drop serve.",
+    "ruleTopicId": "volley-serve"
+  },
+  {
+    "id": "q6",
+    "question": "After the serve, who must let the ball bounce?",
+    "options": ["Only the receiver", "The receiver, then the serving team", "Nobody", "Only the server"],
+    "answerIndex": 1,
+    "explanation": "Two-bounce rule: the receiver lets the serve bounce, and then the serving team lets the return bounce.",
+    "ruleTopicId": "two-bounce"
+  },
+  {
+    "id": "q7",
+    "question": "Can you stand in the kitchen when you're not volleying?",
+    "options": ["No, never", "Yes, anytime", "Only in singles", "Only during the serve"],
+    "answerIndex": 1,
+    "explanation": "You can be in the kitchen at any time. You just can't volley while touching it.",
+    "ruleTopicId": "kitchen-myths"
+  },
+  {
+    "id": "q8",
+    "question": "You volley a winner, then your momentum carries you into the kitchen after the ball has bounced twice. Result?",
+    "options": ["Your point, since the ball was already dead", "Fault on you", "Replay", "Depends on the score"],
+    "answerIndex": 1,
+    "explanation": "Momentum from a volley that carries you into the kitchen is a fault, even after the ball is dead.",
+    "ruleTopicId": "kitchen-momentum"
+  },
+  {
+    "id": "q9",
+    "question": "You hit a short ball from inside the kitchen and stay there. The ball comes right back at you in the air. What must you do before you volley?",
+    "options": ["Nothing, just volley", "Get one foot out", "Get both feet outside the kitchen", "Jump and volley in the air"],
+    "answerIndex": 2,
+    "explanation": "After being in the kitchen, both feet must be back on the ground outside it before you can volley.",
+    "ruleTopicId": "kitchen-exit"
+  },
+  {
+    "id": "q10",
+    "question": "In doubles, your team's score is 5 (odd). Where is your team's starting server?",
+    "options": ["Right side", "Left side", "Anywhere", "Same side as last point"],
+    "answerIndex": 1,
+    "explanation": "The starting server is on the right when the team's score is even, and on the left when it's odd.",
+    "ruleTopicId": "doubles-rotation"
+  },
+  {
+    "id": "q11",
+    "question": "In singles, your score is 6. Which side do you serve from?",
+    "options": ["Right", "Left", "Either", "Same as receiver"],
+    "answerIndex": 0,
+    "explanation": "In singles, the server's even score (including 0) means serve from the right.",
+    "ruleTopicId": "singles-positions"
+  },
+  {
+    "id": "q12",
+    "question": "The ball hits your free (non-paddle) hand during a rally. What happens?",
+    "options": ["Legal hit", "Fault on you", "Replay", "Legal if it goes over the net"],
+    "answerIndex": 1,
+    "explanation": "Only the paddle, and the paddle hand below the wrist, can legally touch the ball. The free hand doesn't count.",
+    "ruleTopicId": "ball-hits-player"
+  },
+  {
+    "id": "q13",
+    "question": "You and your partner disagree on whether a ball was out. What's the call?",
+    "options": ["Out", "In", "Replay", "Ask spectators"],
+    "answerIndex": 1,
+    "explanation": "When partners disagree on a line call, the ball is in.",
+    "ruleTopicId": "line-call-ethics"
+  },
+  {
+    "id": "q14",
+    "question": "Is hitting the ball around the outside of the net post (not over the net) legal?",
+    "options": ["No, it must go over the net", "Yes", "Only on serves", "Only in singles"],
+    "answerIndex": 1,
+    "explanation": "A ball can be returned around the outside of the net post (ATP), as long as it lands in the opponent's court.",
+    "ruleTopicId": "ball-and-net"
+  },
+  {
+    "id": "q15",
+    "question": "After hitting a ball, your follow-through crosses over the net (without touching it). Result?",
+    "options": ["Fault", "Legal", "Replay", "Point to the opponents only in doubles"],
+    "answerIndex": 1,
+    "explanation": "You can cross the plane of the net after you've hit the ball, as part of that stroke. Just don't touch the net.",
+    "ruleTopicId": "player-and-net"
+  },
+  {
+    "id": "q16",
+    "question": "How long does the server have to serve after the score is called?",
+    "options": ["5 seconds", "10 seconds", "15 seconds", "No limit"],
+    "answerIndex": 1,
+    "explanation": "The server must serve within 10 seconds after the score call is finished.",
+    "ruleTopicId": "readiness"
+  },
+  {
+    "id": "q17",
+    "question": "Which is a valid 'not ready' signal?",
+    "options": ["Shouting 'wait!' after the serve", "Raising your paddle above your head before the score call", "Stepping into the kitchen", "Tapping the net"],
+    "answerIndex": 1,
+    "explanation": "Before the score call, you can raise your paddle or free hand above your head, or turn your back to the net.",
+    "ruleTopicId": "readiness"
+  },
+  {
+    "id": "q18",
+    "question": "You whiff and completely miss the ball. Can your partner still hit it?",
+    "options": ["No, it's a fault", "Yes, the ball is still live", "Only if it hasn't bounced", "Replay"],
+    "answerIndex": 1,
+    "explanation": "A complete miss doesn't end the rally. The ball is still live.",
+    "ruleTopicId": "double-hit-carry"
+  },
+  {
+    "id": "q19",
+    "question": "A ball from another court rolls onto yours mid-rally. What should happen?",
+    "options": ["Play on", "Call a hinder and replay", "Fault on the team nearest the ball", "Point to the serving team"],
+    "answerIndex": 1,
+    "explanation": "A stray ball is a hinder. Any player can call it, and the rally is replayed.",
+    "ruleTopicId": "hinders"
+  },
+  {
+    "id": "q20",
+    "question": "In side-out scoring, the receiving team wins a rally. Do they score a point?",
+    "options": ["Yes", "No", "Only in doubles", "Only after 10-10"],
+    "answerIndex": 1,
+    "explanation": "In standard scoring, only the serving side scores. The receivers win the serve instead.",
+    "ruleTopicId": "side-out-scoring"
+  },
+  {
+    "id": "q21",
+    "question": "During a drop serve, how many times may the ball bounce before you hit it?",
+    "options": ["Exactly once", "Up to twice", "Any number of times", "It must not bounce"],
+    "answerIndex": 2,
+    "explanation": "There's no limit on how many times or where the ball bounces before a drop serve.",
+    "ruleTopicId": "drop-serve"
+  },
+  {
+    "id": "q22",
+    "question": "In a single game to 11, when do the teams switch ends?",
+    "options": ["At 5", "When the first team reaches 6", "At 8", "They don't switch"],
+    "answerIndex": 1,
+    "explanation": "In a single game or tiebreaker to 11, players change ends when the first side reaches 6.",
+    "ruleTopicId": "tournament-basics"
+  },
+  {
+    "id": "q23",
+    "question": "Your opponent hits a ball that you clearly think is a carry. What can you do?",
+    "options": ["Call the fault and take the point", "Mention it after the rally. They decide.", "Demand a replay", "Ask a spectator"],
+    "answerIndex": 1,
+    "explanation": "Players may only enforce kitchen and service foot faults on opponents. For other faults, you can mention it, but the opponent makes the final decision.",
+    "ruleTopicId": "who-calls-faults"
+  },
+  {
+    "id": "q24",
+    "question": "Your hat falls into the kitchen as you hit a volley. Result?",
+    "options": ["Nothing, play on", "Fault on you", "Replay", "Fault only if the ball hits the hat"],
+    "answerIndex": 1,
+    "explanation": "Anything you wear or carry touching the kitchen while you volley counts as you touching it, so it's a fault.",
+    "ruleTopicId": "kitchen-volley-fault"
+  },
+  {
+    "id": "q25",
+    "question": "How many standard time-outs does each team get in a tournament game to 11?",
+    "options": ["1", "2", "3", "Unlimited"],
+    "answerIndex": 1,
+    "explanation": "Two 1-minute time-outs per game to 11 or 15, and three for a game to 21.",
+    "ruleTopicId": "tournament-basics"
+  }
+]

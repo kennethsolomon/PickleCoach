@@ -1,0 +1,93 @@
+[
+  {
+    "id": "l20",
+    "rating": "2.0",
+    "name": "First Steps",
+    "summary": "You're brand new. Focus on learning the court, the serve, and keeping the ball in play.",
+    "skills": [
+      { "id": "s20-court", "title": "Know the court", "detail": "Name the baseline, sidelines, centerline and kitchen, and explain what the kitchen is for." },
+      { "id": "s20-score", "title": "Call a doubles score", "detail": "Correctly call 'serving score – receiving score – server number', starting at 0-0-2." },
+      { "id": "s20-serve", "title": "Legal serve", "detail": "Hit a legal drop or volley serve that lands in the correct service court." },
+      { "id": "s20-twobounce", "title": "Two-bounce rule", "detail": "Let the serve and the return bounce every time without needing a reminder." },
+      { "id": "s20-grip", "title": "Continental grip", "detail": "Hold the paddle like a handshake, with the knuckle V on top of the handle." }
+    ]
+  },
+  {
+    "id": "l25",
+    "rating": "2.5",
+    "name": "Rally Builder",
+    "summary": "You can rally a little. Build consistency and start using a ready position.",
+    "skills": [
+      { "id": "s25-serve8", "title": "Serve 8 out of 10", "detail": "Land at least 8 out of 10 serves in, from either side." },
+      { "id": "s25-rally", "title": "5-shot rally", "detail": "Keep a cooperative rally going for 5+ shots from the baseline." },
+      { "id": "s25-ready", "title": "Ready position", "detail": "Get back into the ready position between shots: knees bent, paddle up in front." },
+      { "id": "s25-backhand", "title": "Basic backhand", "detail": "Return a ball to your backhand side over the net without running around it." },
+      { "id": "s25-deepreturn", "title": "Deep return", "detail": "Hit returns of serve that land in the back half of the court." }
+    ]
+  },
+  {
+    "id": "l30",
+    "rating": "3.0",
+    "name": "Fundamentals",
+    "summary": "You know the rules and where to stand. Now learn the soft game and get to the kitchen line.",
+    "skills": [
+      { "id": "s30-approach", "title": "Return and approach", "detail": "After returning serve, move to the kitchen line and split step before your opponent hits." },
+      { "id": "s30-dink10", "title": "10 dinks in a row", "detail": "Dink cross-court 10 times in a row with a partner without a mistake." },
+      { "id": "s30-positioning", "title": "Partner positioning", "detail": "Move side to side with your partner like you're connected by a rope." },
+      { "id": "s30-volley", "title": "Basic volley", "detail": "Block a medium-pace ball out of the air back over the net." },
+      { "id": "s30-splitstep", "title": "Split step", "detail": "Do a small hop to land balanced just as your opponent hits the ball." }
+    ]
+  },
+  {
+    "id": "l35",
+    "rating": "3.5",
+    "name": "Developing",
+    "summary": "You can hold a dink rally. Add the third-shot drop, resets, and smarter shot choices.",
+    "skills": [
+      { "id": "s35-drop", "title": "Third-shot drop", "detail": "Land 5 out of 10 third-shot drops in the kitchen from the baseline." },
+      { "id": "s35-reset", "title": "Reset from transition", "detail": "Soften a hard ball from mid-court so it drops into the opponent's kitchen." },
+      { "id": "s35-patience", "title": "Dink patience", "detail": "Win dink rallies by waiting for a high ball instead of attacking low balls." },
+      { "id": "s35-lob", "title": "Lob & overhead", "detail": "Hit a deep offensive lob, and smash a lob aimed at you with control." },
+      { "id": "s35-stack", "title": "Stacking basics", "detail": "Explain what stacking is and when a team would use it." }
+    ]
+  },
+  {
+    "id": "l40",
+    "rating": "4.0",
+    "name": "Strategic Player",
+    "summary": "You have the shots. Now choose them well: mix drives and drops, speed up at the right time, and target weaknesses.",
+    "skills": [
+      { "id": "s40-drivedrop", "title": "Drive & drop mix", "detail": "Use a third-shot drive followed by a fifth-shot drop to get to the kitchen line." },
+      { "id": "s40-speedup", "title": "Smart speed-ups", "detail": "Only attack balls above net height, and aim at the opponent's paddle-side hip or shoulder." },
+      { "id": "s40-counter", "title": "Counter-attack", "detail": "Block or counter a speed-up aimed at your body with a compact paddle." },
+      { "id": "s40-stack", "title": "Run a stack", "detail": "Stack with a partner through a full game without a position error." },
+      { "id": "s40-target", "title": "Target weaknesses", "detail": "Spot an opponent's weaker side and pick on it on purpose." }
+    ]
+  },
+  {
+    "id": "l45",
+    "rating": "4.5",
+    "name": "Advanced",
+    "summary": "Sharp footwork, spin control and quick hands. You make few unforced errors.",
+    "skills": [
+      { "id": "s45-spin", "title": "Spin dinks", "detail": "Hit topspin and slice dinks on purpose to move opponents." },
+      { "id": "s45-erne", "title": "Erne", "detail": "Volley legally from outside the sideline after jumping over or going around the kitchen corner." },
+      { "id": "s45-hands", "title": "Hand battles", "detail": "Win fast volley exchanges at the kitchen line with a compact backhand punch." },
+      { "id": "s45-poach", "title": "Poach", "detail": "Cross over to finish a ball in your partner's half, and communicate the switch." },
+      { "id": "s45-errors", "title": "Low error rate", "detail": "Play a full game with 3 or fewer unforced errors." }
+    ]
+  },
+  {
+    "id": "l50",
+    "rating": "5.0+",
+    "name": "Expert / Pro",
+    "summary": "You've mastered every shot, can turn defense into offense, and change tactics mid-match.",
+    "skills": [
+      { "id": "s50-atp", "title": "Around the post", "detail": "Recognize and finish a wide ball around the net post." },
+      { "id": "s50-defense", "title": "Defense to offense", "detail": "Turn a defensive reset into an attacking position within 2 shots." },
+      { "id": "s50-adapt", "title": "Adapt tactics", "detail": "Notice what isn't working and change your game plan in the middle of a game." },
+      { "id": "s50-mental", "title": "Mental routine", "detail": "Use a between-point reset routine and stay calm on big points." },
+      { "id": "s50-tournament", "title": "Compete", "detail": "Play a sanctioned tournament or league and get a UTR-P or DUPR rating." }
+    ]
+  }
+]

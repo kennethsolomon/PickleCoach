@@ -1,0 +1,604 @@
+[
+  {
+    "id": "basics",
+    "title": "The Basics",
+    "symbol": "figure.pickleball",
+    "topics": [
+      {
+        "id": "game-overview",
+        "title": "How a Game Works",
+        "refs": ["1", "4"],
+        "summary": "Pickleball is played on a 20 x 44 ft court with a low net. You serve underhand and diagonally, then rally until someone misses or breaks a rule. In standard scoring, only the serving side can win a point. Games are usually played to 11, and you must win by 2.",
+        "points": [
+          "Play singles (1 vs 1) or doubles (2 vs 2) on the same size court.",
+          "The serve goes diagonally into the opposite service court, and it must clear the kitchen.",
+          "Standard (side-out) scoring: you only score a point when your side served and won the rally.",
+          "If the receiving side wins the rally, nobody scores. The serve just moves on (the next server or a side out).",
+          "Normal game: first to 11, win by 2. Tournaments may also use games to 15 or 21.",
+          "Two features make pickleball unique: the two-bounce rule and the non-volley zone (the kitchen)."
+        ],
+        "diagram": "court-overview",
+        "keywords": ["basics", "how to play", "win", "game", "11 points", "win by two", "overview"]
+      },
+      {
+        "id": "two-bounce",
+        "title": "The Two-Bounce Rule",
+        "refs": ["10.A"],
+        "summary": "The serve must bounce before the receiver hits it. The return of serve must then bounce before the serving team hits it. After those two bounces, anyone can volley (hit the ball out of the air), as long as they're outside the kitchen.",
+        "points": [
+          "Bounce 1: the receiver lets the serve bounce.",
+          "Bounce 2: the serving team lets the return bounce.",
+          "Volleying the serve is a fault on the receiver.",
+          "Volleying the return is a fault on the serving team, and that includes the server's partner.",
+          "This is why the serving team stays back at the baseline at first, and the receiving team rushes to the kitchen line.",
+          "Some people call this the double-bounce rule. That's different from a 'double bounce' (the ball bouncing twice on your side), which is a fault."
+        ],
+        "diagram": "two-bounce",
+        "keywords": ["two bounce", "double bounce rule", "bounce", "return", "volley serve return", "third shot"]
+      },
+      {
+        "id": "kitchen-basics",
+        "title": "The Kitchen (Non-Volley Zone)",
+        "refs": ["3.A.4.c", "11.A"],
+        "summary": "The kitchen is the 7 ft area on each side of the net. You may never volley while touching it. The lines around it count as part of the kitchen. You can stand in it and hit balls that have bounced.",
+        "points": [
+          "It measures 7 ft from the net and runs the full 20 ft width.",
+          "The kitchen line is part of the kitchen. Touching the line while volleying is a fault.",
+          "The kitchen is only on the ground. It doesn't extend into the air, so your paddle can reach over it.",
+          "You can enter the kitchen at any time, for example to hit a ball that bounced there.",
+          "A volley only counts as legal if you start it with both feet outside the kitchen."
+        ],
+        "diagram": "kitchen-volley",
+        "keywords": ["kitchen", "non-volley zone", "nvz", "7 feet", "volley", "line"]
+      },
+      {
+        "id": "etiquette",
+        "title": "Spirit of the Game & Etiquette",
+        "refs": ["1"],
+        "summary": "Pickleball relies on courtesy and honest calls. When you're unsure about a call, give your opponent the benefit of the doubt.",
+        "points": [
+          "Treat every point the same, from the first point to match point.",
+          "Make calls right away. Don't wait to see if a late call helps you.",
+          "Either partner can make a line call in doubles.",
+          "Don't argue an opponent's call. In a tournament, ask the referee instead.",
+          "Avoid wearing clothing that's close to the ball's color.",
+          "Call out the score clearly before every serve, and don't serve until the receiver is ready."
+        ],
+        "diagram": null,
+        "keywords": ["etiquette", "sportsmanship", "courtesy", "manners", "fair play"]
+      }
+    ]
+  },
+  {
+    "id": "court",
+    "title": "Court & Equipment",
+    "symbol": "rectangle.split.2x1",
+    "topics": [
+      {
+        "id": "court-dimensions",
+        "title": "Court, Lines & Net",
+        "refs": ["3.A", "3.B"],
+        "summary": "The court is 20 ft wide and 44 ft long. The net is 36 in high at the sidelines and 34 in at the center. Each side has a kitchen and a left and right service court.",
+        "points": [
+          "Court: 20 x 44 ft (6.10 x 13.41 m), the same for singles and doubles.",
+          "Kitchen: 7 ft deep on each side of the net.",
+          "The centerline runs from the kitchen line to the baseline and divides the left and right service courts.",
+          "Lines are 2 in wide. Court measurements go to the outside edge of the lines.",
+          "Net height: 36 in at the sidelines and 34 in at the center.",
+          "Serving area: the space behind the baseline, between the imaginary extensions of the sideline and centerline."
+        ],
+        "diagram": "court-overview",
+        "keywords": ["court size", "dimensions", "net height", "lines", "baseline", "sideline", "centerline", "feet"]
+      },
+      {
+        "id": "equipment",
+        "title": "Ball & Paddle",
+        "refs": ["3.C", "3.D"],
+        "summary": "Use an approved perforated ball and a rigid paddle with no rough or spin-adding surface. A paddle's length plus width can't be more than 24 in, and its length can't be more than 17 in.",
+        "points": [
+          "Indoor balls usually have bigger holes. Outdoor balls have smaller holes and are harder.",
+          "A ball must be one solid color, smooth, and on the approved list for sanctioned play.",
+          "Paddle length + width must be 24 in or less, and length must be 17 in or less. There's no limit on weight or thickness.",
+          "Not allowed on the paddle face: rubber, sandpaper-like texture, grit paint, reflective finish, or holes and cracks.",
+          "Allowed changes: edge guard tape, lead tape, grip wrap or grip size inserts, and name decals (within size limits)."
+        ],
+        "diagram": null,
+        "keywords": ["paddle", "ball", "equipment", "indoor", "outdoor", "approved", "grip", "lead tape"]
+      }
+    ]
+  },
+  {
+    "id": "scoring",
+    "title": "Scoring & Serving Order",
+    "symbol": "number",
+    "topics": [
+      {
+        "id": "side-out-scoring",
+        "title": "Side-Out Scoring",
+        "refs": ["4.A", "5"],
+        "summary": "In standard scoring, a point is only scored when the serving side wins the rally. When the serving side loses a rally, the serve passes on: to the partner in doubles, or to the other team (a 'side out').",
+        "points": [
+          "Serving side wins the rally: they get 1 point, and the server switches sides (right ↔ left) to serve again.",
+          "Serving side loses the rally: no point. The serve goes to the second server, or it's a side out.",
+          "Receivers never score directly in side-out scoring. They have to win the serve back first.",
+          "Game ends when a side reaches the target score (usually 11) with a lead of at least 2."
+        ],
+        "diagram": "doubles-rotation",
+        "keywords": ["scoring", "side out", "point", "how to score", "serving team"]
+      },
+      {
+        "id": "calling-score",
+        "title": "Calling the Score",
+        "refs": ["6.B", "6.C"],
+        "summary": "In doubles, the score is called as three numbers: serving team score, receiving team score, then server number (1 or 2). A game starts at '0-0-2'. In singles, the score is two numbers: server's score, then receiver's score.",
+        "points": [
+          "Doubles example: '5-3-1' means the serving team has 5, the receivers have 3, and this is the first server.",
+          "Every doubles game starts at '0-0-2', because the starting team only gets one server in its first turn.",
+          "Singles: '4-2' means the server has 4 and the receiver has 2.",
+          "Rally scoring uses only two numbers, even in doubles.",
+          "The whole score must be called before the serve. Serving while the score is still being called is a fault.",
+          "Usually the server calls the score. In doubles, the partner can call it if needed, but the same person should do it for the whole game."
+        ],
+        "diagram": null,
+        "keywords": ["call score", "0-0-2", "zero zero two", "three numbers", "server number", "score call"]
+      },
+      {
+        "id": "doubles-rotation",
+        "title": "Doubles Serving Order",
+        "refs": ["5.B"],
+        "summary": "In doubles, both partners serve before a side out, except at the start of each game. After each side out, the player standing on the right serves first. Your positions are set by your team's score, not by who's serving.",
+        "points": [
+          "After a side out, the player on the right side becomes 'server 1' and their partner becomes 'server 2'.",
+          "Server 1 keeps serving, switching sides after each point, until the team loses a rally. Then server 2 serves.",
+          "When server 2 loses a rally, it's a side out.",
+          "Start of game exception: the team that serves first gets only one server, which is why the call is '0-0-2'.",
+          "Position check: the starting server is on the right when their team's score is even (0, 2, 4…) and on the left when it's odd.",
+          "Only the serving team switches sides after winning a point. The receiving team never switches during the other team's serve."
+        ],
+        "diagram": "doubles-rotation",
+        "keywords": ["doubles", "serving order", "rotation", "first server", "second server", "switch sides", "even odd", "positions"]
+      },
+      {
+        "id": "singles-positions",
+        "title": "Singles Serving Positions",
+        "refs": ["5.A"],
+        "summary": "In singles, the server's own score sets the side. Even score (including 0) means serve from the right. Odd score means serve from the left.",
+        "points": [
+          "Server's score even → serve from the right, into the receiver's right service court.",
+          "Server's score odd → serve from the left.",
+          "You keep serving and switching sides until you lose a rally. Then it's a side out.",
+          "The receiver stands on the side diagonal from the server."
+        ],
+        "diagram": "serve-diagonal",
+        "keywords": ["singles", "serve side", "even", "odd", "right side", "left side"]
+      },
+      {
+        "id": "rally-scoring",
+        "title": "Rally Scoring (Option)",
+        "refs": ["14.A"],
+        "summary": "Rally scoring is a provisional option where the winner of every rally scores a point, whether they served or not. In doubles, each team gets only one server per turn.",
+        "points": [
+          "Every rally gives someone a point.",
+          "The score is called as two numbers: server's score, then receiver's score.",
+          "Doubles: only one player serves per side out. After the serving team loses a rally, the other team serves.",
+          "After a side out, the player on the right side (based on the team's score) serves.",
+          "Games tend to be faster and more predictable in length."
+        ],
+        "diagram": null,
+        "keywords": ["rally scoring", "every rally", "provisional", "mlp"]
+      },
+      {
+        "id": "wrong-server",
+        "title": "Wrong Server, Receiver or Position",
+        "refs": ["5.C"],
+        "summary": "Before the serve, you can ask who should serve or receive, and your opponent has to tell you. If you stop a rally because someone is in the wrong spot and you're right, the rally is replayed. If you're wrong, it's your fault.",
+        "points": [
+          "Before the serve, ask freely: 'Who's serving? Am I receiving?' Opponents must answer.",
+          "You stop a rally to point out a wrong server, receiver or position, and you're correct → replay.",
+          "You stop the rally and you're incorrect → fault on you.",
+          "The wrong player returns the serve while everyone was set up correctly → fault on that player.",
+          "If nobody notices until the rally is over, the result stands. Fix the positions before the next serve."
+        ],
+        "diagram": null,
+        "keywords": ["wrong server", "wrong receiver", "out of position", "mistake", "replay"]
+      },
+      {
+        "id": "readiness",
+        "title": "Ready Signals, 10-Second Rule & Score Mistakes",
+        "refs": ["6.A", "6.D", "6.E", "6.F"],
+        "summary": "Signal that you're not ready before the score is called. After the score is called, the server has 10 seconds to serve. You can stop play to fix a wrong score, but only before the return of serve.",
+        "points": [
+          "Valid 'not ready' signals: raise your paddle above your head, raise your free hand above your head, or turn your back to the net.",
+          "Once the score call starts, 'not ready' signals don't count, except to call a hinder.",
+          "The server must serve within 10 seconds after finishing the score call.",
+          "You can stop play to correct the score before the return of serve. If the score really was wrong, it's a replay.",
+          "If you stop play and the score was correct, or you stop it after the return of serve, it's a fault on you.",
+          "If a wrong score is only noticed after the rally, the rally result stands. Fix the score before the next serve."
+        ],
+        "diagram": null,
+        "keywords": ["not ready", "ready", "10 seconds", "ten second", "wrong score", "score correction", "stop play"]
+      }
+    ]
+  },
+  {
+    "id": "serving",
+    "title": "Serving",
+    "symbol": "arrow.up.forward",
+    "topics": [
+      {
+        "id": "serve-position",
+        "title": "Where to Stand (Foot Faults)",
+        "refs": ["7.A"],
+        "summary": "When you hit the serve, at least one foot must be on the ground behind the baseline, in the correct serving area. Neither foot may touch the court (the baseline counts as court) or land outside the serving area.",
+        "points": [
+          "At least one foot must be on the ground when you hit the ball. Jumping serves are faults.",
+          "Neither foot may touch the baseline or the court when you hit the ball.",
+          "Stay between the imaginary extensions of the centerline and the sideline.",
+          "Your feet can cross into the court after you hit the ball.",
+          "Opponents can call service foot faults on you."
+        ],
+        "diagram": "serve-diagonal",
+        "keywords": ["foot fault", "serve position", "baseline", "where to stand", "service foot fault"]
+      },
+      {
+        "id": "volley-serve",
+        "title": "The Volley Serve",
+        "refs": ["7.C"],
+        "summary": "A volley serve is hit out of the air. At contact it has three requirements: the paddle is clearly moving in an upward arc, the top of the paddle head is clearly not above your wrist, and the ball is clearly no higher than your waist.",
+        "points": [
+          "Upward arc: the paddle must be swinging upward when it hits the ball.",
+          "Paddle head: its highest point must clearly not be above the highest part of your wrist joint.",
+          "Ball height: contact clearly at or below waist level (around your belly button).",
+          "Forehand or backhand motions are both fine.",
+          "Breaking any of the three requirements is a fault on the server.",
+          "The 2026 rulebook uses the word 'clearly' for all three, so a serve that's borderline is a fault."
+        ],
+        "diagram": "serve-motion",
+        "keywords": ["volley serve", "underhand", "waist", "wrist", "upward arc", "legal serve", "serve motion"]
+      },
+      {
+        "id": "drop-serve",
+        "title": "The Drop Serve",
+        "refs": ["7.D"],
+        "summary": "For a drop serve, you let the ball fall from your hand (or paddle) and hit it after it bounces. You can't throw it down, toss it up, or bounce it with force. Any motion is allowed, and the ball can bounce any number of times, anywhere.",
+        "points": [
+          "Drop it from a natural height. Don't toss it upward or push it down.",
+          "The ball can bounce as many times as you like, anywhere, before you hit it.",
+          "The upward-arc, wrist and waist requirements don't apply. You can hit it with any motion.",
+          "Forehand or backhand are both fine.",
+          "It's a great serve for beginners because it's easy to stay legal."
+        ],
+        "diagram": null,
+        "keywords": ["drop serve", "bounce serve", "drop", "beginner serve"]
+      },
+      {
+        "id": "ball-release",
+        "title": "Releasing the Ball",
+        "refs": ["7.B"],
+        "summary": "Release the ball with one hand or with the paddle only. Don't spin or manipulate it as you release it, and the receiver must be able to see the release.",
+        "points": [
+          "Release using only one hand, or only the paddle.",
+          "No adding spin with your fingers or paddle during the release. A small natural rotation is fine.",
+          "Letting the ball roll off the paddle face by gravity is allowed.",
+          "You may put spin on the ball when you hit it.",
+          "If the receiver thinks spin was added or couldn't see the release, they can call for a replay, but only before they return the serve."
+        ],
+        "diagram": null,
+        "keywords": ["spin serve", "chainsaw serve", "release", "toss", "visible release"]
+      },
+      {
+        "id": "serve-placement",
+        "title": "Where the Serve Must Land",
+        "refs": ["7.E", "8.B", "8.C"],
+        "summary": "Serve diagonally into the opposite service court. The ball must clear the kitchen, including the kitchen line. It's fine if the serve touches the net and still lands in. There are no 'lets'.",
+        "points": [
+          "A serve that lands on the kitchen line is OUT.",
+          "A serve that lands on the centerline, sideline or baseline of the correct service court is IN.",
+          "Net serves: if it clips the net and lands in the right court, it's in play. No replay.",
+          "A serve that hits a permanent object (fence, ceiling, post) before landing is a fault.",
+          "A serve that hits the server's partner is a fault on the serving team.",
+          "A serve that hits the receiver or their partner before landing is a fault on the receiving team."
+        ],
+        "diagram": "serve-diagonal",
+        "keywords": ["serve land", "let", "net serve", "kitchen line serve", "serve in", "serve out", "service court"]
+      }
+    ]
+  },
+  {
+    "id": "kitchen",
+    "title": "Kitchen Rules",
+    "symbol": "square.split.bottomrightquarter",
+    "topics": [
+      {
+        "id": "kitchen-volley-fault",
+        "title": "Volleying in the Kitchen",
+        "refs": ["11.A.1"],
+        "summary": "Every volley must start outside the kitchen. If you, your clothes, your paddle, or anything touching you contacts the kitchen while you volley, it's a fault. That includes your partner if you're holding onto them.",
+        "points": [
+          "Your foot on the kitchen line while volleying → fault.",
+          "Your paddle touching the kitchen surface while you volley → fault.",
+          "Your hat or sunglasses falling into the kitchen because you volleyed → fault.",
+          "A volley that's legal: both feet behind the line, then you hit the ball in the air.",
+          "You can still reach over the kitchen in the air to volley, as long as you don't touch the ground inside it."
+        ],
+        "diagram": "kitchen-volley",
+        "keywords": ["kitchen fault", "volley in kitchen", "step in kitchen", "nvz fault", "line"]
+      },
+      {
+        "id": "kitchen-momentum",
+        "title": "Momentum After a Volley",
+        "refs": ["11.A.2", "2"],
+        "summary": "The 'act of volleying' lasts until you regain your balance. If your momentum carries you into the kitchen after you volley, it's a fault, even after the ball is dead.",
+        "points": [
+          "You volley a winner and then stumble into the kitchen → fault, and you lose the point.",
+          "Being pulled into the kitchen by your partner, or bumping into a partner who's standing in it, also counts.",
+          "The volley ends once you're balanced and stop moving toward the kitchen.",
+          "Tip: stay balanced at the line with your weight on the balls of your feet. Don't lunge forward."
+        ],
+        "diagram": "kitchen-momentum",
+        "keywords": ["momentum", "fall into kitchen", "after volley", "balance", "act of volleying"]
+      },
+      {
+        "id": "kitchen-exit",
+        "title": "Getting Out Before You Volley",
+        "refs": ["11.A.3"],
+        "summary": "If you've been in the kitchen, you have to put both feet back on the ground outside it before you can volley.",
+        "points": [
+          "You stepped in to hit a short dink → get both feet back out before you hit a volley.",
+          "Hopping out with only one foot and then volleying → fault.",
+          "Jumping from inside the kitchen and volleying in the air → fault."
+        ],
+        "diagram": null,
+        "keywords": ["exit kitchen", "both feet", "re-establish", "step out"]
+      },
+      {
+        "id": "kitchen-myths",
+        "title": "Kitchen Myths",
+        "refs": ["11.A", "3.A.4.c"],
+        "summary": "Many players think you can never be in the kitchen. That's false. The only thing you can't do is volley while touching it.",
+        "points": [
+          "Myth: 'You can't go into the kitchen.' False. You can stand there anytime.",
+          "Myth: 'You can't hit in the kitchen.' False. A ball that bounced can be hit from anywhere.",
+          "Myth: 'Your paddle can't be over the kitchen.' False. The kitchen is only on the ground.",
+          "Myth: 'Momentum faults only count while the ball is live.' False. They count even after the ball is dead.",
+          "Tip: don't park in the kitchen. You'll be stuck if a fast volley comes at you."
+        ],
+        "diagram": null,
+        "keywords": ["myth", "can I stand in kitchen", "hit in kitchen", "misconception"]
+      }
+    ]
+  },
+  {
+    "id": "lines",
+    "title": "Line Calls",
+    "symbol": "line.diagonal",
+    "topics": [
+      {
+        "id": "in-or-out",
+        "title": "In or Out?",
+        "refs": ["8.B", "8.C", "8.E"],
+        "summary": "A ball that touches any line is in, except a serve that lands on the kitchen line. Only call a ball 'out' if you clearly saw space between the ball and the line.",
+        "points": [
+          "A rally ball landing on any line of the opponent's court is IN.",
+          "A serve landing on the kitchen line is OUT.",
+          "A ball landing outside the court is out.",
+          "No clear space seen between the ball and the line → it's in.",
+          "You're responsible for calling the lines on your own side of the net."
+        ],
+        "diagram": null,
+        "keywords": ["line call", "on the line", "in", "out", "touching line"]
+      },
+      {
+        "id": "line-call-ethics",
+        "title": "Making Line Calls",
+        "refs": ["8.D", "8.F", "8.G", "8.H", "8.I", "8.J"],
+        "summary": "Call 'out' right away, either out loud or with a hand signal. If you're unsure, the ball is in. If partners disagree, the ball is in. You can ask your opponent's opinion, but then you have to accept their answer.",
+        "points": [
+          "Close calls go to your opponent.",
+          "If you return the ball, call 'out' before your opponent hits it, or the rally keeps going.",
+          "Partners yelling 'bounce it' or 'out' while the ball is in the air is just communication, not a line call.",
+          "Partners disagree → the call is 'in'.",
+          "You can overrule yourself or your partner if it goes against your team.",
+          "Asking your opponent: their clear in or out answer stands. If they're unsure, your call stands. If you made no call, it's in.",
+          "Never ask spectators to make a call."
+        ],
+        "diagram": null,
+        "keywords": ["line call", "out call", "disagree", "partner disagreement", "spectator", "benefit of doubt", "ask opponent"]
+      }
+    ]
+  },
+  {
+    "id": "faults",
+    "title": "Faults & Hinders",
+    "symbol": "exclamationmark.triangle",
+    "topics": [
+      {
+        "id": "common-faults",
+        "title": "Common Faults",
+        "refs": ["9", "10"],
+        "summary": "A fault ends the rally and your side loses it. Most faults come from the ball going out, not clearing the net, bouncing twice, or a kitchen or serve violation.",
+        "points": [
+          "Hitting the ball out of bounds or into the net.",
+          "Letting the ball bounce twice on your side.",
+          "Volleying the serve or the return (the two-bounce rule).",
+          "Volleying while touching the kitchen, or falling into it afterward.",
+          "Illegal serve, serve into the kitchen, or a foot fault.",
+          "The ball hits you or your clothing (anything other than your paddle or paddle hand).",
+          "Touching the net, or reaching over to hit the ball before it crosses to your side."
+        ],
+        "diagram": null,
+        "keywords": ["fault", "lose rally", "what is a fault", "violation", "mistakes"]
+      },
+      {
+        "id": "who-calls-faults",
+        "title": "Who Can Call Faults",
+        "refs": ["9.B"],
+        "summary": "Call your own faults honestly. You may call kitchen faults and service foot faults on your opponents. For other faults you think they made, you can only mention it. The final decision is theirs.",
+        "points": [
+          "Call faults on yourself and your partner as soon as you notice them.",
+          "You can call opponent kitchen faults and service foot faults, but before the next serve.",
+          "If the teams disagree about a fault call, replay the rally.",
+          "If partners disagree with each other, the opponents get the benefit.",
+          "For other suspected faults (like a carry), you can bring it up after the rally, but the other player decides."
+        ],
+        "diagram": null,
+        "keywords": ["call fault", "opponent fault", "foot fault call", "kitchen call", "who decides"]
+      },
+      {
+        "id": "ball-hits-player",
+        "title": "Ball Hits You",
+        "refs": ["10.C.3", "7.E.4", "7.E.5"],
+        "summary": "After the serve, if the ball touches you or anything you're wearing or carrying, it's a fault on you. The only exceptions are your paddle and the paddle hand below the wrist.",
+        "points": [
+          "The ball hits your body, even if you're standing out of bounds → your fault.",
+          "The ball hits the hand holding the paddle (below the wrist) → it's a legal hit.",
+          "The ball hits your free hand or arm → fault.",
+          "Tip: if a ball is clearly going out, move out of its way. Don't catch it. Catching it while it's still live is a fault."
+        ],
+        "diagram": null,
+        "keywords": ["ball hits me", "body", "hand", "catch ball", "out ball hit me", "wrist"]
+      },
+      {
+        "id": "double-hit-carry",
+        "title": "Double Hits, Carries & Misses",
+        "refs": ["10.D", "10.E", "12.C"],
+        "summary": "The ball can touch your paddle twice if it happens during one smooth stroke in one direction. Catching or carrying the ball on the paddle is a fault. If you swing and miss, the ball stays in play.",
+        "points": [
+          "One continuous stroke that happens to touch the ball twice → legal.",
+          "Two separate hits, or a stroke that changes direction → fault.",
+          "Both partners hitting the ball → fault.",
+          "Catching or carrying the ball on the paddle face → fault.",
+          "Whiffing completely → the ball is still live, so your partner can still hit it."
+        ],
+        "diagram": null,
+        "keywords": ["double hit", "carry", "catch", "miss", "whiff", "two hits"]
+      },
+      {
+        "id": "hinders",
+        "title": "Hinders & Stopping Play",
+        "refs": ["9.A", "9.C"],
+        "summary": "A hinder is an outside interruption, like a ball rolling onto your court. Anyone can call it, and the rally is replayed. If you stop play for any other reason, it usually counts as a fault on you.",
+        "points": [
+          "Examples of hinders: a stray ball, a flying insect, or a player from another court.",
+          "Permanent objects (fences, posts, ceilings, lights) are not hinders.",
+          "Hinder called → the rally is replayed.",
+          "Stopping play without a valid reason → fault on you.",
+          "Valid reasons to stop: a hinder, a correctly identified wrong server or position, or a wrong score (before the return of serve)."
+        ],
+        "diagram": null,
+        "keywords": ["hinder", "stray ball", "ball on court", "replay", "stop play", "interference"]
+      }
+    ]
+  },
+  {
+    "id": "net",
+    "title": "The Net",
+    "symbol": "square.grid.3x1.below.line.grid.1x2",
+    "topics": [
+      {
+        "id": "ball-and-net",
+        "title": "Ball & Net",
+        "refs": ["13.A", "13.B", "13.C", "13.D", "13.E", "13.F"],
+        "summary": "A ball that clips the net and goes over is still in play. You can hit the ball around the outside of the net post. It can't go under the net or between the net and the post, and it must fully cross to your side before you hit it.",
+        "points": [
+          "Net cord, then lands in → play on, whether it's a serve or a rally shot.",
+          "Around the post (ATP) is legal. The ball doesn't have to go over the net.",
+          "Under the net, or between the net and the post → fault.",
+          "Hitting the ball before it has completely crossed the plane of the net → fault.",
+          "Your shot hits the net post or support system on your side before crossing → fault.",
+          "The ball gets stuck in the net after crossing → replay."
+        ],
+        "diagram": "atp",
+        "keywords": ["net", "net cord", "around the post", "atp", "under net", "post"]
+      },
+      {
+        "id": "player-and-net",
+        "title": "Player & Net",
+        "refs": ["13.G", "13.H", "13.I"],
+        "summary": "Don't touch the net, the posts, your opponent, or their side of the court while the ball is live. You may cross the plane of the net only after you've hit the ball, as part of that swing.",
+        "points": [
+          "Touching the net or post with your body, paddle or clothes while the ball is live → fault.",
+          "Your follow-through crossing over the net after you hit the ball → legal.",
+          "Reaching across before hitting the ball → fault.",
+          "Stepping onto the opponent's court while the ball is live → fault.",
+          "If a heavy backspin ball bounces on your side and spins back over the net, you can reach over or go around the net to hit it, but only after the ball has crossed back."
+        ],
+        "diagram": null,
+        "keywords": ["touch net", "reach over", "cross net", "follow through", "backspin", "opponent court"]
+      }
+    ]
+  },
+  {
+    "id": "rally",
+    "title": "Rally Situations",
+    "symbol": "arrow.left.arrow.right",
+    "topics": [
+      {
+        "id": "paddle-rules",
+        "title": "Paddle During Play",
+        "refs": ["12.A", "12.B"],
+        "summary": "You must be holding your paddle when it hits the ball. You can switch hands at any time and use two hands. Using or carrying two paddles is a fault.",
+        "points": [
+          "Switching hands mid-rally → legal.",
+          "Two-handed backhands → legal.",
+          "Throwing your paddle at the ball → fault, because you weren't holding it at contact.",
+          "Carrying a second paddle during a rally → fault."
+        ],
+        "diagram": null,
+        "keywords": ["paddle", "switch hands", "two hands", "throw paddle", "two paddles"]
+      },
+      {
+        "id": "rally-misc",
+        "title": "Injuries, Broken Balls & Dropped Items",
+        "refs": ["10.F", "10.G", "10.H", "10.I", "10.J", "10.K"],
+        "summary": "Finish the rally first. Injuries, broken equipment and damaged balls are dealt with after the rally. Don't distract your opponent while they're hitting.",
+        "points": [
+          "Distracting your opponent (loud noises, stomping, waving your paddle wildly) when they're about to hit is not allowed.",
+          "Cracked ball: finish the rally. If everyone agrees the crack affected it, replay.",
+          "Soft or worn-out ball: the result stands. Replace the ball before the next rally if everyone agrees.",
+          "Injury or broken gear during a rally: play continues until the rally ends.",
+          "If you drop something on your own side, play continues, unless it lands in the kitchen because you volleyed.",
+          "Between rallies you may quickly drink water, towel off and adjust your gear."
+        ],
+        "diagram": null,
+        "keywords": ["injury", "broken ball", "cracked ball", "distraction", "hat fell", "dropped", "between rallies"]
+      }
+    ]
+  },
+  {
+    "id": "formats",
+    "title": "Formats & Tournaments",
+    "symbol": "trophy",
+    "topics": [
+      {
+        "id": "mini-singles",
+        "title": "Mini-Singles (Skinny Singles)",
+        "refs": ["14.B"],
+        "summary": "Mini-singles is singles played on only half the court. The centerline is extended through the kitchen, and each rally uses only the side that matches the player's score.",
+        "points": [
+          "The centerline is extended through the kitchen with an extra line.",
+          "Your score sets your half: even → right, odd → left.",
+          "Every shot must land in the opponent's active half.",
+          "A great way to practice dinks and drops 1-on-1."
+        ],
+        "diagram": null,
+        "keywords": ["mini singles", "skinny singles", "half court", "practice game"]
+      },
+      {
+        "id": "tournament-basics",
+        "title": "Tournament Games, Time-Outs & End Changes",
+        "refs": ["15", "21.A", "21.B"],
+        "summary": "Tournament games are played to 11, 15 or 21 points. Each side gets 2 one-minute time-outs per game (3 in a game to 21). In single games and tiebreakers, the teams switch ends at 6, 8 or 11 points.",
+        "points": [
+          "Time-outs: 2 per game to 11 or 15, and 3 per game to 21. Each lasts up to 1 minute.",
+          "Call a time-out between rallies, before the serve. Calling one after the serve is a fault.",
+          "End change in a single game or tiebreaker: when the first side reaches 6 (game to 11), 8 (to 15) or 11 (to 21).",
+          "After the end change, the same server continues.",
+          "Mixed doubles teams must be one man and one woman. In skill-rated events, the higher-rated partner sets the team's level."
+        ],
+        "diagram": null,
+        "keywords": ["tournament", "timeout", "time out", "switch ends", "change ends", "15 points", "21 points", "best of three"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+name: PickleCoach
+options:
+  bundleIdPrefix: com.kennethsolomon
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+targets:
+  PickleCoach:
+    type: application
+    platform: iOS
+    sources:
+      - PickleCoach
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kennethsolomon.PickleCoach
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: PickleCoach
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        SWIFT_APPROACHABLE_CONCURRENCY: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+  PickleCoachTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - PickleCoachTests
+    dependencies:
+      - target: PickleCoach
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        SWIFT_APPROACHABLE_CONCURRENCY: YES
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/PickleCoach.app/PickleCoach"
+schemes:
+  PickleCoach:
+    build:
+      targets:
+        PickleCoach: all
+        PickleCoachTests: [test]
+    test:
+      targets:
+        - PickleCoachTests

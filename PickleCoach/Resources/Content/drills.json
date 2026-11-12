@@ -1,0 +1,272 @@
+[
+  {
+    "id": "d-serve-targets",
+    "levelId": "l20",
+    "title": "Serve Targets",
+    "focus": "Serve depth & consistency",
+    "players": "Solo",
+    "setup": "Put a towel or cone in the back third of each service court, about 3 ft inside the baseline.",
+    "steps": [
+      "Serve 10 balls from the right side, aiming at the target.",
+      "Serve 10 balls from the left side.",
+      "Count how many land in and how many land in the back third.",
+      "Rest, then repeat while aiming at the opponent's backhand corner."
+    ],
+    "goal": "8 out of 10 in, and 5 out of 10 in the back third.",
+    "timer": { "rounds": 4, "workSeconds": 180, "restSeconds": 45 }
+  },
+  {
+    "id": "d-wall-rally",
+    "levelId": "l20",
+    "title": "Wall Rally",
+    "focus": "Grip, contact point, control",
+    "players": "Solo (wall)",
+    "setup": "Stand about 10 ft from a wall and mark a line about 34 in high (net height).",
+    "steps": [
+      "Hit forehands softly against the wall above the line, letting the ball bounce once each time.",
+      "Switch to backhands.",
+      "Alternate forehand and backhand.",
+      "Advanced: move 7 ft from the wall and volley without letting it bounce."
+    ],
+    "goal": "20 shots in a row without a miss.",
+    "timer": { "rounds": 4, "workSeconds": 120, "restSeconds": 30 }
+  },
+  {
+    "id": "d-shadow-footwork",
+    "levelId": "l20",
+    "title": "Shadow Footwork",
+    "focus": "Ready position, split step, shuffle",
+    "players": "Solo, no ball",
+    "setup": "Stand at the baseline in the ready position.",
+    "steps": [
+      "Move forward 3 steps, split step, and hold the ready position for 1 second.",
+      "Shuffle 2 steps left, then 2 steps right, staying low with the paddle up.",
+      "Crossover step to a wide ball, then shuffle back to the middle.",
+      "Finish at the kitchen line. Walk back to the baseline and repeat."
+    ],
+    "goal": "Smooth, balanced movement with your knees bent the whole time.",
+    "timer": { "rounds": 5, "workSeconds": 40, "restSeconds": 20 }
+  },
+  {
+    "id": "d-cooperative-rally",
+    "levelId": "l25",
+    "title": "Cooperative Baseline Rally",
+    "focus": "Consistency, groundstrokes",
+    "players": "2+",
+    "setup": "Each player stands at their baseline.",
+    "steps": [
+      "Rally down the middle at medium pace, letting every ball bounce.",
+      "Count shots out loud as a team.",
+      "Once you reach 10, rally only cross-court.",
+      "Then rally only to backhands."
+    ],
+    "goal": "Rally 15+ shots in a row.",
+    "timer": { "rounds": 3, "workSeconds": 180, "restSeconds": 60 }
+  },
+  {
+    "id": "d-return-approach",
+    "levelId": "l30",
+    "title": "Return & Approach",
+    "focus": "Deep return, moving to the line, split step",
+    "players": "2",
+    "setup": "One player serves, and the other returns.",
+    "steps": [
+      "Server serves deep.",
+      "Returner hits a deep return and runs to the kitchen line.",
+      "Server hits any 3rd shot. Returner must split step as the server hits.",
+      "Play the point out. Switch roles after 10 serves."
+    ],
+    "goal": "Reach the line and be set (split step) before the 3rd shot arrives, 8 out of 10 times.",
+    "timer": { "rounds": 4, "workSeconds": 180, "restSeconds": 45 }
+  },
+  {
+    "id": "d-crosscourt-dink",
+    "levelId": "l30",
+    "title": "Cross-Court Dinking",
+    "focus": "Soft game, patience",
+    "players": "2 or 4",
+    "setup": "Players stand diagonally across from each other at the kitchen line.",
+    "steps": [
+      "Dink cross-court only. Every ball must land in the kitchen.",
+      "Count dinks in a row.",
+      "Round 2: alternate a cross-court dink and a middle dink.",
+      "Round 3: play points where a ball above net height may be attacked."
+    ],
+    "goal": "20 dinks in a row cross-court.",
+    "timer": { "rounds": 4, "workSeconds": 150, "restSeconds": 30 }
+  },
+  {
+    "id": "d-skinny-singles",
+    "levelId": "l30",
+    "title": "Skinny Singles",
+    "focus": "Dinks, drops, shot selection",
+    "players": "2",
+    "setup": "Use only half the court (one side of the centerline), as in mini-singles.",
+    "steps": [
+      "Play to 11 points with rally scoring, using only the half court.",
+      "Serve and return as normal, but into the half-court.",
+      "Round 2: dink-only start, where the first 3 shots must land in the kitchen."
+    ],
+    "goal": "Win points by being patient, not by attacking low balls.",
+    "timer": { "rounds": 2, "workSeconds": 600, "restSeconds": 120 }
+  },
+  {
+    "id": "d-drop-ladder",
+    "levelId": "l35",
+    "title": "Third-Shot Drop Ladder",
+    "focus": "Third-shot drop from every depth",
+    "players": "2",
+    "setup": "A feeder stands at the kitchen line. The hitter starts at the kitchen line.",
+    "steps": [
+      "Feeder sends easy balls. Hitter drops them into the kitchen from the kitchen line.",
+      "After 3 good drops in a row, the hitter moves back one step.",
+      "Keep going until you're at the baseline.",
+      "If you miss 3 in a row, move one step forward."
+    ],
+    "goal": "Reach the baseline and land 5 out of 10 drops from there.",
+    "timer": { "rounds": 3, "workSeconds": 240, "restSeconds": 60 }
+  },
+  {
+    "id": "d-transition-reset",
+    "levelId": "l35",
+    "title": "Transition Zone Resets",
+    "focus": "Resets, moving forward",
+    "players": "2",
+    "setup": "Feeder at the kitchen line. Hitter starts at the baseline.",
+    "steps": [
+      "Feeder hits firm balls at the hitter's feet.",
+      "Hitter resets each one into the kitchen, then takes one step forward.",
+      "Split step before each feed.",
+      "Once at the line, play out the point with dinks."
+    ],
+    "goal": "Go from the baseline to the line in 4 or fewer resets without popping one up.",
+    "timer": { "rounds": 4, "workSeconds": 180, "restSeconds": 45 }
+  },
+  {
+    "id": "d-volley-hands",
+    "levelId": "l35",
+    "title": "Volley Hands",
+    "focus": "Blocks, punch volleys, fast hands",
+    "players": "2",
+    "setup": "Both players stand a step behind the kitchen line.",
+    "steps": [
+      "Volley back and forth at medium pace without letting the ball bounce.",
+      "Keep your paddle up in front, hitting mostly backhand volleys.",
+      "Round 2: one player punches harder, and the other only blocks softly.",
+      "Switch roles."
+    ],
+    "goal": "30 volleys in a row with a compact swing.",
+    "timer": { "rounds": 4, "workSeconds": 90, "restSeconds": 30 }
+  },
+  {
+    "id": "d-lob-overhead",
+    "levelId": "l35",
+    "title": "Lob & Overhead",
+    "focus": "Overhead footwork, lob depth",
+    "players": "2",
+    "setup": "One player at the kitchen line, one at the opposite kitchen line.",
+    "steps": [
+      "Player A lobs from the line, aiming deep over B's backhand shoulder.",
+      "B turns sideways, moves back with crossover steps, and hits an overhead at A's feet.",
+      "After 10 lobs, switch roles."
+    ],
+    "goal": "Lobs land in the back 5 ft. Overheads stay in with control.",
+    "timer": { "rounds": 4, "workSeconds": 150, "restSeconds": 45 }
+  },
+  {
+    "id": "d-drive-drop",
+    "levelId": "l40",
+    "title": "Drive, Then Drop",
+    "focus": "3rd-shot drive followed by 5th-shot drop",
+    "players": "2–4",
+    "setup": "The serving team is at the baseline. The receiving team is at the kitchen line.",
+    "steps": [
+      "Feed a deep ball to the server's side.",
+      "Hit a 3rd-shot drive at the opponent's feet.",
+      "Move forward one step. On their block, hit a 5th-shot drop.",
+      "Work your way to the line and play out the point."
+    ],
+    "goal": "Reach the kitchen line within 2 shots after the drive.",
+    "timer": { "rounds": 4, "workSeconds": 240, "restSeconds": 60 }
+  },
+  {
+    "id": "d-speedup-counter",
+    "levelId": "l40",
+    "title": "Speed-Up & Counter",
+    "focus": "Attack choices, defensive hands",
+    "players": "2 or 4",
+    "setup": "Everyone starts at the kitchen line, dinking.",
+    "steps": [
+      "Dink until someone gets a ball above net height.",
+      "That player speeds it up at the opponent's paddle-side hip.",
+      "The defender blocks or counters. Play out the point.",
+      "Any speed-up of a ball below net height costs a point."
+    ],
+    "goal": "Only attack balls you can hit down on.",
+    "timer": { "rounds": 4, "workSeconds": 180, "restSeconds": 45 }
+  },
+  {
+    "id": "d-stack-walkthrough",
+    "levelId": "l40",
+    "title": "Stacking Walk-Through",
+    "focus": "Stacking positions",
+    "players": "4",
+    "setup": "Play a normal game, but one team must stack.",
+    "steps": [
+      "Before each serve, the stacking team says the score out loud and names who must serve or receive.",
+      "Set up in the legal positions, then switch after the serve or return.",
+      "Play slowly at first, then at full speed.",
+      "Use a hand signal behind your back for 'switch' and 'stay'."
+    ],
+    "goal": "A full game with no position errors.",
+    "timer": { "rounds": 1, "workSeconds": 900, "restSeconds": 0 }
+  },
+  {
+    "id": "d-erne-feed",
+    "levelId": "l45",
+    "title": "Erne Feed",
+    "focus": "Erne timing & landing outside the kitchen",
+    "players": "2",
+    "setup": "Feeder stands at the opposite kitchen line, on the line side. Hitter stands at the kitchen line near the sideline.",
+    "steps": [
+      "Feeder dinks down the line, slightly high.",
+      "Hitter moves outside the sideline, either by stepping around or jumping over the kitchen corner.",
+      "Volley before the bounce, angled at the feeder's feet.",
+      "Check your landing every time: both feet outside the kitchen."
+    ],
+    "goal": "5 legal ernes in a row.",
+    "timer": { "rounds": 3, "workSeconds": 120, "restSeconds": 60 }
+  },
+  {
+    "id": "d-atp-feed",
+    "levelId": "l50",
+    "title": "Around-the-Post Feed",
+    "focus": "ATP recognition & execution",
+    "players": "2",
+    "setup": "Feeder stands at the kitchen line on the diagonal and feeds sharp, wide dinks.",
+    "steps": [
+      "Feeder hits a sharp cross-court dink that bounces wide past the sideline.",
+      "Hitter chases outside the court, staying on their own side.",
+      "Let the ball pass the post, then hit it around the post into the court.",
+      "If the ball isn't wide enough, reset with a dink instead."
+    ],
+    "goal": "Pick the right shot (ATP or dink) and land 3 out of 5 ATPs.",
+    "timer": { "rounds": 3, "workSeconds": 120, "restSeconds": 60 }
+  },
+  {
+    "id": "d-pressure-points",
+    "levelId": "l50",
+    "title": "Pressure Points",
+    "focus": "Mental routine, playing under pressure",
+    "players": "4",
+    "setup": "Start every game at 8-8-2 to simulate close endings.",
+    "steps": [
+      "Play to 11, win by 2, starting at 8-8.",
+      "Before every point, do your reset routine: breathe out and say your cue word.",
+      "Track unforced errors for each player.",
+      "Play 3 games and compare error counts."
+    ],
+    "goal": "Fewer unforced errors in game 3 than in game 1.",
+    "timer": { "rounds": 3, "workSeconds": 480, "restSeconds": 90 }
+  }
+]
