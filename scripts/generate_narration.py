@@ -33,6 +33,8 @@ SAMPLE_RATE = 22050
 CAPTION_PAD = 0.35      # silence after each diagram caption
 SEGMENT_GAP = 0.55      # silence between topic segments
 MAX_STRETCH = 1.5       # animation may slow down to 1/1.5 speed before it holds
+SAY_TIMEOUT = 60        # seconds before a stuck `say` render is retried
+SAY_ATTEMPTS = 3
 
 
 def speech_text(text: str) -> str:
@@ -83,16 +85,24 @@ class Synth:
         spoken = speech_text(text)
         key = hashlib.sha1(f"{self.voice}|{self.rate}|{spoken}".encode()).hexdigest()
         path = CACHE / f"{key}.wav"
-        if not path.exists():
-            tmp = CACHE / f"{key}.tmp.wav"
-            result = subprocess.run(
-                ["say", "-v", self.voice, "-r", str(self.rate), "--file-format=WAVE",
-                 f"--data-format=LEI16@{SAMPLE_RATE}", "-o", str(tmp), spoken],
-                capture_output=True, text=True)
+        if path.exists():
+            return path
+        tmp = CACHE / f"{key}.tmp.wav"
+        command = ["say", "-v", self.voice, "-r", str(self.rate), "--file-format=WAVE",
+                   f"--data-format=LEI16@{SAMPLE_RATE}", "-o", str(tmp), spoken]
+        # Premium voices occasionally hang when rendering to a file; time out and retry.
+        for attempt in range(1, SAY_ATTEMPTS + 1):
+            try:
+                result = subprocess.run(command, capture_output=True, text=True, timeout=SAY_TIMEOUT)
+            except subprocess.TimeoutExpired:
+                tmp.unlink(missing_ok=True)
+                print(f"  `say` timed out after {SAY_TIMEOUT}s (attempt {attempt}/{SAY_ATTEMPTS}): {spoken[:60]}", flush=True)
+                continue
             if result.returncode != 0:
                 sys.exit(f"`say` failed for voice '{self.voice}' (exit {result.returncode}): {result.stderr.strip()}\nText: {spoken}")
             tmp.rename(path)
-        return path
+            return path
+        sys.exit(f"`say` hung {SAY_ATTEMPTS} times for voice '{self.voice}'. Text: {spoken}")
 
 
 class Track:
