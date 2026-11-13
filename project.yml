@@ -44,12 +44,25 @@ targets:
         SWIFT_APPROACHABLE_CONCURRENCY: YES
         BUNDLE_LOADER: "$(TEST_HOST)"
         TEST_HOST: "$(BUILT_PRODUCTS_DIR)/PickleCoach.app/PickleCoach"
+  PickleCoachUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - PickleCoachUITests
+    dependencies:
+      - target: PickleCoach
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: PickleCoach
 schemes:
   PickleCoach:
     build:
       targets:
         PickleCoach: all
         PickleCoachTests: [test]
+        PickleCoachUITests: [test]
     test:
       targets:
         - PickleCoachTests
+        - PickleCoachUITests

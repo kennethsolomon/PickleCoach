@@ -101,6 +101,7 @@
 		AF81939B46B623FD8D641BA8 /* rule-kitchen-volley-fault.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = B24818F94990BA7F3129958B /* rule-kitchen-volley-fault.mp3 */; };
 		AFA2953A04C1C49176529BE9 /* rule-common-faults.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = B38098A4BADC80E6794CB80D /* rule-common-faults.mp3 */; };
 		B0070B80652741B17A05690B /* rule-drop-serve.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = BDB79C8FA35C810446AAD971 /* rule-drop-serve.mp3 */; };
+		B2A636AB5F92997DBA71A068 /* ScreenTourTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C82A7A0D9DD921FB44A9E25D /* ScreenTourTests.swift */; };
 		B45774FFE8E86BBA55B0FC9B /* rule-double-hit-carry.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 59B3176E4438A0B87B2A09CB /* rule-double-hit-carry.mp3 */; };
 		B51D829EFABA59B38211D093 /* rule-rally-misc.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = FB52923A3A297FB48AFAF78D /* rule-rally-misc.mp3 */; };
 		B552AAE9A5FAA7B8B8FA3BDE /* diagram-lob-overhead.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 7AA8FDCC30ADE169D32A940F /* diagram-lob-overhead.mp3 */; };
@@ -140,6 +141,13 @@
 			remoteGlobalIDString = F637557692B6930074B3F45E;
 			remoteInfo = PickleCoach;
 		};
+		1C933B3D8574C2D9ACD3DFCC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 371C3C2DC46994038FCB337B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F637557692B6930074B3F45E;
+			remoteInfo = PickleCoach;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
@@ -150,6 +158,7 @@
 		07AD7ABE5D46AEFD81DDE248 /* lesson-lateral-movement.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-lateral-movement.mp3"; sourceTree = "<group>"; };
 		088D4C98AB8E482E4172E73F /* ContentLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentLoader.swift; sourceTree = "<group>"; };
 		0B3FF58C5FA24A2238DA16A8 /* diagram-groundstroke.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-groundstroke.mp3"; sourceTree = "<group>"; };
+		0C17CA1B3A35E7DCD88A7740 /* PickleCoachUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PickleCoachUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		0CD2E9E54D09B163AB76798A /* ScoreEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreEngine.swift; sourceTree = "<group>"; };
 		0E71ECAEEEC0F5610FCBD163 /* diagram-drill-drop-ladder.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-drill-drop-ladder.mp3"; sourceTree = "<group>"; };
 		1284FC49225C1140E3490059 /* ScoreEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreEngineTests.swift; sourceTree = "<group>"; };
@@ -170,7 +179,7 @@
 		2E83BA6202659898F7F4610D /* ScoreKeeperView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreKeeperView.swift; sourceTree = "<group>"; };
 		302EDB41E632BD96124CFF03 /* AudioNarrator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioNarrator.swift; sourceTree = "<group>"; };
 		34016E1B2E6699FC2133EF83 /* ProgressModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressModels.swift; sourceTree = "<group>"; };
-		34C14D3E81800EDE6AE27BAA /* PickleCoach.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PickleCoach.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		34C14D3E81800EDE6AE27BAA /* PickleCoach.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PickleCoach.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3838A23C25A585564E6438BD /* rule-equipment.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-equipment.mp3"; sourceTree = "<group>"; };
 		3A2CAF26384EA6B60970D169 /* diagram-two-bounce.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-two-bounce.mp3"; sourceTree = "<group>"; };
 		3E674FBF289C1FF7838F7662 /* lesson-speed-ups.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-speed-ups.mp3"; sourceTree = "<group>"; };
@@ -243,6 +252,7 @@
 		C039D7A0B59C19D8F3A6396F /* narration.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = narration.json; sourceTree = "<group>"; };
 		C1C3E50F80879FAF53B68A81 /* diagram-volley-punch.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-volley-punch.mp3"; sourceTree = "<group>"; };
 		C5D47C0EE1BD9B1193A07FC7 /* rule-who-calls-faults.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "rule-who-calls-faults.mp3"; sourceTree = "<group>"; };
+		C82A7A0D9DD921FB44A9E25D /* ScreenTourTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTourTests.swift; sourceTree = "<group>"; };
 		CD396B15247CD1499D6F992B /* rules.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = rules.json; sourceTree = "<group>"; };
 		CE4DB1131856D82BA3A59512 /* lesson-ready-position.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lesson-ready-position.mp3"; sourceTree = "<group>"; };
 		CEE202F2F423065F888FE65E /* diagram-drill-serve-targets.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "diagram-drill-serve-targets.mp3"; sourceTree = "<group>"; };
@@ -276,6 +286,7 @@
 			children = (
 				34C14D3E81800EDE6AE27BAA /* PickleCoach.app */,
 				CF88DB0438989CC652014431 /* PickleCoachTests.xctest */,
+				0C17CA1B3A35E7DCD88A7740 /* PickleCoachUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -455,8 +466,17 @@
 			children = (
 				EA9E60B7D30BE9B76660A54E /* PickleCoach */,
 				ED9466FF5086D5CD47EF4D8C /* PickleCoachTests */,
+				A467861AA726EF3C3D0C81FF /* PickleCoachUITests */,
 				0B18CEE52D177E207BE18A91 /* Products */,
 			);
+			sourceTree = "<group>";
+		};
+		A467861AA726EF3C3D0C81FF /* PickleCoachUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C82A7A0D9DD921FB44A9E25D /* ScreenTourTests.swift */,
+			);
+			path = PickleCoachUITests;
 			sourceTree = "<group>";
 		};
 		C3EDFD1AFF2F53D03EF0827C /* Diagrams */ = {
@@ -567,6 +587,24 @@
 			productReference = CF88DB0438989CC652014431 /* PickleCoachTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		7D094E989DAEC5C00A2D20E2 /* PickleCoachUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2052EC18EC87DC41C6E0D159 /* Build configuration list for PBXNativeTarget "PickleCoachUITests" */;
+			buildPhases = (
+				16F54C37F0F2DD6232F3E9F5 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E869B256F3663F7C6C4D34F6 /* PBXTargetDependency */,
+			);
+			name = PickleCoachUITests;
+			packageProductDependencies = (
+			);
+			productName = PickleCoachUITests;
+			productReference = 0C17CA1B3A35E7DCD88A7740 /* PickleCoachUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		F637557692B6930074B3F45E /* PickleCoach */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 16D1EFAE943B8E2FBF4D7B70 /* Build configuration list for PBXNativeTarget "PickleCoach" */;
@@ -598,8 +636,12 @@
 						DevelopmentTeam = "";
 						ProvisioningStyle = Automatic;
 					};
-					F637557692B6930074B3F45E = {
+					7D094E989DAEC5C00A2D20E2 = {
 						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+						TestTargetID = F637557692B6930074B3F45E;
+					};
+					F637557692B6930074B3F45E = {
 						ProvisioningStyle = Automatic;
 					};
 				};
@@ -620,6 +662,7 @@
 			targets = (
 				F637557692B6930074B3F45E /* PickleCoach */,
 				25C890CED80B9F7F80E67BC9 /* PickleCoachTests */,
+				7D094E989DAEC5C00A2D20E2 /* PickleCoachUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -732,6 +775,14 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		16F54C37F0F2DD6232F3E9F5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2A636AB5F92997DBA71A068 /* ScreenTourTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		318FD0CB39FF7B576C4C9D66 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -780,9 +831,31 @@
 			target = F637557692B6930074B3F45E /* PickleCoach */;
 			targetProxy = 0ABD531966EC0D1553EF05D2 /* PBXContainerItemProxy */;
 		};
+		E869B256F3663F7C6C4D34F6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F637557692B6930074B3F45E /* PickleCoach */;
+			targetProxy = 1C933B3D8574C2D9ACD3DFCC /* PBXContainerItemProxy */;
+		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		3AF7B7001E769AB2BAD8FF9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kennethsolomon.PickleCoachUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PickleCoach;
+			};
+			name = Release;
+		};
 		6F7B10B89FA12971E3D0E264 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -790,6 +863,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CL4Z3C7CSV;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = PickleCoach;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -827,6 +901,23 @@
 			};
 			name = Debug;
 		};
+		8781F0B3A2D6BCE1EB0D1FE1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kennethsolomon.PickleCoachUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PickleCoach;
+			};
+			name = Debug;
+		};
 		A42C81FF1B3817A59877AB51 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -834,6 +925,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CL4Z3C7CSV;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = PickleCoach;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -1011,6 +1103,15 @@
 			buildConfigurations = (
 				85AB699274E31E58D8B641E3 /* Debug */,
 				FFCE38EDC4662BF485058F3D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2052EC18EC87DC41C6E0D159 /* Build configuration list for PBXNativeTarget "PickleCoachUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8781F0B3A2D6BCE1EB0D1FE1 /* Debug */,
+				3AF7B7001E769AB2BAD8FF9A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

@@ -35,6 +35,20 @@
                ReferencedContainer = "container:PickleCoach.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "7D094E989DAEC5C00A2D20E2"
+               BuildableName = "PickleCoachUITests.xctest"
+               BlueprintName = "PickleCoachUITests"
+               ReferencedContainer = "container:PickleCoach.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
       </BuildActionEntries>
    </BuildAction>
    <TestAction
@@ -61,6 +75,17 @@
                BlueprintIdentifier = "25C890CED80B9F7F80E67BC9"
                BuildableName = "PickleCoachTests.xctest"
                BlueprintName = "PickleCoachTests"
+               ReferencedContainer = "container:PickleCoach.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "7D094E989DAEC5C00A2D20E2"
+               BuildableName = "PickleCoachUITests.xctest"
+               BlueprintName = "PickleCoachUITests"
                ReferencedContainer = "container:PickleCoach.xcodeproj">
             </BuildableReference>
          </TestableReference>
