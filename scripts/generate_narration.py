@@ -10,8 +10,13 @@ Outputs:
   - PickleCoach/Resources/Narration/*.mp3
   - PickleCoach/Resources/Content/narration.json
 
-Requires macOS `say` and ffmpeg (with libmp3lame). Usage:
-  python3 scripts/generate_narration.py --voice "Ava (Premium)"
+Uses the Kokoro neural TTS model (kokoro-onnx) and ffmpeg (with libmp3lame). Setup:
+  python3 -m venv build/tts-venv && build/tts-venv/bin/pip install kokoro-onnx soundfile
+  mkdir -p build/kokoro && cd build/kokoro
+  curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+  curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+Usage:
+  build/tts-venv/bin/python scripts/generate_narration.py --voice af_heart
 """
 
 import argparse
@@ -23,18 +28,20 @@ import sys
 import wave
 from pathlib import Path
 
+import numpy as np
+from kokoro_onnx import Kokoro
+
 ROOT = Path(__file__).resolve().parent.parent
 LIBRARY = ROOT / "PickleCoach/Diagrams/DiagramLibrary.swift"
 CONTENT = ROOT / "PickleCoach/Resources/Content"
 AUDIO_OUT = ROOT / "PickleCoach/Resources/Narration"
 CACHE = ROOT / "build/narration-cache"
-SAMPLE_RATE = 22050
+MODEL_DIR = ROOT / "build/kokoro"
+SAMPLE_RATE = 24000
 
 CAPTION_PAD = 0.35      # silence after each diagram caption
 SEGMENT_GAP = 0.55      # silence between topic segments
 MAX_STRETCH = 1.5       # animation may slow down to 1/1.5 speed before it holds
-SAY_TIMEOUT = 60        # seconds before a stuck `say` render is retried
-SAY_ATTEMPTS = 3
 
 
 def speech_text(text: str) -> str:
@@ -76,33 +83,36 @@ def parse_diagrams() -> list[dict]:
 
 
 class Synth:
-    def __init__(self, voice: str, rate: int):
+    def __init__(self, voice: str, speed: float):
+        model, voices = MODEL_DIR / "kokoro-v1.0.onnx", MODEL_DIR / "voices-v1.0.bin"
+        for f in (model, voices):
+            if not f.exists():
+                sys.exit(f"Missing Kokoro model file {f}. See the setup steps at the top of this script.")
+        self.kokoro = Kokoro(str(model), str(voices))
+        if voice not in self.kokoro.get_voices():
+            sys.exit(f"Unknown Kokoro voice '{voice}'. Available: {', '.join(sorted(self.kokoro.get_voices()))}")
         self.voice = voice
-        self.rate = rate
+        self.speed = speed
         CACHE.mkdir(parents=True, exist_ok=True)
 
     def clip(self, text: str) -> Path:
         spoken = speech_text(text)
-        key = hashlib.sha1(f"{self.voice}|{self.rate}|{spoken}".encode()).hexdigest()
+        key = hashlib.sha1(f"kokoro|{self.voice}|{self.speed}|{spoken}".encode()).hexdigest()
         path = CACHE / f"{key}.wav"
         if path.exists():
             return path
+        audio, rate = self.kokoro.create(spoken, voice=self.voice, speed=self.speed, lang="en-us")
+        if rate != SAMPLE_RATE:
+            sys.exit(f"Kokoro returned {rate} Hz audio, expected {SAMPLE_RATE} Hz. Text: {spoken}")
+        pcm = (np.clip(audio, -1.0, 1.0) * 32767).astype("<i2").tobytes()
         tmp = CACHE / f"{key}.tmp.wav"
-        command = ["say", "-v", self.voice, "-r", str(self.rate), "--file-format=WAVE",
-                   f"--data-format=LEI16@{SAMPLE_RATE}", "-o", str(tmp), spoken]
-        # Premium voices occasionally hang when rendering to a file; time out and retry.
-        for attempt in range(1, SAY_ATTEMPTS + 1):
-            try:
-                result = subprocess.run(command, capture_output=True, text=True, timeout=SAY_TIMEOUT)
-            except subprocess.TimeoutExpired:
-                tmp.unlink(missing_ok=True)
-                print(f"  `say` timed out after {SAY_TIMEOUT}s (attempt {attempt}/{SAY_ATTEMPTS}): {spoken[:60]}", flush=True)
-                continue
-            if result.returncode != 0:
-                sys.exit(f"`say` failed for voice '{self.voice}' (exit {result.returncode}): {result.stderr.strip()}\nText: {spoken}")
-            tmp.rename(path)
-            return path
-        sys.exit(f"`say` hung {SAY_ATTEMPTS} times for voice '{self.voice}'. Text: {spoken}")
+        with wave.open(str(tmp), "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(SAMPLE_RATE)
+            w.writeframes(pcm)
+        tmp.rename(path)
+        return path
 
 
 class Track:
@@ -197,16 +207,11 @@ def build_topic(file: str, parts: list[tuple[str, int | None, str]], synth: Synt
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--voice", required=True, help='macOS voice name, e.g. "Ava (Premium)"')
-    parser.add_argument("--rate", type=int, default=180, help="speaking rate in words per minute")
+    parser.add_argument("--voice", default="af_heart", help="Kokoro voice id, e.g. af_heart, af_bella, am_michael")
+    parser.add_argument("--speed", type=float, default=1.0, help="speaking speed multiplier")
     args = parser.parse_args()
 
-    voices = subprocess.run(["say", "-v", "?"], capture_output=True, text=True).stdout
-    if not any(line.startswith(args.voice + " ") for line in voices.splitlines()):
-        sys.exit(f"Voice '{args.voice}' is not installed. Install it in System Settings > Accessibility > "
-                 f"Spoken Content > System Voice > Manage Voices.")
-
-    synth = Synth(args.voice, args.rate)
+    synth = Synth(args.voice, args.speed)
     AUDIO_OUT.mkdir(parents=True, exist_ok=True)
     for old in AUDIO_OUT.glob("*.mp3"):
         old.unlink()

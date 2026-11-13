@@ -107,11 +107,10 @@ xcodebuild -project PickleCoach.xcodeproj -scheme PickleCoach \
 
 - **Edit content:** change the JSON in `PickleCoach/Resources/Content/`. The content tests check that every reference resolves (diagrams, drills, levels, quiz answers).
 - **Add an animation:** add a `Diagram` to `DiagramLibrary.swift`, then reference its `id` from a lesson's `diagrams` or a rule's `diagram`.
-- **Regenerate narration** after changing captions, rules or lessons (a test fails if the audio is out of date). This needs macOS `say` and `ffmpeg`. Clips are cached in `build/narration-cache`, so re-runs are fast.
+- **Regenerate narration** after changing captions, rules or lessons (a test fails if the audio is out of date). It uses the free, local [Kokoro](https://github.com/thewh1teagle/kokoro-onnx) neural voice and `ffmpeg`. Setup steps are at the top of the script. Clips are cached in `build/narration-cache`, so re-runs are fast.
   ```sh
-  python3 scripts/generate_narration.py --voice "Ava (Premium)"
+  build/tts-venv/bin/python scripts/generate_narration.py --voice af_heart
   ```
-  Premium voices are free: System Settings > Accessibility > Spoken Content > System Voice > Manage Voices.
 - **Change the logo:** edit `docs/logo-mark.svg`, then regenerate the icon:
   ```sh
   rsvg-convert -w 1024 -h 1024 docs/logo-mark.svg \

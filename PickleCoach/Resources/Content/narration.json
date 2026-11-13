@@ -1,9 +1,9 @@
 {
- "voice": "Ava (Premium)",
+ "voice": "af_heart",
  "diagrams": {
   "court-overview": {
    "file": "diagram-court-overview.mp3",
-   "duration": 19.936,
+   "duration": 18.637,
    "captions": [
     "The kitchen (non-volley zone) is 7 ft deep on each side of the net. No volleys while touching it.",
     "The centerline splits each side into right and left service courts.",
@@ -19,43 +19,37 @@
     },
     {
      "audioStart": 3.75,
-     "audioEnd": 6.836,
+     "audioEnd": 6.558,
      "diagramStart": 2.5,
      "diagramEnd": 2.5
     },
     {
-     "audioStart": 6.836,
-     "audioEnd": 10.586,
+     "audioStart": 6.558,
+     "audioEnd": 10.308,
      "diagramStart": 2.5,
      "diagramEnd": 5.0
     },
     {
-     "audioStart": 10.586,
-     "audioEnd": 11.42,
+     "audioStart": 10.308,
+     "audioEnd": 10.705,
      "diagramStart": 5.0,
      "diagramEnd": 5.0
     },
     {
-     "audioStart": 11.42,
-     "audioEnd": 15.17,
+     "audioStart": 10.705,
+     "audioEnd": 14.447,
      "diagramStart": 5.0,
      "diagramEnd": 7.5
     },
     {
-     "audioStart": 15.17,
-     "audioEnd": 15.456,
-     "diagramStart": 7.5,
-     "diagramEnd": 7.5
-    },
-    {
-     "audioStart": 15.456,
-     "audioEnd": 19.206,
+     "audioStart": 14.447,
+     "audioEnd": 18.197,
      "diagramStart": 7.5,
      "diagramEnd": 10.0
     },
     {
-     "audioStart": 19.206,
-     "audioEnd": 19.936,
+     "audioStart": 18.197,
+     "audioEnd": 18.637,
      "diagramStart": 10.0,
      "diagramEnd": 10.0
     }
@@ -63,7 +57,7 @@
   },
   "serve-diagonal": {
    "file": "diagram-serve-diagonal.mp3",
-   "duration": 13.055,
+   "duration": 12.762,
    "captions": [
     "Stand behind the baseline on the correct side. No foot on the line.",
     "Serve cross-court (diagonally) to the opposite service court.",
@@ -78,25 +72,25 @@
     },
     {
      "audioStart": 1.2,
-     "audioEnd": 4.631,
+     "audioEnd": 4.339,
      "diagramStart": 0.8,
      "diagramEnd": 0.8
     },
     {
-     "audioStart": 4.631,
-     "audioEnd": 6.881,
+     "audioStart": 4.339,
+     "audioEnd": 6.589,
      "diagramStart": 0.8,
      "diagramEnd": 2.3
     },
     {
-     "audioStart": 6.881,
-     "audioEnd": 8.855,
+     "audioStart": 6.589,
+     "audioEnd": 8.124,
      "diagramStart": 2.3,
      "diagramEnd": 2.3
     },
     {
-     "audioStart": 8.855,
-     "audioEnd": 13.055,
+     "audioStart": 8.124,
+     "audioEnd": 12.762,
      "diagramStart": 2.3,
      "diagramEnd": 6.5
     }
@@ -104,7 +98,7 @@
   },
   "two-bounce": {
    "file": "diagram-two-bounce.mp3",
-   "duration": 16.182,
+   "duration": 14.819,
    "captions": [
     "Bounce 1: the receiver must let the serve bounce.",
     "Bounce 2: the serving team must let the return bounce, so they stay back.",
@@ -114,37 +108,37 @@
    "spans": [
     {
      "audioStart": 0.0,
-     "audioEnd": 3.464,
+     "audioEnd": 3.251,
      "diagramStart": 0.0,
      "diagramEnd": 2.4
     },
     {
-     "audioStart": 3.464,
-     "audioEnd": 7.214,
+     "audioStart": 3.251,
+     "audioEnd": 7.001,
      "diagramStart": 2.4,
      "diagramEnd": 4.9
     },
     {
-     "audioStart": 7.214,
-     "audioEnd": 8.507,
+     "audioStart": 7.001,
+     "audioEnd": 7.889,
      "diagramStart": 4.9,
      "diagramEnd": 4.9
     },
     {
-     "audioStart": 8.507,
-     "audioEnd": 11.806,
+     "audioStart": 7.889,
+     "audioEnd": 10.885,
      "diagramStart": 4.9,
      "diagramEnd": 7.4
     },
     {
-     "audioStart": 11.806,
-     "audioEnd": 15.706,
+     "audioStart": 10.885,
+     "audioEnd": 14.785,
      "diagramStart": 7.4,
      "diagramEnd": 10.0
     },
     {
-     "audioStart": 15.706,
-     "audioEnd": 16.182,
+     "audioStart": 14.785,
+     "audioEnd": 14.819,
      "diagramStart": 10.0,
      "diagramEnd": 10.0
     }
@@ -152,7 +146,7 @@
   },
   "doubles-rotation": {
    "file": "diagram-doubles-rotation.mp3",
-   "duration": 29.525,
+   "duration": 25.878,
    "captions": [
     "0-0-2: A1 (starting server) serves from the right. Only one server in the first turn.",
     "A wins the rally: 1 point. A1 switches sides and serves again from the left.",
@@ -169,57 +163,57 @@
     },
     {
      "audioStart": 4.5,
-     "audioEnd": 8.068,
+     "audioEnd": 6.707,
      "diagramStart": 3.0,
      "diagramEnd": 3.0
     },
     {
-     "audioStart": 8.068,
-     "audioEnd": 11.668,
+     "audioStart": 6.707,
+     "audioEnd": 10.307,
      "diagramStart": 3.0,
      "diagramEnd": 5.4
     },
     {
-     "audioStart": 11.668,
-     "audioEnd": 14.081,
+     "audioStart": 10.307,
+     "audioEnd": 11.985,
      "diagramStart": 5.4,
      "diagramEnd": 5.4
     },
     {
-     "audioStart": 14.081,
-     "audioEnd": 18.581,
+     "audioStart": 11.985,
+     "audioEnd": 16.485,
      "diagramStart": 5.4,
      "diagramEnd": 8.4
     },
     {
-     "audioStart": 18.581,
-     "audioEnd": 19.849,
+     "audioStart": 16.485,
+     "audioEnd": 16.815,
      "diagramStart": 8.4,
      "diagramEnd": 8.4
     },
     {
-     "audioStart": 19.849,
-     "audioEnd": 24.349,
+     "audioStart": 16.815,
+     "audioEnd": 21.315,
      "diagramStart": 8.4,
      "diagramEnd": 11.4
     },
     {
-     "audioStart": 24.349,
-     "audioEnd": 28.999,
+     "audioStart": 21.315,
+     "audioEnd": 21.347,
      "diagramStart": 11.4,
-     "diagramEnd": 14.5
+     "diagramEnd": 11.4
     },
     {
-     "audioStart": 28.999,
-     "audioEnd": 29.525,
-     "diagramStart": 14.5,
+     "audioStart": 21.347,
+     "audioEnd": 25.878,
+     "diagramStart": 11.4,
      "diagramEnd": 14.5
     }
    ]
   },
   "return-and-approach": {
    "file": "diagram-return-and-approach.mp3",
-   "duration": 13.497,
+   "duration": 12.941,
    "captions": [
     "Let the serve bounce, then hit a deep, high return.",
     "Run to the kitchen line while your return is in the air.",
@@ -235,37 +229,37 @@
     },
     {
      "audioStart": 2.7,
-     "audioEnd": 3.587,
+     "audioEnd": 3.23,
      "diagramStart": 1.8,
      "diagramEnd": 1.8
     },
     {
-     "audioStart": 3.587,
-     "audioEnd": 6.929,
+     "audioStart": 3.23,
+     "audioEnd": 6.588,
      "diagramStart": 1.8,
      "diagramEnd": 4.3
     },
     {
-     "audioStart": 6.929,
-     "audioEnd": 9.479,
+     "audioStart": 6.588,
+     "audioEnd": 9.138,
      "diagramStart": 4.3,
      "diagramEnd": 6.0
     },
     {
-     "audioStart": 9.479,
-     "audioEnd": 10.039,
+     "audioStart": 9.138,
+     "audioEnd": 9.541,
      "diagramStart": 6.0,
      "diagramEnd": 6.0
     },
     {
-     "audioStart": 10.039,
-     "audioEnd": 13.039,
+     "audioStart": 9.541,
+     "audioEnd": 12.541,
      "diagramStart": 6.0,
      "diagramEnd": 8.0
     },
     {
-     "audioStart": 13.039,
-     "audioEnd": 13.497,
+     "audioStart": 12.541,
+     "audioEnd": 12.941,
      "diagramStart": 8.0,
      "diagramEnd": 8.0
     }
@@ -273,7 +267,7 @@
   },
   "transition-reset": {
    "file": "diagram-transition-reset.mp3",
-   "duration": 14.584,
+   "duration": 14.229,
    "captions": [
     "Move up after your shot, then split step in the transition zone.",
     "Hard ball at your feet: absorb it with a soft reset into their kitchen.",
@@ -289,31 +283,31 @@
     },
     {
      "audioStart": 1.65,
-     "audioEnd": 4.179,
+     "audioEnd": 3.998,
      "diagramStart": 1.1,
      "diagramEnd": 1.1
     },
     {
-     "audioStart": 4.179,
-     "audioEnd": 7.479,
+     "audioStart": 3.998,
+     "audioEnd": 7.298,
      "diagramStart": 1.1,
      "diagramEnd": 3.3
     },
     {
-     "audioStart": 7.479,
-     "audioEnd": 8.57,
+     "audioStart": 7.298,
+     "audioEnd": 8.529,
      "diagramStart": 3.3,
      "diagramEnd": 3.3
     },
     {
-     "audioStart": 8.57,
-     "audioEnd": 11.104,
+     "audioStart": 8.529,
+     "audioEnd": 10.829,
      "diagramStart": 3.3,
      "diagramEnd": 5.6
     },
     {
-     "audioStart": 11.104,
-     "audioEnd": 14.584,
+     "audioStart": 10.829,
+     "audioEnd": 14.229,
      "diagramStart": 5.6,
      "diagramEnd": 9.0
     }
@@ -321,7 +315,7 @@
   },
   "partner-shift": {
    "file": "diagram-partner-shift.mp3",
-   "duration": 15.622,
+   "duration": 13.999,
    "captions": [
     "Ball goes wide right: both partners shift right. The near player covers the line.",
     "Ball goes left: shift left together, so the middle stays closed.",
@@ -336,31 +330,25 @@
     },
     {
      "audioStart": 5.1,
-     "audioEnd": 5.711,
+     "audioEnd": 5.257,
      "diagramStart": 3.4,
      "diagramEnd": 3.4
     },
     {
-     "audioStart": 5.711,
-     "audioEnd": 10.211,
+     "audioStart": 5.257,
+     "audioEnd": 9.297,
      "diagramStart": 3.4,
      "diagramEnd": 6.4
     },
     {
-     "audioStart": 10.211,
-     "audioEnd": 10.422,
-     "diagramStart": 6.4,
-     "diagramEnd": 6.4
-    },
-    {
-     "audioStart": 10.422,
-     "audioEnd": 14.322,
+     "audioStart": 9.297,
+     "audioEnd": 13.197,
      "diagramStart": 6.4,
      "diagramEnd": 9.0
     },
     {
-     "audioStart": 14.322,
-     "audioEnd": 15.623,
+     "audioStart": 13.197,
+     "audioEnd": 13.999,
      "diagramStart": 9.0,
      "diagramEnd": 9.0
     }
@@ -368,7 +356,7 @@
   },
   "stacking": {
    "file": "diagram-stacking.mp3",
-   "duration": 18.588,
+   "duration": 16.901,
    "captions": [
     "Score is even, so A1 must serve from the right. A2 waits on the same side, just outside.",
     "After the serve, A1 crosses to the left, their preferred side, and A2 takes the right.",
@@ -383,31 +371,31 @@
     },
     {
      "audioStart": 2.85,
-     "audioEnd": 6.79,
+     "audioEnd": 6.067,
      "diagramStart": 1.9,
      "diagramEnd": 1.9
     },
     {
-     "audioStart": 6.79,
-     "audioEnd": 9.34,
+     "audioStart": 6.067,
+     "audioEnd": 8.617,
      "diagramStart": 1.9,
      "diagramEnd": 3.6
     },
     {
-     "audioStart": 9.34,
-     "audioEnd": 13.167,
+     "audioStart": 8.617,
+     "audioEnd": 11.687,
      "diagramStart": 3.6,
      "diagramEnd": 3.6
     },
     {
-     "audioStart": 13.167,
-     "audioEnd": 18.267,
+     "audioStart": 11.687,
+     "audioEnd": 16.787,
      "diagramStart": 3.6,
      "diagramEnd": 7.0
     },
     {
-     "audioStart": 18.267,
-     "audioEnd": 18.588,
+     "audioStart": 16.787,
+     "audioEnd": 16.901,
      "diagramStart": 7.0,
      "diagramEnd": 7.0
     }
@@ -415,7 +403,7 @@
   },
   "erne": {
    "file": "diagram-erne.mp3",
-   "duration": 12.832,
+   "duration": 12.101,
    "captions": [
     "Watch for the opponent dinking down your sideline.",
     "Jump over (or go around) the kitchen corner and land outside the court.",
@@ -430,25 +418,25 @@
     },
     {
      "audioStart": 1.35,
-     "audioEnd": 3.073,
+     "audioEnd": 2.995,
      "diagramStart": 0.9,
      "diagramEnd": 0.9
     },
     {
-     "audioStart": 3.073,
-     "audioEnd": 4.723,
+     "audioStart": 2.995,
+     "audioEnd": 4.645,
      "diagramStart": 0.9,
      "diagramEnd": 2.0
     },
     {
-     "audioStart": 4.723,
-     "audioEnd": 7.703,
+     "audioStart": 4.645,
+     "audioEnd": 7.42,
      "diagramStart": 2.0,
      "diagramEnd": 2.0
     },
     {
-     "audioStart": 7.702,
-     "audioEnd": 12.832,
+     "audioStart": 7.42,
+     "audioEnd": 12.101,
      "diagramStart": 2.0,
      "diagramEnd": 6.0
     }
@@ -456,7 +444,7 @@
   },
   "atp": {
    "file": "diagram-atp.mp3",
-   "duration": 14.128,
+   "duration": 12.314,
    "captions": [
     "A sharp angled ball bounces near your sideline...",
     "...and carries wide. Chase it outside the court, staying on your side.",
@@ -471,25 +459,25 @@
     },
     {
      "audioStart": 1.8,
-     "audioEnd": 3.459,
+     "audioEnd": 3.145,
      "diagramStart": 1.2,
      "diagramEnd": 1.2
     },
     {
-     "audioStart": 3.459,
-     "audioEnd": 5.259,
+     "audioStart": 3.145,
+     "audioEnd": 4.945,
      "diagramStart": 1.2,
      "diagramEnd": 2.4
     },
     {
-     "audioStart": 5.259,
-     "audioEnd": 8.711,
+     "audioStart": 4.945,
+     "audioEnd": 7.228,
      "diagramStart": 2.4,
      "diagramEnd": 2.4
     },
     {
-     "audioStart": 8.711,
-     "audioEnd": 14.128,
+     "audioStart": 7.228,
+     "audioEnd": 12.314,
      "diagramStart": 2.4,
      "diagramEnd": 6.5
     }
@@ -497,7 +485,7 @@
   },
   "kitchen-volley": {
    "file": "diagram-kitchen-volley.mp3",
-   "duration": 10.991,
+   "duration": 11.025,
    "captions": [
     "Both feet behind the kitchen line, so the volley is legal. Reaching over the kitchen is OK.",
     "Step on or over the line while volleying and it's a fault, even if the volley is a winner."
@@ -505,19 +493,13 @@
    "spans": [
     {
      "audioStart": 0.0,
-     "audioEnd": 5.85,
+     "audioEnd": 5.79,
      "diagramStart": 0.0,
      "diagramEnd": 3.9
     },
     {
-     "audioStart": 5.85,
-     "audioEnd": 5.943,
-     "diagramStart": 3.9,
-     "diagramEnd": 3.9
-    },
-    {
-     "audioStart": 5.943,
-     "audioEnd": 10.991,
+     "audioStart": 5.79,
+     "audioEnd": 11.025,
      "diagramStart": 3.9,
      "diagramEnd": 8.0
     }
@@ -525,7 +507,7 @@
   },
   "kitchen-momentum": {
    "file": "diagram-kitchen-momentum.mp3",
-   "duration": 8.183,
+   "duration": 7.953,
    "captions": [
     "A big volley close to the line...",
     "...but momentum carries you into the kitchen. That's still a fault, even after the ball is dead."
@@ -533,13 +515,13 @@
    "spans": [
     {
      "audioStart": 0.0,
-     "audioEnd": 2.124,
+     "audioEnd": 2.206,
      "diagramStart": 0.0,
      "diagramEnd": 2.0
     },
     {
-     "audioStart": 2.124,
-     "audioEnd": 8.183,
+     "audioStart": 2.206,
+     "audioEnd": 7.953,
      "diagramStart": 2.0,
      "diagramEnd": 6.5
     }
@@ -547,7 +529,7 @@
   },
   "ready-stance": {
    "file": "diagram-ready-stance.mp3",
-   "duration": 8.189,
+   "duration": 7.419,
    "captions": [
     "From standing tall...",
     "...drop into ready: feet wider than shoulders, knees bent, paddle up in front of your chest."
@@ -561,21 +543,15 @@
     },
     {
      "audioStart": 1.8,
-     "audioEnd": 8.1,
+     "audioEnd": 7.419,
      "diagramStart": 1.8,
-     "diagramEnd": 6.0
-    },
-    {
-     "audioStart": 8.1,
-     "audioEnd": 8.189,
-     "diagramStart": 6.0,
      "diagramEnd": 6.0
     }
    ]
   },
   "split-step": {
    "file": "diagram-split-step.mp3",
-   "duration": 10.488,
+   "duration": 9.69,
    "captions": [
     "Move forward toward the kitchen line...",
     "...and make a small hop just as your opponent hits.",
@@ -584,31 +560,25 @@
    "spans": [
     {
      "audioStart": 0.0,
-     "audioEnd": 2.4,
+     "audioEnd": 2.249,
      "diagramStart": 0.0,
      "diagramEnd": 1.6
     },
     {
-     "audioStart": 2.4,
-     "audioEnd": 2.428,
-     "diagramStart": 1.6,
-     "diagramEnd": 1.6
-    },
-    {
-     "audioStart": 2.428,
-     "audioEnd": 3.328,
+     "audioStart": 2.249,
+     "audioEnd": 3.149,
      "diagramStart": 1.6,
      "diagramEnd": 2.2
     },
     {
-     "audioStart": 3.328,
-     "audioEnd": 5.984,
+     "audioStart": 3.149,
+     "audioEnd": 5.201,
      "diagramStart": 2.2,
      "diagramEnd": 2.2
     },
     {
-     "audioStart": 5.984,
-     "audioEnd": 10.488,
+     "audioStart": 5.201,
+     "audioEnd": 9.69,
      "diagramStart": 2.2,
      "diagramEnd": 5.5
     }
@@ -616,7 +586,7 @@
   },
   "serve-motion": {
    "file": "diagram-serve-motion.mp3",
-   "duration": 14.399,
+   "duration": 13.466,
    "captions": [
     "Feet behind the baseline. Hold the ball out in front, around waist height.",
     "At contact: paddle moving upward, paddle head below the wrist, ball below the waist.",
@@ -631,25 +601,25 @@
     },
     {
      "audioStart": 2.1,
-     "audioEnd": 5.072,
+     "audioEnd": 4.659,
      "diagramStart": 1.4,
      "diagramEnd": 1.4
     },
     {
-     "audioStart": 5.072,
-     "audioEnd": 6.272,
+     "audioStart": 4.659,
+     "audioEnd": 5.859,
      "diagramStart": 1.4,
      "diagramEnd": 2.2
     },
     {
-     "audioStart": 6.272,
-     "audioEnd": 10.782,
+     "audioStart": 5.859,
+     "audioEnd": 9.852,
      "diagramStart": 2.2,
      "diagramEnd": 2.2
     },
     {
-     "audioStart": 10.782,
-     "audioEnd": 14.399,
+     "audioStart": 9.852,
+     "audioEnd": 13.466,
      "diagramStart": 2.2,
      "diagramEnd": 5.0
     }
@@ -657,7 +627,7 @@
   },
   "dink": {
    "file": "diagram-dink.mp3",
-   "duration": 9.514,
+   "duration": 8.999,
    "captions": [
     "Low stance, firm wrist. Lift the ball from the shoulder, with no flick.",
     "The arc peaks on your side and drops into their kitchen, so they can't attack it."
@@ -671,19 +641,19 @@
     },
     {
      "audioStart": 2.25,
-     "audioEnd": 4.873,
+     "audioEnd": 4.425,
      "diagramStart": 1.5,
      "diagramEnd": 1.5
     },
     {
-     "audioStart": 4.873,
-     "audioEnd": 8.923,
+     "audioStart": 4.425,
+     "audioEnd": 8.475,
      "diagramStart": 1.5,
      "diagramEnd": 4.2
     },
     {
-     "audioStart": 8.923,
-     "audioEnd": 9.514,
+     "audioStart": 8.475,
+     "audioEnd": 8.999,
      "diagramStart": 4.2,
      "diagramEnd": 4.2
     }
@@ -691,7 +661,7 @@
   },
   "volley-punch": {
    "file": "diagram-volley-punch.mp3",
-   "duration": 10.236,
+   "duration": 9.532,
    "captions": [
     "Paddle up and in front. Punch with a short forward push and no backswing.",
     "Against a hard ball, just block: firm wrist, soft grip, aim for their kitchen."
@@ -705,19 +675,19 @@
     },
     {
      "audioStart": 3.0,
-     "audioEnd": 4.631,
+     "audioEnd": 4.51,
      "diagramStart": 2.0,
      "diagramEnd": 2.0
     },
     {
-     "audioStart": 4.631,
-     "audioEnd": 8.231,
+     "audioStart": 4.51,
+     "audioEnd": 8.11,
      "diagramStart": 2.0,
      "diagramEnd": 4.4
     },
     {
-     "audioStart": 8.231,
-     "audioEnd": 10.236,
+     "audioStart": 8.11,
+     "audioEnd": 9.532,
      "diagramStart": 4.4,
      "diagramEnd": 4.4
     }
@@ -725,7 +695,7 @@
   },
   "groundstroke": {
    "file": "diagram-groundstroke.mp3",
-   "duration": 7.727,
+   "duration": 7.74,
    "captions": [
     "Turn your shoulders early and use a short backswing.",
     "Meet the ball out in front, then swing low to high and finish toward your target."
@@ -739,13 +709,13 @@
     },
     {
      "audioStart": 2.1,
-     "audioEnd": 3.061,
+     "audioEnd": 3.038,
      "diagramStart": 1.4,
      "diagramEnd": 1.4
     },
     {
-     "audioStart": 3.061,
-     "audioEnd": 7.727,
+     "audioStart": 3.038,
+     "audioEnd": 7.74,
      "diagramStart": 1.4,
      "diagramEnd": 5.0
     }
@@ -753,7 +723,7 @@
   },
   "third-shot-drop": {
    "file": "diagram-third-shot-drop.mp3",
-   "duration": 12.144,
+   "duration": 12.186,
    "captions": [
     "You're back at the baseline after the return. Get behind the ball early.",
     "Lift a soft arc that peaks on your side and lands in their kitchen.",
@@ -768,25 +738,25 @@
     },
     {
      "audioStart": 2.4,
-     "audioEnd": 4.409,
+     "audioEnd": 4.275,
      "diagramStart": 1.6,
      "diagramEnd": 1.6
     },
     {
-     "audioStart": 4.409,
-     "audioEnd": 7.409,
+     "audioStart": 4.275,
+     "audioEnd": 7.275,
      "diagramStart": 1.6,
      "diagramEnd": 3.6
     },
     {
-     "audioStart": 7.409,
-     "audioEnd": 8.295,
+     "audioStart": 7.275,
+     "audioEnd": 8.38,
      "diagramStart": 3.6,
      "diagramEnd": 3.6
     },
     {
-     "audioStart": 8.295,
-     "audioEnd": 12.144,
+     "audioStart": 8.38,
+     "audioEnd": 12.186,
      "diagramStart": 3.6,
      "diagramEnd": 7.2
     }
@@ -794,7 +764,7 @@
   },
   "drive": {
    "file": "diagram-drive.mp3",
-   "duration": 14.437,
+   "duration": 13.274,
    "captions": [
     "3rd-shot drive: brush up for topspin and keep it low over the net, aimed at their feet.",
     "Their block comes back soft. Move up behind your drive.",
@@ -809,31 +779,31 @@
     },
     {
      "audioStart": 3.45,
-     "audioEnd": 5.687,
+     "audioEnd": 5.513,
      "diagramStart": 2.3,
      "diagramEnd": 2.3
     },
     {
-     "audioStart": 5.687,
-     "audioEnd": 8.087,
+     "audioStart": 5.513,
+     "audioEnd": 7.913,
      "diagramStart": 2.3,
      "diagramEnd": 3.9
     },
     {
-     "audioStart": 8.087,
-     "audioEnd": 9.748,
+     "audioStart": 7.913,
+     "audioEnd": 9.063,
      "diagramStart": 3.9,
      "diagramEnd": 3.9
     },
     {
-     "audioStart": 9.748,
-     "audioEnd": 13.648,
+     "audioStart": 9.063,
+     "audioEnd": 12.963,
      "diagramStart": 3.9,
      "diagramEnd": 6.5
     },
     {
-     "audioStart": 13.648,
-     "audioEnd": 14.437,
+     "audioStart": 12.963,
+     "audioEnd": 13.274,
      "diagramStart": 6.5,
      "diagramEnd": 6.5
     }
@@ -841,7 +811,7 @@
   },
   "lob-overhead": {
    "file": "diagram-lob-overhead.mp3",
-   "duration": 10.398,
+   "duration": 9.745,
    "captions": [
     "Opponent lobs. Turn sideways, point at the ball, and move back with crossover steps.",
     "Hit it in front at full reach and snap it down toward their feet or the middle."
@@ -855,13 +825,13 @@
     },
     {
      "audioStart": 3.3,
-     "audioEnd": 6.164,
+     "audioEnd": 5.406,
      "diagramStart": 2.2,
      "diagramEnd": 2.2
     },
     {
-     "audioStart": 6.164,
-     "audioEnd": 10.398,
+     "audioStart": 5.406,
+     "audioEnd": 9.745,
      "diagramStart": 2.2,
      "diagramEnd": 6.0
     }
@@ -869,7 +839,7 @@
   },
   "shuffle-step": {
    "file": "diagram-shuffle-step.mp3",
-   "duration": 10.813,
+   "duration": 10.031,
    "captions": [
     "The lead foot steps out toward the ball.",
     "The trail foot follows. Never let your heels click together.",
@@ -884,39 +854,33 @@
     },
     {
      "audioStart": 1.5,
-     "audioEnd": 2.457,
+     "audioEnd": 2.419,
      "diagramStart": 1.0,
      "diagramEnd": 1.0
     },
     {
-     "audioStart": 2.458,
-     "audioEnd": 5.158,
+     "audioStart": 2.419,
+     "audioEnd": 5.119,
      "diagramStart": 1.0,
      "diagramEnd": 2.8
     },
     {
-     "audioStart": 5.158,
-     "audioEnd": 6.472,
+     "audioStart": 5.119,
+     "audioEnd": 6.012,
      "diagramStart": 2.8,
      "diagramEnd": 2.8
     },
     {
-     "audioStart": 6.472,
-     "audioEnd": 10.672,
+     "audioStart": 6.012,
+     "audioEnd": 10.031,
      "diagramStart": 2.8,
-     "diagramEnd": 5.6
-    },
-    {
-     "audioStart": 10.672,
-     "audioEnd": 10.813,
-     "diagramStart": 5.6,
      "diagramEnd": 5.6
     }
    ]
   },
   "crossover-step": {
    "file": "diagram-crossover-step.mp3",
-   "duration": 11.204,
+   "duration": 10.747,
    "captions": [
     "For a wide ball, open the lead foot toward it.",
     "Cross the trail foot in front to cover ground fast.",
@@ -932,37 +896,37 @@
     },
     {
      "audioStart": 1.35,
-     "audioEnd": 3.055,
+     "audioEnd": 3.017,
      "diagramStart": 0.9,
      "diagramEnd": 0.9
     },
     {
-     "audioStart": 3.055,
-     "audioEnd": 5.005,
+     "audioStart": 3.017,
+     "audioEnd": 4.967,
      "diagramStart": 0.9,
      "diagramEnd": 2.2
     },
     {
-     "audioStart": 5.005,
-     "audioEnd": 6.451,
+     "audioStart": 4.967,
+     "audioEnd": 6.119,
      "diagramStart": 2.2,
      "diagramEnd": 2.2
     },
     {
-     "audioStart": 6.451,
-     "audioEnd": 8.101,
+     "audioStart": 6.119,
+     "audioEnd": 7.769,
      "diagramStart": 2.2,
      "diagramEnd": 3.3
     },
     {
-     "audioStart": 8.101,
-     "audioEnd": 8.395,
+     "audioStart": 7.769,
+     "audioEnd": 8.047,
      "diagramStart": 3.3,
      "diagramEnd": 3.3
     },
     {
-     "audioStart": 8.395,
-     "audioEnd": 11.204,
+     "audioStart": 8.047,
+     "audioEnd": 10.747,
      "diagramStart": 3.3,
      "diagramEnd": 6.0
     }
@@ -970,7 +934,7 @@
   },
   "drill-serve-targets": {
    "file": "diagram-drill-serve-targets.mp3",
-   "duration": 12.943,
+   "duration": 12.705,
    "captions": [
     "Aim deep: the back third of the service court, about 3 feet inside the baseline.",
     "Serve 10 from the right side and count how many land in the target.",
@@ -985,25 +949,25 @@
     },
     {
      "audioStart": 3.6,
-     "audioEnd": 5.27,
+     "audioEnd": 5.065,
      "diagramStart": 2.4,
      "diagramEnd": 2.4
     },
     {
-     "audioStart": 5.27,
-     "audioEnd": 8.27,
+     "audioStart": 5.065,
+     "audioEnd": 8.065,
      "diagramStart": 2.4,
      "diagramEnd": 4.4
     },
     {
-     "audioStart": 8.27,
-     "audioEnd": 9.343,
+     "audioStart": 8.065,
+     "audioEnd": 9.105,
      "diagramStart": 4.4,
      "diagramEnd": 4.4
     },
     {
-     "audioStart": 9.343,
-     "audioEnd": 12.943,
+     "audioStart": 9.105,
+     "audioEnd": 12.705,
      "diagramStart": 4.4,
      "diagramEnd": 8.0
     }
@@ -1011,7 +975,7 @@
   },
   "drill-wall-rally": {
    "file": "diagram-drill-wall-rally.mp3",
-   "duration": 10.027,
+   "duration": 9.404,
    "captions": [
     "Stand about 10 feet from a wall and mark a line at net height, 34 inches.",
     "Hit soft forehands above the line, letting the ball bounce once each time."
@@ -1025,19 +989,19 @@
     },
     {
      "audioStart": 3.75,
-     "audioEnd": 5.154,
+     "audioEnd": 5.001,
      "diagramStart": 2.5,
      "diagramEnd": 2.5
     },
     {
-     "audioStart": 5.154,
-     "audioEnd": 8.904,
+     "audioStart": 5.001,
+     "audioEnd": 8.751,
      "diagramStart": 2.5,
      "diagramEnd": 5.0
     },
     {
-     "audioStart": 8.904,
-     "audioEnd": 10.027,
+     "audioStart": 8.751,
+     "audioEnd": 9.404,
      "diagramStart": 5.0,
      "diagramEnd": 5.0
     }
@@ -1045,7 +1009,7 @@
   },
   "drill-coop-rally": {
    "file": "diagram-drill-coop-rally.mp3",
-   "duration": 13.162,
+   "duration": 12.889,
    "captions": [
     "Both players start at the baseline. Rally down the middle at medium pace and let every ball bounce.",
     "Count your shots out loud as a team.",
@@ -1060,19 +1024,19 @@
     },
     {
      "audioStart": 3.3,
-     "audioEnd": 6.291,
+     "audioEnd": 6.089,
      "diagramStart": 2.2,
      "diagramEnd": 2.2
     },
     {
-     "audioStart": 6.291,
-     "audioEnd": 8.762,
+     "audioStart": 6.089,
+     "audioEnd": 8.489,
      "diagramStart": 2.2,
      "diagramEnd": 4.6
     },
     {
-     "audioStart": 8.762,
-     "audioEnd": 13.162,
+     "audioStart": 8.489,
+     "audioEnd": 12.889,
      "diagramStart": 4.6,
      "diagramEnd": 9.0
     }
@@ -1080,7 +1044,7 @@
   },
   "drill-crosscourt-dink": {
    "file": "diagram-drill-crosscourt-dink.mp3",
-   "duration": 12.059,
+   "duration": 11.503,
    "captions": [
     "Stand diagonally across from your partner, toes just behind the kitchen line.",
     "Dink cross-court only. Every ball must land in the kitchen.",
@@ -1095,19 +1059,19 @@
     },
     {
      "audioStart": 4.2,
-     "audioEnd": 5.107,
+     "audioEnd": 4.681,
      "diagramStart": 2.8,
      "diagramEnd": 2.8
     },
     {
-     "audioStart": 5.107,
-     "audioEnd": 8.984,
+     "audioStart": 4.681,
+     "audioEnd": 8.657,
      "diagramStart": 2.8,
      "diagramEnd": 5.6
     },
     {
-     "audioStart": 8.984,
-     "audioEnd": 12.059,
+     "audioStart": 8.657,
+     "audioEnd": 11.503,
      "diagramStart": 5.6,
      "diagramEnd": 8.4
     }
@@ -1115,7 +1079,7 @@
   },
   "drill-skinny-singles": {
    "file": "diagram-drill-skinny-singles.mp3",
-   "duration": 15.546,
+   "duration": 14.383,
    "captions": [
     "Mini-singles uses only half the court, chosen by each player's score.",
     "Even score means the right half. An extra line extends the centerline through the kitchen.",
@@ -1130,25 +1094,25 @@
     },
     {
      "audioStart": 2.7,
-     "audioEnd": 5.125,
+     "audioEnd": 4.169,
      "diagramStart": 1.8,
      "diagramEnd": 1.8
     },
     {
-     "audioStart": 5.125,
-     "audioEnd": 9.475,
+     "audioStart": 4.169,
+     "audioEnd": 8.519,
      "diagramStart": 1.8,
      "diagramEnd": 4.7
     },
     {
-     "audioStart": 9.475,
-     "audioEnd": 10.916,
+     "audioStart": 8.519,
+     "audioEnd": 9.788,
      "diagramStart": 4.7,
      "diagramEnd": 4.7
     },
     {
-     "audioStart": 10.916,
-     "audioEnd": 15.546,
+     "audioStart": 9.788,
+     "audioEnd": 14.383,
      "diagramStart": 4.7,
      "diagramEnd": 8.0
     }
@@ -1156,7 +1120,7 @@
   },
   "drill-drop-ladder": {
    "file": "diagram-drill-drop-ladder.mp3",
-   "duration": 17.251,
+   "duration": 15.971,
    "captions": [
     "Start at the kitchen line. The feeder sends easy balls, and you drop them into the kitchen.",
     "After 3 good drops in a row, take a step back.",
@@ -1172,31 +1136,31 @@
     },
     {
      "audioStart": 3.6,
-     "audioEnd": 5.711,
+     "audioEnd": 5.235,
      "diagramStart": 2.4,
      "diagramEnd": 2.4
     },
     {
-     "audioStart": 5.711,
-     "audioEnd": 9.203,
+     "audioStart": 5.235,
+     "audioEnd": 8.401,
      "diagramStart": 2.4,
      "diagramEnd": 4.8
     },
     {
-     "audioStart": 9.203,
-     "audioEnd": 12.803,
+     "audioStart": 8.401,
+     "audioEnd": 12.001,
      "diagramStart": 4.8,
      "diagramEnd": 7.2
     },
     {
-     "audioStart": 12.803,
-     "audioEnd": 13.561,
+     "audioStart": 12.001,
+     "audioEnd": 12.399,
      "diagramStart": 7.2,
      "diagramEnd": 7.2
     },
     {
-     "audioStart": 13.561,
-     "audioEnd": 17.251,
+     "audioStart": 12.399,
+     "audioEnd": 15.971,
      "diagramStart": 7.2,
      "diagramEnd": 10.0
     }
@@ -1204,7 +1168,7 @@
   },
   "drill-volley-hands": {
    "file": "diagram-drill-volley-hands.mp3",
-   "duration": 9.482,
+   "duration": 8.807,
    "captions": [
     "Both players stand a step behind the kitchen line, paddles up in front.",
     "Volley back and forth without letting the ball bounce. Keep the swing short."
@@ -1218,19 +1182,19 @@
     },
     {
      "audioStart": 3.3,
-     "audioEnd": 4.851,
+     "audioEnd": 4.297,
      "diagramStart": 2.2,
      "diagramEnd": 2.2
     },
     {
-     "audioStart": 4.851,
-     "audioEnd": 8.151,
+     "audioStart": 4.297,
+     "audioEnd": 7.597,
      "diagramStart": 2.2,
      "diagramEnd": 4.4
     },
     {
-     "audioStart": 8.151,
-     "audioEnd": 9.482,
+     "audioStart": 7.597,
+     "audioEnd": 8.807,
      "diagramStart": 4.4,
      "diagramEnd": 4.4
     }
@@ -1238,7 +1202,7 @@
   },
   "drill-speedup-counter": {
    "file": "diagram-drill-speedup-counter.mp3",
-   "duration": 10.405,
+   "duration": 10.117,
    "captions": [
     "Dink until someone gives you a ball above net height.",
     "That player speeds it up at the opponent's paddle-side hip.",
@@ -1253,25 +1217,25 @@
     },
     {
      "audioStart": 2.4,
-     "audioEnd": 3.096,
+     "audioEnd": 3.23,
      "diagramStart": 1.6,
      "diagramEnd": 1.6
     },
     {
-     "audioStart": 3.096,
-     "audioEnd": 4.446,
+     "audioStart": 3.23,
+     "audioEnd": 4.58,
      "diagramStart": 1.6,
      "diagramEnd": 2.5
     },
     {
-     "audioStart": 4.446,
-     "audioEnd": 6.822,
+     "audioStart": 4.58,
+     "audioEnd": 6.503,
      "diagramStart": 2.5,
      "diagramEnd": 2.5
     },
     {
-     "audioStart": 6.822,
-     "audioEnd": 10.405,
+     "audioStart": 6.503,
+     "audioEnd": 10.117,
      "diagramStart": 2.5,
      "diagramEnd": 6.0
     }
@@ -1279,7 +1243,7 @@
   },
   "drill-pressure-start": {
    "file": "diagram-drill-pressure-start.mp3",
-   "duration": 13.381,
+   "duration": 12.485,
    "captions": [
     "Start every game at 8-8-2 to practice close endings.",
     "Before every point, breathe out slowly and say your cue word.",
@@ -1294,31 +1258,31 @@
     },
     {
      "audioStart": 3.3,
-     "audioEnd": 4.468,
+     "audioEnd": 4.211,
      "diagramStart": 2.2,
      "diagramEnd": 2.2
     },
     {
-     "audioStart": 4.468,
-     "audioEnd": 7.468,
+     "audioStart": 4.211,
+     "audioEnd": 7.211,
      "diagramStart": 2.2,
      "diagramEnd": 4.2
     },
     {
-     "audioStart": 7.468,
-     "audioEnd": 8.542,
+     "audioStart": 7.211,
+     "audioEnd": 7.868,
      "diagramStart": 4.2,
      "diagramEnd": 4.2
     },
     {
-     "audioStart": 8.542,
-     "audioEnd": 11.992,
+     "audioStart": 7.868,
+     "audioEnd": 11.318,
      "diagramStart": 4.2,
      "diagramEnd": 6.5
     },
     {
-     "audioStart": 11.992,
-     "audioEnd": 13.381,
+     "audioStart": 11.318,
+     "audioEnd": 12.485,
      "diagramStart": 6.5,
      "diagramEnd": 6.5
     }
@@ -1328,3506 +1292,3506 @@
  "topics": {
   "rule:game-overview": {
    "file": "rule-game-overview.mp3",
-   "duration": 59.44,
+   "duration": 56.304,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "How a Game Works",
      "start": 0.0,
-     "end": 1.214
+     "end": 1.067
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Pickleball is played on a 20 x 44 ft court with a low net. You serve underhand and diagonally, then rally until someone misses or breaks a rule. In standard scoring, only the serving side can win a point. Games are usually played to 11, and you must win by 2.",
-     "start": 1.764,
-     "end": 19.376
+     "start": 1.617,
+     "end": 19.025
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Play singles (1 vs 1) or doubles (2 vs 2) on the same size court.",
-     "start": 19.926,
-     "end": 25.666
+     "start": 19.575,
+     "end": 24.268
     },
     {
      "kind": "point",
      "index": 1,
      "text": "The serve goes diagonally into the opposite service court, and it must clear the kitchen.",
-     "start": 26.216,
-     "end": 31.283
+     "start": 24.818,
+     "end": 29.639
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Standard (side-out) scoring: you only score a point when your side served and won the rally.",
-     "start": 31.833,
-     "end": 37.635
+     "start": 30.189,
+     "end": 35.373
     },
     {
      "kind": "point",
      "index": 3,
      "text": "If the receiving side wins the rally, nobody scores. The serve just moves on (the next server or a side out).",
-     "start": 38.185,
-     "end": 45.508
+     "start": 35.923,
+     "end": 42.729
     },
     {
      "kind": "point",
      "index": 4,
      "text": "Normal game: first to 11, win by 2. Tournaments may also use games to 15 or 21.",
-     "start": 46.058,
-     "end": 52.904
+     "start": 43.279,
+     "end": 49.828
     },
     {
      "kind": "point",
      "index": 5,
      "text": "Two features make pickleball unique: the two-bounce rule and the non-volley zone (the kitchen).",
-     "start": 53.455,
-     "end": 58.89
+     "start": 50.378,
+     "end": 55.754
     }
    ]
   },
   "rule:two-bounce": {
    "file": "rule-two-bounce.mp3",
-   "duration": 47.407,
+   "duration": 46.128,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "The Two-Bounce Rule",
      "start": 0.0,
-     "end": 1.32
+     "end": 1.109
     },
     {
      "kind": "summary",
      "index": null,
      "text": "The serve must bounce before the receiver hits it. The return of serve must then bounce before the serving team hits it. After those two bounces, anyone can volley (hit the ball out of the air), as long as they're outside the kitchen.",
-     "start": 1.87,
-     "end": 15.75
+     "start": 1.659,
+     "end": 15.291
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Bounce 1: the receiver lets the serve bounce.",
-     "start": 16.3,
-     "end": 19.24
+     "start": 15.841,
+     "end": 18.508
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Bounce 2: the serving team lets the return bounce.",
-     "start": 19.79,
-     "end": 22.962
+     "start": 19.058,
+     "end": 22.045
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Volleying the serve is a fault on the receiver.",
-     "start": 23.512,
-     "end": 26.028
+     "start": 22.595,
+     "end": 25.155
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Volleying the return is a fault on the serving team, and that includes the server's partner.",
-     "start": 26.578,
-     "end": 31.602
+     "start": 25.705,
+     "end": 30.803
     },
     {
      "kind": "point",
      "index": 4,
      "text": "This is why the serving team stays back at the baseline at first, and the receiving team rushes to the kitchen line.",
-     "start": 32.152,
-     "end": 38.509
+     "start": 31.353,
+     "end": 37.519
     },
     {
      "kind": "point",
      "index": 5,
      "text": "Some people call this the double-bounce rule. That's different from a 'double bounce' (the ball bouncing twice on your side), which is a fault.",
-     "start": 39.059,
-     "end": 46.857
+     "start": 38.069,
+     "end": 45.578
     }
    ]
   },
   "rule:kitchen-basics": {
    "file": "rule-kitchen-basics.mp3",
-   "duration": 40.109,
+   "duration": 40.031,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "The Kitchen (Non-Volley Zone)",
      "start": 0.0,
-     "end": 1.877
+     "end": 1.685
     },
     {
      "kind": "summary",
      "index": null,
      "text": "The kitchen is the 7 ft area on each side of the net. You may never volley while touching it. The lines around it count as part of the kitchen. You can stand in it and hit balls that have bounced.",
-     "start": 2.427,
-     "end": 13.899
+     "start": 2.235,
+     "end": 13.649
     },
     {
      "kind": "point",
      "index": 0,
      "text": "It measures 7 ft from the net and runs the full 20 ft width.",
-     "start": 14.449,
-     "end": 18.427
+     "start": 14.199,
+     "end": 18.167
     },
     {
      "kind": "point",
      "index": 1,
      "text": "The kitchen line is part of the kitchen. Touching the line while volleying is a fault.",
-     "start": 18.977,
-     "end": 23.436
+     "start": 18.717,
+     "end": 23.389
     },
     {
      "kind": "point",
      "index": 2,
      "text": "The kitchen is only on the ground. It doesn't extend into the air, so your paddle can reach over it.",
-     "start": 23.986,
-     "end": 29.676
+     "start": 23.939,
+     "end": 29.592
     },
     {
      "kind": "point",
      "index": 3,
      "text": "You can enter the kitchen at any time, for example to hit a ball that bounced there.",
-     "start": 30.226,
-     "end": 34.74
+     "start": 30.142,
+     "end": 34.537
     },
     {
      "kind": "point",
      "index": 4,
      "text": "A volley only counts as legal if you start it with both feet outside the kitchen.",
-     "start": 35.29,
-     "end": 39.559
+     "start": 35.087,
+     "end": 39.481
     }
    ]
   },
   "rule:etiquette": {
    "file": "rule-etiquette.mp3",
-   "duration": 36.654,
+   "duration": 34.672,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Spirit of the Game & Etiquette",
      "start": 0.0,
-     "end": 1.691
+     "end": 1.771
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Pickleball relies on courtesy and honest calls. When you're unsure about a call, give your opponent the benefit of the doubt.",
-     "start": 2.241,
-     "end": 9.289
+     "start": 2.321,
+     "end": 9.233
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Treat every point the same, from the first point to match point.",
-     "start": 9.839,
-     "end": 13.762
+     "start": 9.783,
+     "end": 13.196
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Make calls right away. Don't wait to see if a late call helps you.",
-     "start": 14.312,
-     "end": 18.216
+     "start": 13.746,
+     "end": 17.394
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Either partner can make a line call in doubles.",
-     "start": 18.766,
-     "end": 21.41
+     "start": 17.944,
+     "end": 20.589
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Don't argue an opponent's call. In a tournament, ask the referee instead.",
-     "start": 21.96,
-     "end": 26.658
+     "start": 21.139,
+     "end": 25.321
     },
     {
      "kind": "point",
      "index": 4,
      "text": "Avoid wearing clothing that's close to the ball's color.",
-     "start": 27.208,
-     "end": 30.386
+     "start": 25.871,
+     "end": 28.751
     },
     {
      "kind": "point",
      "index": 5,
      "text": "Call out the score clearly before every serve, and don't serve until the receiver is ready.",
-     "start": 30.936,
-     "end": 36.104
+     "start": 29.301,
+     "end": 34.122
     }
    ]
   },
   "rule:court-dimensions": {
    "file": "rule-court-dimensions.mp3",
-   "duration": 51.011,
+   "duration": 50.288,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Court, Lines & Net",
      "start": 0.0,
-     "end": 1.61
+     "end": 1.344
     },
     {
      "kind": "summary",
      "index": null,
      "text": "The court is 20 ft wide and 44 ft long. The net is 36 in high at the sidelines and 34 in at the center. Each side has a kitchen and a left and right service court.",
-     "start": 2.16,
-     "end": 13.731
+     "start": 1.894,
+     "end": 14.545
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Court: 20 x 44 ft (6.10 x 13.41 m), the same for singles and doubles.",
-     "start": 14.281,
-     "end": 22.091
+     "start": 15.095,
+     "end": 22.156
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Kitchen: 7 ft deep on each side of the net.",
-     "start": 22.641,
-     "end": 25.801
+     "start": 22.706,
+     "end": 25.394
     },
     {
      "kind": "point",
      "index": 2,
      "text": "The centerline runs from the kitchen line to the baseline and divides the left and right service courts.",
-     "start": 26.351,
-     "end": 32.164
+     "start": 25.944,
+     "end": 31.661
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Lines are 2 in wide. Court measurements go to the outside edge of the lines.",
-     "start": 32.714,
-     "end": 37.503
+     "start": 32.211,
+     "end": 36.883
     },
     {
      "kind": "point",
      "index": 4,
      "text": "Net height: 36 in at the sidelines and 34 in at the center.",
-     "start": 38.053,
-     "end": 42.728
+     "start": 37.433,
+     "end": 42.361
     },
     {
      "kind": "point",
      "index": 5,
      "text": "Serving area: the space behind the baseline, between the imaginary extensions of the sideline and centerline.",
-     "start": 43.278,
-     "end": 50.461
+     "start": 42.911,
+     "end": 49.738
     }
    ]
   },
   "rule:equipment": {
    "file": "rule-equipment.mp3",
-   "duration": 51.647,
+   "duration": 50.655,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Ball & Paddle",
      "start": 0.0,
-     "end": 0.937
+     "end": 1.067
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Use an approved perforated ball and a rigid paddle with no rough or spin-adding surface. A paddle's length plus width can't be more than 24 in, and its length can't be more than 17 in.",
-     "start": 1.487,
-     "end": 13.233
+     "start": 1.617,
+     "end": 14.182
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Indoor balls usually have bigger holes. Outdoor balls have smaller holes and are harder.",
-     "start": 13.783,
-     "end": 19.014
+     "start": 14.732,
+     "end": 19.66
     },
     {
      "kind": "point",
      "index": 1,
      "text": "A ball must be one solid color, smooth, and on the approved list for sanctioned play.",
-     "start": 19.564,
-     "end": 24.983
+     "start": 20.21,
+     "end": 25.245
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Paddle length + width must be 24 in or less, and length must be 17 in or less. There's no limit on weight or thickness.",
-     "start": 25.533,
-     "end": 34.017
+     "start": 25.795,
+     "end": 34.605
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Not allowed on the paddle face: rubber, sandpaper-like texture, grit paint, reflective finish, or holes and cracks.",
-     "start": 34.567,
-     "end": 42.459
+     "start": 35.155,
+     "end": 42.302
     },
     {
      "kind": "point",
      "index": 4,
      "text": "Allowed changes: edge guard tape, lead tape, grip wrap or grip size inserts, and name decals (within size limits).",
-     "start": 43.009,
-     "end": 51.097
+     "start": 42.852,
+     "end": 50.105
     }
    ]
   },
   "rule:side-out-scoring": {
    "file": "rule-side-out-scoring.mp3",
-   "duration": 41.814,
+   "duration": 40.121,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Side-Out Scoring",
      "start": 0.0,
-     "end": 1.193
+     "end": 1.173
     },
     {
      "kind": "summary",
      "index": null,
      "text": "In standard scoring, a point is only scored when the serving side wins the rally. When the serving side loses a rally, the serve passes on: to the partner in doubles, or to the other team (a 'side out').",
-     "start": 1.743,
-     "end": 14.092
+     "start": 1.723,
+     "end": 14.118
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Serving side wins the rally: they get 1 point, and the server switches sides (right ↔ left) to serve again.",
-     "start": 14.642,
-     "end": 21.895
+     "start": 14.668,
+     "end": 21.153
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Serving side loses the rally: no point. The serve goes to the second server, or it's a side out.",
-     "start": 22.445,
-     "end": 28.943
+     "start": 21.703,
+     "end": 27.847
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Receivers never score directly in side-out scoring. They have to win the serve back first.",
-     "start": 29.493,
-     "end": 35.156
+     "start": 28.397,
+     "end": 33.645
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Game ends when a side reaches the target score (usually 11) with a lead of at least 2.",
-     "start": 35.706,
-     "end": 41.264
+     "start": 34.195,
+     "end": 39.571
     }
    ]
   },
   "rule:calling-score": {
    "file": "rule-calling-score.mp3",
-   "duration": 59.509,
+   "duration": 55.088,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Calling the Score",
      "start": 0.0,
-     "end": 1.067
+     "end": 0.896
     },
     {
      "kind": "summary",
      "index": null,
      "text": "In doubles, the score is called as three numbers: serving team score, receiving team score, then server number (1 or 2). A game starts at '0-0-2'. In singles, the score is two numbers: server's score, then receiver's score.",
-     "start": 1.617,
-     "end": 17.609
+     "start": 1.446,
+     "end": 16.102
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Doubles example: '5-3-1' means the serving team has 5, the receivers have 3, and this is the first server.",
-     "start": 18.16,
-     "end": 26.948
+     "start": 16.652,
+     "end": 24.119
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Every doubles game starts at '0-0-2', because the starting team only gets one server in its first turn.",
-     "start": 27.498,
-     "end": 35.285
+     "start": 24.669,
+     "end": 31.453
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Singles: '4-2' means the server has 4 and the receiver has 2.",
-     "start": 35.836,
-     "end": 40.452
+     "start": 32.003,
+     "end": 36.077
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Rally scoring uses only two numbers, even in doubles.",
-     "start": 41.002,
-     "end": 44.377
+     "start": 36.627,
+     "end": 39.934
     },
     {
      "kind": "point",
      "index": 4,
      "text": "The whole score must be called before the serve. Serving while the score is still being called is a fault.",
-     "start": 44.927,
-     "end": 50.775
+     "start": 40.484,
+     "end": 46.095
     },
     {
      "kind": "point",
      "index": 5,
      "text": "Usually the server calls the score. In doubles, the partner can call it if needed, but the same person should do it for the whole game.",
-     "start": 51.325,
-     "end": 58.959
+     "start": 46.645,
+     "end": 54.538
     }
    ]
   },
   "rule:doubles-rotation": {
    "file": "rule-doubles-rotation.mp3",
-   "duration": 59.508,
+   "duration": 55.856,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Doubles Serving Order",
      "start": 0.0,
-     "end": 1.312
+     "end": 1.323
     },
     {
      "kind": "summary",
      "index": null,
      "text": "In doubles, both partners serve before a side out, except at the start of each game. After each side out, the player standing on the right serves first. Your positions are set by your team's score, not by who's serving.",
-     "start": 1.862,
-     "end": 15.51
+     "start": 1.873,
+     "end": 14.843
     },
     {
      "kind": "point",
      "index": 0,
      "text": "After a side out, the player on the right side becomes 'server 1' and their partner becomes 'server 2'.",
-     "start": 16.06,
-     "end": 22.082
+     "start": 15.393,
+     "end": 21.26
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Server 1 keeps serving, switching sides after each point, until the team loses a rally. Then server 2 serves.",
-     "start": 22.632,
-     "end": 30.152
+     "start": 21.81,
+     "end": 28.978
     },
     {
      "kind": "point",
      "index": 2,
      "text": "When server 2 loses a rally, it's a side out.",
-     "start": 30.702,
-     "end": 33.858
+     "start": 29.528,
+     "end": 32.259
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Start of game exception: the team that serves first gets only one server, which is why the call is '0-0-2'.",
-     "start": 34.408,
-     "end": 42.509
+     "start": 32.809,
+     "end": 39.849
     },
     {
      "kind": "point",
      "index": 4,
      "text": "Position check: the starting server is on the right when their team's score is even (0, 2, 4…) and on the left when it's odd.",
-     "start": 43.059,
-     "end": 51.538
+     "start": 40.399,
+     "end": 47.865
     },
     {
      "kind": "point",
      "index": 5,
      "text": "Only the serving team switches sides after winning a point. The receiving team never switches during the other team's serve.",
-     "start": 52.088,
-     "end": 58.958
+     "start": 48.415,
+     "end": 55.306
     }
    ]
   },
   "rule:singles-positions": {
    "file": "rule-singles-positions.mp3",
-   "duration": 29.34,
+   "duration": 28.495,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Singles Serving Positions",
      "start": 0.0,
-     "end": 1.701
+     "end": 1.472
     },
     {
      "kind": "summary",
      "index": null,
      "text": "In singles, the server's own score sets the side. Even score (including 0) means serve from the right. Odd score means serve from the left.",
-     "start": 2.251,
-     "end": 11.57
+     "start": 2.022,
+     "end": 10.961
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Server's score even → serve from the right, into the receiver's right service court.",
-     "start": 12.12,
-     "end": 16.795
+     "start": 11.511,
+     "end": 16.353
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Server's score odd → serve from the left.",
-     "start": 17.345,
-     "end": 19.78
+     "start": 16.903,
+     "end": 19.314
     },
     {
      "kind": "point",
      "index": 2,
      "text": "You keep serving and switching sides until you lose a rally. Then it's a side out.",
-     "start": 20.33,
-     "end": 25.051
+     "start": 19.864,
+     "end": 24.429
     },
     {
      "kind": "point",
      "index": 3,
      "text": "The receiver stands on the side diagonal from the server.",
-     "start": 25.601,
-     "end": 28.79
+     "start": 24.979,
+     "end": 27.945
     }
    ]
   },
   "rule:rally-scoring": {
    "file": "rule-rally-scoring.mp3",
-   "duration": 36.211,
+   "duration": 35.338,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Rally Scoring (Option)",
      "start": 0.0,
-     "end": 1.599
+     "end": 1.451
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Rally scoring is a provisional option where the winner of every rally scores a point, whether they served or not. In doubles, each team gets only one server per turn.",
-     "start": 2.149,
-     "end": 11.84
+     "start": 2.001,
+     "end": 12.198
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Every rally gives someone a point.",
-     "start": 12.39,
-     "end": 14.512
+     "start": 12.748,
+     "end": 14.519
     },
     {
      "kind": "point",
      "index": 1,
      "text": "The score is called as two numbers: server's score, then receiver's score.",
-     "start": 15.062,
-     "end": 19.385
+     "start": 15.069,
+     "end": 19.314
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Doubles: only one player serves per side out. After the serving team loses a rally, the other team serves.",
-     "start": 19.935,
-     "end": 26.934
+     "start": 19.864,
+     "end": 26.157
     },
     {
      "kind": "point",
      "index": 3,
      "text": "After a side out, the player on the right side (based on the team's score) serves.",
-     "start": 27.484,
-     "end": 32.334
+     "start": 26.707,
+     "end": 31.123
     },
     {
      "kind": "point",
      "index": 4,
      "text": "Games tend to be faster and more predictable in length.",
-     "start": 32.884,
-     "end": 35.661
+     "start": 31.673,
+     "end": 34.788
     }
    ]
   },
   "rule:wrong-server": {
    "file": "rule-wrong-server.mp3",
-   "duration": 45.612,
+   "duration": 43.637,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Wrong Server, Receiver or Position",
      "start": 0.0,
-     "end": 2.389
+     "end": 2.112
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Before the serve, you can ask who should serve or receive, and your opponent has to tell you. If you stop a rally because someone is in the wrong spot and you're right, the rally is replayed. If you're wrong, it's your fault.",
-     "start": 2.939,
-     "end": 15.59
+     "start": 2.662,
+     "end": 15.355
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Before the serve, ask freely: 'Who's serving? Am I receiving?' Opponents must answer.",
-     "start": 16.14,
-     "end": 21.779
+     "start": 15.905,
+     "end": 20.812
     },
     {
      "kind": "point",
      "index": 1,
      "text": "You stop a rally to point out a wrong server, receiver or position, and you're correct → replay.",
-     "start": 22.329,
-     "end": 28.224
+     "start": 21.362,
+     "end": 26.909
     },
     {
      "kind": "point",
      "index": 2,
      "text": "You stop the rally and you're incorrect → fault on you.",
-     "start": 28.775,
-     "end": 31.907
+     "start": 27.459,
+     "end": 30.381
     },
     {
      "kind": "point",
      "index": 3,
      "text": "The wrong player returns the serve while everyone was set up correctly → fault on that player.",
-     "start": 32.457,
-     "end": 37.955
+     "start": 30.931,
+     "end": 36.158
     },
     {
      "kind": "point",
      "index": 4,
      "text": "If nobody notices until the rally is over, the result stands. Fix the positions before the next serve.",
-     "start": 38.505,
-     "end": 45.062
+     "start": 36.708,
+     "end": 43.087
     }
    ]
   },
   "rule:readiness": {
    "file": "rule-readiness.mp3",
-   "duration": 56.516,
+   "duration": 53.147,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Ready Signals, 10-Second Rule & Score Mistakes",
      "start": 0.0,
-     "end": 3.538
+     "end": 2.944
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Signal that you're not ready before the score is called. After the score is called, the server has 10 seconds to serve. You can stop play to fix a wrong score, but only before the return of serve.",
-     "start": 4.088,
-     "end": 15.622
+     "start": 3.494,
+     "end": 15.121
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Valid 'not ready' signals: raise your paddle above your head, raise your free hand above your head, or turn your back to the net.",
-     "start": 16.172,
-     "end": 23.958
+     "start": 15.671,
+     "end": 22.497
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Once the score call starts, 'not ready' signals don't count, except to call a hinder.",
-     "start": 24.508,
-     "end": 29.904
+     "start": 23.047,
+     "end": 27.805
     },
     {
      "kind": "point",
      "index": 2,
      "text": "The server must serve within 10 seconds after finishing the score call.",
-     "start": 30.454,
-     "end": 34.624
+     "start": 28.355,
+     "end": 32.237
     },
     {
      "kind": "point",
      "index": 3,
      "text": "You can stop play to correct the score before the return of serve. If the score really was wrong, it's a replay.",
-     "start": 35.174,
-     "end": 41.742
+     "start": 32.787,
+     "end": 39.059
     },
     {
      "kind": "point",
      "index": 4,
      "text": "If you stop play and the score was correct, or you stop it after the return of serve, it's a fault on you.",
-     "start": 42.292,
-     "end": 48.326
+     "start": 39.609,
+     "end": 45.348
     },
     {
      "kind": "point",
      "index": 5,
      "text": "If a wrong score is only noticed after the rally, the rally result stands. Fix the score before the next serve.",
-     "start": 48.876,
-     "end": 55.966
+     "start": 45.898,
+     "end": 52.597
     }
    ]
   },
   "rule:serve-position": {
    "file": "rule-serve-position.mp3",
-   "duration": 37.739,
+   "duration": 36.021,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Where to Stand (Foot Faults)",
      "start": 0.0,
-     "end": 2.064
+     "end": 1.6
     },
     {
      "kind": "summary",
      "index": null,
      "text": "When you hit the serve, at least one foot must be on the ground behind the baseline, in the correct serving area. Neither foot may touch the court (the baseline counts as court) or land outside the serving area.",
-     "start": 2.614,
-     "end": 15.543
+     "start": 2.15,
+     "end": 14.545
     },
     {
      "kind": "point",
      "index": 0,
      "text": "At least one foot must be on the ground when you hit the ball. Jumping serves are faults.",
-     "start": 16.093,
-     "end": 21.106
+     "start": 15.095,
+     "end": 19.788
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Neither foot may touch the baseline or the court when you hit the ball.",
-     "start": 21.656,
-     "end": 25.194
+     "start": 20.338,
+     "end": 24.114
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Stay between the imaginary extensions of the centerline and the sideline.",
-     "start": 25.744,
-     "end": 30.303
+     "start": 24.664,
+     "end": 29.037
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Your feet can cross into the court after you hit the ball.",
-     "start": 30.853,
-     "end": 34.041
+     "start": 29.587,
+     "end": 32.531
     },
     {
      "kind": "point",
      "index": 4,
      "text": "Opponents can call service foot faults on you.",
-     "start": 34.591,
-     "end": 37.189
+     "start": 33.081,
+     "end": 35.471
     }
    ]
   },
   "rule:volley-serve": {
    "file": "rule-volley-serve.mp3",
-   "duration": 46.167,
+   "duration": 45.765,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "The Volley Serve",
      "start": 0.0,
-     "end": 0.949
+     "end": 1.109
     },
     {
      "kind": "summary",
      "index": null,
      "text": "A volley serve is hit out of the air. At contact it has three requirements: the paddle is clearly moving in an upward arc, the top of the paddle head is clearly not above your wrist, and the ball is clearly no higher than your waist.",
-     "start": 1.499,
-     "end": 14.846
+     "start": 1.659,
+     "end": 15.419
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Upward arc: the paddle must be swinging upward when it hits the ball.",
-     "start": 15.396,
-     "end": 19.293
+     "start": 15.969,
+     "end": 19.468
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Paddle head: its highest point must clearly not be above the highest part of your wrist joint.",
-     "start": 19.843,
-     "end": 25.25
+     "start": 20.018,
+     "end": 25.309
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Ball height: contact clearly at or below waist level (around your belly button).",
-     "start": 25.8,
-     "end": 30.975
+     "start": 25.859,
+     "end": 30.659
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Forehand or backhand motions are both fine.",
-     "start": 31.525,
-     "end": 34.411
+     "start": 31.209,
+     "end": 34.046
     },
     {
      "kind": "point",
      "index": 4,
      "text": "Breaking any of the three requirements is a fault on the server.",
-     "start": 34.961,
-     "end": 38.336
+     "start": 34.596,
+     "end": 37.988
     },
     {
      "kind": "point",
      "index": 5,
      "text": "The 2026 rulebook uses the word 'clearly' for all three, so a serve that's borderline is a fault.",
-     "start": 38.886,
-     "end": 45.617
+     "start": 38.538,
+     "end": 45.215
     }
    ]
   },
   "rule:drop-serve": {
    "file": "rule-drop-serve.mp3",
-   "duration": 39.186,
+   "duration": 37.045,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "The Drop Serve",
      "start": 0.0,
-     "end": 1.004
+     "end": 1.024
     },
     {
      "kind": "summary",
      "index": null,
      "text": "For a drop serve, you let the ball fall from your hand (or paddle) and hit it after it bounces. You can't throw it down, toss it up, or bounce it with force. Any motion is allowed, and the ball can bounce any number of times, anywhere.",
-     "start": 1.554,
-     "end": 15.773
+     "start": 1.574,
+     "end": 15.355
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Drop it from a natural height. Don't toss it upward or push it down.",
-     "start": 16.323,
-     "end": 20.548
+     "start": 15.905,
+     "end": 19.617
     },
     {
      "kind": "point",
      "index": 1,
      "text": "The ball can bounce as many times as you like, anywhere, before you hit it.",
-     "start": 21.098,
-     "end": 25.59
+     "start": 20.167,
+     "end": 24.221
     },
     {
      "kind": "point",
      "index": 2,
      "text": "The upward-arc, wrist and waist requirements don't apply. You can hit it with any motion.",
-     "start": 26.14,
-     "end": 31.849
+     "start": 24.771,
+     "end": 29.656
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Forehand or backhand are both fine.",
-     "start": 32.399,
-     "end": 34.564
+     "start": 30.206,
+     "end": 32.403
     },
     {
      "kind": "point",
      "index": 4,
      "text": "It's a great serve for beginners because it's easy to stay legal.",
-     "start": 35.114,
-     "end": 38.636
+     "start": 32.953,
+     "end": 36.495
     }
    ]
   },
   "rule:ball-release": {
    "file": "rule-ball-release.mp3",
-   "duration": 35.646,
+   "duration": 35.829,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Releasing the Ball",
      "start": 0.0,
-     "end": 1.19
+     "end": 1.109
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Release the ball with one hand or with the paddle only. Don't spin or manipulate it as you release it, and the receiver must be able to see the release.",
-     "start": 1.74,
-     "end": 10.178
+     "start": 1.659,
+     "end": 10.598
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Release using only one hand, or only the paddle.",
-     "start": 10.728,
-     "end": 13.996
+     "start": 11.148,
+     "end": 14.113
     },
     {
      "kind": "point",
      "index": 1,
      "text": "No adding spin with your fingers or paddle during the release. A small natural rotation is fine.",
-     "start": 14.546,
-     "end": 20.407
+     "start": 14.663,
+     "end": 20.487
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Letting the ball roll off the paddle face by gravity is allowed.",
-     "start": 20.957,
-     "end": 24.623
+     "start": 21.037,
+     "end": 24.643
     },
     {
      "kind": "point",
      "index": 3,
      "text": "You may put spin on the ball when you hit it.",
-     "start": 25.173,
-     "end": 27.316
+     "start": 25.193,
+     "end": 27.262
     },
     {
      "kind": "point",
      "index": 4,
      "text": "If the receiver thinks spin was added or couldn't see the release, they can call for a replay, but only before they return the serve.",
-     "start": 27.866,
-     "end": 35.096
+     "start": 27.812,
+     "end": 35.279
     }
    ]
   },
   "rule:serve-placement": {
    "file": "rule-serve-placement.mp3",
-   "duration": 46.117,
+   "duration": 44.976,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Where the Serve Must Land",
      "start": 0.0,
-     "end": 1.573
+     "end": 1.344
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Serve diagonally into the opposite service court. The ball must clear the kitchen, including the kitchen line. It's fine if the serve touches the net and still lands in. There are no 'lets'.",
-     "start": 2.123,
-     "end": 13.486
+     "start": 1.894,
+     "end": 12.923
     },
     {
      "kind": "point",
      "index": 0,
      "text": "A serve that lands on the kitchen line is OUT.",
-     "start": 14.036,
-     "end": 16.668
+     "start": 13.473,
+     "end": 16.375
     },
     {
      "kind": "point",
      "index": 1,
      "text": "A serve that lands on the centerline, sideline or baseline of the correct service court is IN.",
-     "start": 17.218,
-     "end": 22.88
+     "start": 16.925,
+     "end": 22.429
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Net serves: if it clips the net and lands in the right court, it's in play. No replay.",
-     "start": 23.43,
-     "end": 29.091
+     "start": 22.979,
+     "end": 28.035
     },
     {
      "kind": "point",
      "index": 3,
      "text": "A serve that hits a permanent object (fence, ceiling, post) before landing is a fault.",
-     "start": 29.641,
-     "end": 35.303
+     "start": 28.585,
+     "end": 33.833
     },
     {
      "kind": "point",
      "index": 4,
      "text": "A serve that hits the server's partner is a fault on the serving team.",
-     "start": 35.853,
-     "end": 39.587
+     "start": 34.383,
+     "end": 38.329
     },
     {
      "kind": "point",
      "index": 5,
      "text": "A serve that hits the receiver or their partner before landing is a fault on the receiving team.",
-     "start": 40.138,
-     "end": 45.567
+     "start": 38.879,
+     "end": 44.426
     }
    ]
   },
   "rule:kitchen-volley-fault": {
    "file": "rule-kitchen-volley-fault.mp3",
-   "duration": 38.461,
+   "duration": 38.261,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Volleying in the Kitchen",
      "start": 0.0,
-     "end": 1.297
+     "end": 1.344
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Every volley must start outside the kitchen. If you, your clothes, your paddle, or anything touching you contacts the kitchen while you volley, it's a fault. That includes your partner if you're holding onto them.",
-     "start": 1.847,
-     "end": 14.29
+     "start": 1.894,
+     "end": 14.139
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Your foot on the kitchen line while volleying → fault.",
-     "start": 14.84,
-     "end": 18.018
+     "start": 14.689,
+     "end": 17.612
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Your paddle touching the kitchen surface while you volley → fault.",
-     "start": 18.568,
-     "end": 22.213
+     "start": 18.162,
+     "end": 21.618
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Your hat or sunglasses falling into the kitchen because you volleyed → fault.",
-     "start": 22.763,
-     "end": 26.833
+     "start": 22.168,
+     "end": 26.733
     },
     {
      "kind": "point",
      "index": 3,
      "text": "A volley that's legal: both feet behind the line, then you hit the ball in the air.",
-     "start": 27.383,
-     "end": 31.827
+     "start": 27.283,
+     "end": 31.763
     },
     {
      "kind": "point",
      "index": 4,
      "text": "You can still reach over the kitchen in the air to volley, as long as you don't touch the ground inside it.",
-     "start": 32.377,
-     "end": 37.911
+     "start": 32.313,
+     "end": 37.711
     }
    ]
   },
   "rule:kitchen-momentum": {
    "file": "rule-kitchen-momentum.mp3",
-   "duration": 33.873,
+   "duration": 33.828,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Momentum After a Volley",
      "start": 0.0,
-     "end": 1.447
+     "end": 1.579
     },
     {
      "kind": "summary",
      "index": null,
      "text": "The 'act of volleying' lasts until you regain your balance. If your momentum carries you into the kitchen after you volley, it's a fault, even after the ball is dead.",
-     "start": 1.997,
-     "end": 11.268
+     "start": 2.129,
+     "end": 11.835
     },
     {
      "kind": "point",
      "index": 0,
      "text": "You volley a winner and then stumble into the kitchen → fault, and you lose the point.",
-     "start": 11.818,
-     "end": 16.4
+     "start": 12.385,
+     "end": 17.015
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Being pulled into the kitchen by your partner, or bumping into a partner who's standing in it, also counts.",
-     "start": 16.95,
-     "end": 22.983
+     "start": 17.565,
+     "end": 23.495
     },
     {
      "kind": "point",
      "index": 2,
      "text": "The volley ends once you're balanced and stop moving toward the kitchen.",
-     "start": 23.533,
-     "end": 27.264
+     "start": 24.045,
+     "end": 27.779
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Tip: stay balanced at the line with your weight on the balls of your feet. Don't lunge forward.",
-     "start": 27.814,
-     "end": 33.323
+     "start": 28.329,
+     "end": 33.278
     }
    ]
   },
   "rule:kitchen-exit": {
    "file": "rule-kitchen-exit.mp3",
-   "duration": 21.325,
+   "duration": 21.225,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Getting Out Before You Volley",
      "start": 0.0,
-     "end": 1.704
+     "end": 1.6
     },
     {
      "kind": "summary",
      "index": null,
      "text": "If you've been in the kitchen, you have to put both feet back on the ground outside it before you can volley.",
-     "start": 2.254,
-     "end": 7.846
+     "start": 2.15,
+     "end": 7.611
     },
     {
      "kind": "point",
      "index": 0,
      "text": "You stepped in to hit a short dink → get both feet back out before you hit a volley.",
-     "start": 8.396,
-     "end": 12.91
+     "start": 8.161,
+     "end": 12.641
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Hopping out with only one foot and then volleying → fault.",
-     "start": 13.46,
-     "end": 16.787
+     "start": 13.191,
+     "end": 16.519
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Jumping from inside the kitchen and volleying in the air → fault.",
-     "start": 17.337,
-     "end": 20.775
+     "start": 17.069,
+     "end": 20.675
     }
    ]
   },
   "rule:kitchen-myths": {
    "file": "rule-kitchen-myths.mp3",
-   "duration": 38.279,
+   "duration": 35.893,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Kitchen Myths",
      "start": 0.0,
-     "end": 0.898
+     "end": 1.045
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Many players think you can never be in the kitchen. That's false. The only thing you can't do is volley while touching it.",
-     "start": 1.448,
-     "end": 8.062
+     "start": 1.595,
+     "end": 8.102
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Myth: 'You can't go into the kitchen.' False. You can stand there anytime.",
-     "start": 8.612,
-     "end": 13.342
+     "start": 8.652,
+     "end": 12.684
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Myth: 'You can't hit in the kitchen.' False. A ball that bounced can be hit from anywhere.",
-     "start": 13.893,
-     "end": 19.332
+     "start": 13.234,
+     "end": 18.098
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Myth: 'Your paddle can't be over the kitchen.' False. The kitchen is only on the ground.",
-     "start": 19.882,
-     "end": 25.274
+     "start": 18.648,
+     "end": 23.512
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Myth: 'Momentum faults only count while the ball is live.' False. They count even after the ball is dead.",
-     "start": 25.824,
-     "end": 32.599
+     "start": 24.062,
+     "end": 30.505
     },
     {
      "kind": "point",
      "index": 4,
      "text": "Tip: don't park in the kitchen. You'll be stuck if a fast volley comes at you.",
-     "start": 33.149,
-     "end": 37.729
+     "start": 31.055,
+     "end": 35.343
     }
    ]
   },
   "rule:in-or-out": {
    "file": "rule-in-or-out.mp3",
-   "duration": 28.773,
+   "duration": 29.663,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "In or Out?",
      "start": 0.0,
-     "end": 0.681
+     "end": 0.917
     },
     {
      "kind": "summary",
      "index": null,
      "text": "A ball that touches any line is in, except a serve that lands on the kitchen line. Only call a ball 'out' if you clearly saw space between the ball and the line.",
-     "start": 1.231,
-     "end": 10.479
+     "start": 1.467,
+     "end": 10.875
     },
     {
      "kind": "point",
      "index": 0,
      "text": "A rally ball landing on any line of the opponent's court is IN.",
-     "start": 11.029,
-     "end": 14.463
+     "start": 11.425,
+     "end": 14.945
     },
     {
      "kind": "point",
      "index": 1,
      "text": "A serve landing on the kitchen line is OUT.",
-     "start": 15.013,
-     "end": 17.482
+     "start": 15.495,
+     "end": 18.269
     },
     {
      "kind": "point",
      "index": 2,
      "text": "A ball landing outside the court is out.",
-     "start": 18.032,
-     "end": 20.282
+     "start": 18.819,
+     "end": 21.016
     },
     {
      "kind": "point",
      "index": 3,
      "text": "No clear space seen between the ball and the line → it's in.",
-     "start": 20.832,
-     "end": 24.08
+     "start": 21.566,
+     "end": 24.937
     },
     {
      "kind": "point",
      "index": 4,
      "text": "You're responsible for calling the lines on your own side of the net.",
-     "start": 24.63,
-     "end": 28.223
+     "start": 25.487,
+     "end": 29.113
     }
    ]
   },
   "rule:line-call-ethics": {
    "file": "rule-line-call-ethics.mp3",
-   "duration": 47.474,
+   "duration": 46.614,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Making Line Calls",
      "start": 0.0,
-     "end": 1.397
+     "end": 1.195
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Call 'out' right away, either out loud or with a hand signal. If you're unsure, the ball is in. If partners disagree, the ball is in. You can ask your opponent's opinion, but then you have to accept their answer.",
-     "start": 1.947,
-     "end": 14.461
+     "start": 1.745,
+     "end": 14.523
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Close calls go to your opponent.",
-     "start": 15.011,
-     "end": 16.988
+     "start": 15.073,
+     "end": 16.78
     },
     {
      "kind": "point",
      "index": 1,
      "text": "If you return the ball, call 'out' before your opponent hits it, or the rally keeps going.",
-     "start": 17.538,
-     "end": 22.642
+     "start": 17.33,
+     "end": 21.874
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Partners yelling 'bounce it' or 'out' while the ball is in the air is just communication, not a line call.",
-     "start": 23.192,
-     "end": 28.86
+     "start": 22.424,
+     "end": 28.547
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Partners disagree → the call is 'in'.",
-     "start": 29.41,
-     "end": 31.559
+     "start": 29.097,
+     "end": 31.294
     },
     {
      "kind": "point",
      "index": 4,
      "text": "You can overrule yourself or your partner if it goes against your team.",
-     "start": 32.109,
-     "end": 35.706
+     "start": 31.844,
+     "end": 35.705
     },
     {
      "kind": "point",
      "index": 5,
      "text": "Asking your opponent: their clear in or out answer stands. If they're unsure, your call stands. If you made no call, it's in.",
-     "start": 36.256,
-     "end": 43.997
+     "start": 36.255,
+     "end": 43.402
     },
     {
      "kind": "point",
      "index": 6,
      "text": "Never ask spectators to make a call.",
-     "start": 44.547,
-     "end": 46.924
+     "start": 43.952,
+     "end": 46.064
     }
    ]
   },
   "rule:common-faults": {
    "file": "rule-common-faults.mp3",
-   "duration": 40.254,
+   "duration": 38.827,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Common Faults",
      "start": 0.0,
-     "end": 1.087
+     "end": 1.024
     },
     {
      "kind": "summary",
      "index": null,
      "text": "A fault ends the rally and your side loses it. Most faults come from the ball going out, not clearing the net, bouncing twice, or a kitchen or serve violation.",
-     "start": 1.637,
-     "end": 11.596
+     "start": 1.574,
+     "end": 11.451
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Hitting the ball out of bounds or into the net.",
-     "start": 12.146,
-     "end": 14.475
+     "start": 12.001,
+     "end": 14.476
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Letting the ball bounce twice on your side.",
-     "start": 15.025,
-     "end": 17.467
+     "start": 15.026,
+     "end": 17.117
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Volleying the serve or the return (the two-bounce rule).",
-     "start": 18.017,
-     "end": 21.149
+     "start": 17.667,
+     "end": 20.589
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Volleying while touching the kitchen, or falling into it afterward.",
-     "start": 21.699,
-     "end": 25.48
+     "start": 21.139,
+     "end": 24.617
     },
     {
      "kind": "point",
      "index": 4,
      "text": "Illegal serve, serve into the kitchen, or a foot fault.",
-     "start": 26.03,
-     "end": 29.464
+     "start": 25.167,
+     "end": 28.26
     },
     {
      "kind": "point",
      "index": 5,
      "text": "The ball hits you or your clothing (anything other than your paddle or paddle hand).",
-     "start": 30.014,
-     "end": 34.529
+     "start": 28.81,
+     "end": 33.397
     },
     {
      "kind": "point",
      "index": 6,
      "text": "Touching the net, or reaching over to hit the ball before it crosses to your side.",
-     "start": 35.079,
-     "end": 39.704
+     "start": 33.947,
+     "end": 38.277
     }
    ]
   },
   "rule:who-calls-faults": {
    "file": "rule-who-calls-faults.mp3",
-   "duration": 38.503,
+   "duration": 36.405,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Who Can Call Faults",
      "start": 0.0,
-     "end": 1.402
+     "end": 1.216
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Call your own faults honestly. You may call kitchen faults and service foot faults on your opponents. For other faults you think they made, you can only mention it. The final decision is theirs.",
-     "start": 1.952,
-     "end": 13.068
+     "start": 1.766,
+     "end": 12.603
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Call faults on yourself and your partner as soon as you notice them.",
-     "start": 13.618,
-     "end": 16.958
+     "start": 13.153,
+     "end": 16.631
     },
     {
      "kind": "point",
      "index": 1,
      "text": "You can call opponent kitchen faults and service foot faults, but before the next serve.",
-     "start": 17.508,
-     "end": 22.52
+     "start": 17.181,
+     "end": 21.639
     },
     {
      "kind": "point",
      "index": 2,
      "text": "If the teams disagree about a fault call, replay the rally.",
-     "start": 23.07,
-     "end": 26.643
+     "start": 22.189,
+     "end": 25.453
     },
     {
      "kind": "point",
      "index": 3,
      "text": "If partners disagree with each other, the opponents get the benefit.",
-     "start": 27.193,
-     "end": 30.894
+     "start": 26.003,
+     "end": 29.523
     },
     {
      "kind": "point",
      "index": 4,
      "text": "For other suspected faults (like a carry), you can bring it up after the rally, but the other player decides.",
-     "start": 31.444,
-     "end": 37.953
+     "start": 30.073,
+     "end": 35.855
     }
    ]
   },
   "rule:ball-hits-player": {
    "file": "rule-ball-hits-player.mp3",
-   "duration": 32.894,
+   "duration": 32.228,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Ball Hits You",
      "start": 0.0,
-     "end": 0.925
+     "end": 1.045
     },
     {
      "kind": "summary",
      "index": null,
      "text": "After the serve, if the ball touches you or anything you're wearing or carrying, it's a fault on you. The only exceptions are your paddle and the paddle hand below the wrist.",
-     "start": 1.475,
-     "end": 10.869
+     "start": 1.595,
+     "end": 11.814
     },
     {
      "kind": "point",
      "index": 0,
      "text": "The ball hits your body, even if you're standing out of bounds → your fault.",
-     "start": 11.419,
-     "end": 15.783
+     "start": 12.364,
+     "end": 16.204
     },
     {
      "kind": "point",
      "index": 1,
      "text": "The ball hits the hand holding the paddle (below the wrist) → it's a legal hit.",
-     "start": 16.333,
-     "end": 20.813
+     "start": 16.754,
+     "end": 21.234
     },
     {
      "kind": "point",
      "index": 2,
      "text": "The ball hits your free hand or arm → fault.",
-     "start": 21.363,
-     "end": 24.125
+     "start": 21.784,
+     "end": 24.472
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Tip: if a ball is clearly going out, move out of its way. Don't catch it. Catching it while it's still live is a fault.",
-     "start": 24.675,
-     "end": 32.344
+     "start": 25.022,
+     "end": 31.678
     }
    ]
   },
   "rule:double-hit-carry": {
    "file": "rule-double-hit-carry.mp3",
-   "duration": 35.25,
+   "duration": 34.591,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Double Hits, Carries & Misses",
      "start": 0.0,
-     "end": 2.145
+     "end": 1.771
     },
     {
      "kind": "summary",
      "index": null,
      "text": "The ball can touch your paddle twice if it happens during one smooth stroke in one direction. Catching or carrying the ball on the paddle is a fault. If you swing and miss, the ball stays in play.",
-     "start": 2.695,
-     "end": 13.967
+     "start": 2.321,
+     "end": 13.926
     },
     {
      "kind": "point",
      "index": 0,
      "text": "One continuous stroke that happens to touch the ball twice → legal.",
-     "start": 14.517,
-     "end": 18.581
+     "start": 14.476,
+     "end": 18.508
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Two separate hits, or a stroke that changes direction → fault.",
-     "start": 19.131,
-     "end": 23.165
+     "start": 19.058,
+     "end": 22.642
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Both partners hitting the ball → fault.",
-     "start": 23.715,
-     "end": 26.069
+     "start": 23.192,
+     "end": 25.347
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Catching or carrying the ball on the paddle face → fault.",
-     "start": 26.619,
-     "end": 29.858
+     "start": 25.897,
+     "end": 29.246
     },
     {
      "kind": "point",
      "index": 4,
      "text": "Whiffing completely → the ball is still live, so your partner can still hit it.",
-     "start": 30.408,
-     "end": 34.7
+     "start": 29.796,
+     "end": 34.041
     }
    ]
   },
   "rule:hinders": {
    "file": "rule-hinders.mp3",
-   "duration": 42.586,
+   "duration": 40.117,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Hinders & Stopping Play",
      "start": 0.0,
-     "end": 1.541
+     "end": 1.515
     },
     {
      "kind": "summary",
      "index": null,
      "text": "A hinder is an outside interruption, like a ball rolling onto your court. Anyone can call it, and the rally is replayed. If you stop play for any other reason, it usually counts as a fault on you.",
-     "start": 2.091,
-     "end": 13.778
+     "start": 2.065,
+     "end": 13.841
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Examples of hinders: a stray ball, a flying insect, or a player from another court.",
-     "start": 14.328,
-     "end": 19.931
+     "start": 14.391,
+     "end": 19.596
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Permanent objects (fences, posts, ceilings, lights) are not hinders.",
-     "start": 20.481,
-     "end": 25.985
+     "start": 20.146,
+     "end": 24.242
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Hinder called → the rally is replayed.",
-     "start": 26.535,
-     "end": 28.927
+     "start": 24.792,
+     "end": 26.925
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Stopping play without a valid reason → fault on you.",
-     "start": 29.477,
-     "end": 32.818
+     "start": 27.475,
+     "end": 30.654
     },
     {
      "kind": "point",
      "index": 4,
      "text": "Valid reasons to stop: a hinder, a correctly identified wrong server or position, or a wrong score (before the return of serve).",
-     "start": 33.368,
-     "end": 42.036
+     "start": 31.204,
+     "end": 39.567
     }
    ]
   },
   "rule:ball-and-net": {
    "file": "rule-ball-and-net.mp3",
-   "duration": 43.166,
+   "duration": 42.139,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Ball & Net",
      "start": 0.0,
-     "end": 0.751
+     "end": 1.003
     },
     {
      "kind": "summary",
      "index": null,
      "text": "A ball that clips the net and goes over is still in play. You can hit the ball around the outside of the net post. It can't go under the net or between the net and the post, and it must fully cross to your side before you hit it.",
-     "start": 1.301,
-     "end": 13.756
+     "start": 1.553,
+     "end": 14.139
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Net cord, then lands in → play on, whether it's a serve or a rally shot.",
-     "start": 14.306,
-     "end": 19.064
+     "start": 14.689,
+     "end": 19.169
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Around the post (ATP) is legal. The ball doesn't have to go over the net.",
-     "start": 19.614,
-     "end": 24.741
+     "start": 19.719,
+     "end": 24.327
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Under the net, or between the net and the post → fault.",
-     "start": 25.291,
-     "end": 28.574
+     "start": 24.877,
+     "end": 27.949
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Hitting the ball before it has completely crossed the plane of the net → fault.",
-     "start": 29.124,
-     "end": 33.184
+     "start": 28.499,
+     "end": 32.446
     },
     {
      "kind": "point",
      "index": 4,
      "text": "Your shot hits the net post or support system on your side before crossing → fault.",
-     "start": 33.734,
-     "end": 38.758
+     "start": 32.996,
+     "end": 37.903
     },
     {
      "kind": "point",
      "index": 5,
      "text": "The ball gets stuck in the net after crossing → replay.",
-     "start": 39.308,
-     "end": 42.616
+     "start": 38.453,
+     "end": 41.589
     }
    ]
   },
   "rule:player-and-net": {
    "file": "rule-player-and-net.mp3",
-   "duration": 40.247,
+   "duration": 40.565,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Player & Net",
      "start": 0.0,
-     "end": 1.011
+     "end": 1.088
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Don't touch the net, the posts, your opponent, or their side of the court while the ball is live. You may cross the plane of the net only after you've hit the ball, as part of that swing.",
-     "start": 1.561,
-     "end": 11.948
+     "start": 1.638,
+     "end": 12.219
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Touching the net or post with your body, paddle or clothes while the ball is live → fault.",
-     "start": 12.498,
-     "end": 17.832
+     "start": 12.769,
+     "end": 18.167
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Your follow-through crossing over the net after you hit the ball → legal.",
-     "start": 18.382,
-     "end": 22.199
+     "start": 18.717,
+     "end": 22.621
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Reaching across before hitting the ball → fault.",
-     "start": 22.749,
-     "end": 25.485
+     "start": 23.171,
+     "end": 25.859
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Stepping onto the opponent's court while the ball is live → fault.",
-     "start": 26.035,
-     "end": 29.618
+     "start": 26.409,
+     "end": 29.95
     },
     {
      "kind": "point",
      "index": 4,
      "text": "If a heavy backspin ball bounces on your side and spins back over the net, you can reach over or go around the net to hit it, but only after the ball has crossed back.",
-     "start": 30.168,
-     "end": 39.697
+     "start": 30.5,
+     "end": 40.015
     }
    ]
   },
   "rule:paddle-rules": {
    "file": "rule-paddle-rules.mp3",
-   "duration": 24.853,
+   "duration": 23.844,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Paddle During Play",
      "start": 0.0,
-     "end": 1.204
+     "end": 1.173
     },
     {
      "kind": "summary",
      "index": null,
      "text": "You must be holding your paddle when it hits the ball. You can switch hands at any time and use two hands. Using or carrying two paddles is a fault.",
-     "start": 1.754,
-     "end": 10.633
+     "start": 1.723,
+     "end": 10.171
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Switching hands mid-rally → legal.",
-     "start": 11.183,
-     "end": 13.409
+     "start": 10.721,
+     "end": 12.812
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Two-handed backhands → legal.",
-     "start": 13.959,
-     "end": 15.943
+     "start": 13.362,
+     "end": 15.239
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Throwing your paddle at the ball → fault, because you weren't holding it at contact.",
-     "start": 16.493,
-     "end": 20.856
+     "start": 15.789,
+     "end": 20.013
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Carrying a second paddle during a rally → fault.",
-     "start": 21.406,
-     "end": 24.303
+     "start": 20.563,
+     "end": 23.294
     }
    ]
   },
   "rule:rally-misc": {
    "file": "rule-rally-misc.mp3",
-   "duration": 49.588,
+   "duration": 48.368,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Injuries, Broken Balls & Dropped Items",
      "start": 0.0,
-     "end": 2.494
+     "end": 2.645
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Finish the rally first. Injuries, broken equipment and damaged balls are dealt with after the rally. Don't distract your opponent while they're hitting.",
-     "start": 3.044,
-     "end": 11.643
+     "start": 3.195,
+     "end": 11.75
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Distracting your opponent (loud noises, stomping, waving your paddle wildly) when they're about to hit is not allowed.",
-     "start": 12.193,
-     "end": 19.327
+     "start": 12.3,
+     "end": 19.34
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Cracked ball: finish the rally. If everyone agrees the crack affected it, replay.",
-     "start": 19.877,
-     "end": 25.138
+     "start": 19.89,
+     "end": 24.519
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Soft or worn-out ball: the result stands. Replace the ball before the next rally if everyone agrees.",
-     "start": 25.688,
-     "end": 32.082
+     "start": 25.069,
+     "end": 31.576
     },
     {
      "kind": "point",
      "index": 3,
      "text": "Injury or broken gear during a rally: play continues until the rally ends.",
-     "start": 32.632,
-     "end": 37.354
+     "start": 32.126,
+     "end": 36.755
     },
     {
      "kind": "point",
      "index": 4,
      "text": "If you drop something on your own side, play continues, unless it lands in the kitchen because you volleyed.",
-     "start": 37.904,
-     "end": 43.924
+     "start": 37.305,
+     "end": 43.193
     },
     {
      "kind": "point",
      "index": 5,
      "text": "Between rallies you may quickly drink water, towel off and adjust your gear.",
-     "start": 44.474,
-     "end": 49.038
+     "start": 43.743,
+     "end": 47.818
     }
    ]
   },
   "rule:mini-singles": {
    "file": "rule-mini-singles.mp3",
-   "duration": 28.607,
+   "duration": 27.663,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Mini-Singles (Skinny Singles)",
      "start": 0.0,
-     "end": 2.214
+     "end": 1.792
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Mini-singles is singles played on only half the court. The centerline is extended through the kitchen, and each rally uses only the side that matches the player's score.",
-     "start": 2.764,
-     "end": 12.74
+     "start": 2.342,
+     "end": 12.326
     },
     {
      "kind": "point",
      "index": 0,
      "text": "The centerline is extended through the kitchen with an extra line.",
-     "start": 13.29,
-     "end": 16.687
+     "start": 12.876,
+     "end": 16.524
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Your score sets your half: even → right, odd → left.",
-     "start": 17.237,
-     "end": 20.984
+     "start": 17.074,
+     "end": 20.359
     },
     {
      "kind": "point",
      "index": 2,
      "text": "Every shot must land in the opponent's active half.",
-     "start": 21.534,
-     "end": 24.318
+     "start": 20.909,
+     "end": 23.747
     },
     {
      "kind": "point",
      "index": 3,
      "text": "A great way to practice dinks and drops 1-on-1.",
-     "start": 24.868,
-     "end": 28.057
+     "start": 24.297,
+     "end": 27.113
     }
    ]
   },
   "rule:tournament-basics": {
    "file": "rule-tournament-basics.mp3",
-   "duration": 54.893,
+   "duration": 52.575,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Tournament Games, Time-Outs & End Changes",
      "start": 0.0,
-     "end": 3.039
+     "end": 2.517
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Tournament games are played to 11, 15 or 21 points. Each side gets 2 one-minute time-outs per game (3 in a game to 21). In single games and tiebreakers, the teams switch ends at 6, 8 or 11 points.",
-     "start": 3.589,
-     "end": 18.494
+     "start": 3.067,
+     "end": 17.873
     },
     {
      "kind": "point",
      "index": 0,
      "text": "Time-outs: 2 per game to 11 or 15, and 3 per game to 21. Each lasts up to 1 minute.",
-     "start": 19.044,
-     "end": 26.116
+     "start": 18.423,
+     "end": 25.057
     },
     {
      "kind": "point",
      "index": 1,
      "text": "Call a time-out between rallies, before the serve. Calling one after the serve is a fault.",
-     "start": 26.666,
-     "end": 32.198
+     "start": 25.607,
+     "end": 30.834
     },
     {
      "kind": "point",
      "index": 2,
      "text": "End change in a single game or tiebreaker: when the first side reaches 6 (game to 11), 8 (to 15) or 11 (to 21).",
-     "start": 32.748,
-     "end": 42.394
+     "start": 31.384,
+     "end": 40.515
     },
     {
      "kind": "point",
      "index": 3,
      "text": "After the end change, the same server continues.",
-     "start": 42.944,
-     "end": 46.087
+     "start": 41.065,
+     "end": 44.009
     },
     {
      "kind": "point",
      "index": 4,
      "text": "Mixed doubles teams must be one man and one woman. In skill-rated events, the higher-rated partner sets the team's level.",
-     "start": 46.637,
-     "end": 54.343
+     "start": 44.559,
+     "end": 52.025
     }
    ]
   },
   "lesson:court-zones": {
    "file": "lesson-court-zones.mp3",
-   "duration": 50.114,
+   "duration": 48.688,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "The Court & Its Zones",
      "start": 0.0,
-     "end": 1.482
+     "end": 1.323
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Know where you are on the court. The baseline is for serving and returning, the transition zone is for moving through, and the kitchen line is where most points are won.",
-     "start": 2.032,
-     "end": 11.236
+     "start": 1.873,
+     "end": 11.537
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Baseline: you serve from behind it, and you wait behind it for the return when your team is serving.",
-     "start": 11.786,
-     "end": 18.4
+     "start": 12.087,
+     "end": 18.465
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Transition zone ('no-man's land'): the middle of the court. Move through it quickly, and don't stay there.",
-     "start": 18.95,
-     "end": 26.041
+     "start": 19.015,
+     "end": 25.522
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Kitchen line: stand with your toes just behind it. This is the strongest position in pickleball.",
-     "start": 26.591,
-     "end": 33.517
+     "start": 26.072,
+     "end": 32.856
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Kitchen: no volleys here, but you can step in to hit balls that bounced short.",
-     "start": 34.067,
-     "end": 39.984
+     "start": 33.406,
+     "end": 38.739
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Staying back at the baseline after returning serve.",
-     "start": 40.534,
-     "end": 44.792
+     "start": 39.289,
+     "end": 43.257
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Stopping in the middle of the court where balls land at your feet.",
-     "start": 45.342,
-     "end": 49.564
+     "start": 43.807,
+     "end": 48.138
     }
    ]
   },
   "lesson:grip": {
    "file": "lesson-grip.mp3",
-   "duration": 50.906,
+   "duration": 48.347,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Grip: Continental",
      "start": 0.0,
-     "end": 1.557
+     "end": 1.301
     },
     {
      "kind": "summary",
      "index": null,
      "text": "The continental ('handshake') grip lets you hit forehands, backhands, volleys and serves without switching grips. That's exactly what you need in fast exchanges.",
-     "start": 2.107,
-     "end": 12.341
+     "start": 1.851,
+     "end": 11.899
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Hold the paddle with the face on edge, perpendicular to the ground.",
-     "start": 12.891,
-     "end": 17.59
+     "start": 12.449,
+     "end": 17.079
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Shake hands with the handle. The V between your thumb and index finger sits on top of the handle's edge.",
-     "start": 18.14,
-     "end": 24.72
+     "start": 17.629,
+     "end": 24.349
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Grip pressure: about 3–4 out of 10. Loose hands give you soft shots and fast reactions.",
-     "start": 25.27,
-     "end": 32.695
+     "start": 24.899,
+     "end": 31.661
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Choke up slightly (hand a little up the handle) for more control at the kitchen line.",
-     "start": 33.245,
-     "end": 39.394
+     "start": 32.211,
+     "end": 37.395
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Frying-pan grip (paddle face flat to the sky), which wrecks your backhand.",
-     "start": 39.944,
-     "end": 45.607
+     "start": 37.945,
+     "end": 43.385
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Squeezing hard, which makes soft shots pop up.",
-     "start": 46.157,
-     "end": 50.356
+     "start": 43.935,
+     "end": 47.797
     }
    ]
   },
   "lesson:ready-position": {
    "file": "lesson-ready-position.mp3",
-   "duration": 47.215,
+   "duration": 43.367,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Ready Position",
      "start": 0.0,
-     "end": 1.042
+     "end": 1.003
     },
     {
      "kind": "summary",
      "index": null,
      "text": "A balanced athletic stance lets you react to anything. Set it up between every shot.",
-     "start": 1.592,
-     "end": 6.721
+     "start": 1.553,
+     "end": 6.31
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Feet slightly wider than your shoulders, weight on the balls of your feet.",
-     "start": 7.271,
-     "end": 12.318
+     "start": 6.86,
+     "end": 11.617
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Bend your knees, push your hips back a little, and keep your chest up. Picture sitting on a tall stool.",
-     "start": 12.868,
-     "end": 19.877
+     "start": 12.167,
+     "end": 18.269
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Hold the paddle out in front at chest height, with the tip up and slightly toward your backhand.",
-     "start": 20.427,
-     "end": 26.575
+     "start": 18.819,
+     "end": 24.707
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Keep your free hand up for balance.",
-     "start": 27.125,
-     "end": 30.21
+     "start": 25.257,
+     "end": 27.646
     },
     {
      "kind": "step",
      "index": 4,
      "text": "Step 5. Get back to this position after every shot, before your opponent hits.",
-     "start": 30.76,
-     "end": 36.132
+     "start": 28.196,
+     "end": 32.911
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Standing straight-legged.",
-     "start": 36.682,
-     "end": 39.268
+     "start": 33.461,
+     "end": 35.765
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Letting the paddle drop to your knees between shots.",
-     "start": 39.818,
-     "end": 43.774
+     "start": 36.315,
+     "end": 40.048
     },
     {
      "kind": "mistake",
      "index": 2,
      "text": "Common mistake: Leaning on your heels.",
-     "start": 44.324,
-     "end": 46.665
+     "start": 40.598,
+     "end": 42.817
     }
    ]
   },
   "lesson:serve": {
    "file": "lesson-serve.mp3",
-   "duration": 52.608,
+   "duration": 49.724,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "The Serve",
      "start": 0.0,
-     "end": 0.679
+     "end": 0.896
     },
     {
      "kind": "summary",
      "index": null,
      "text": "The serve only starts the point. Aim for a deep, consistent serve rather than an ace.",
-     "start": 1.229,
-     "end": 6.598
+     "start": 1.446,
+     "end": 6.395
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Stand behind the baseline on the correct side for the score, turned slightly sideways to your target.",
-     "start": 7.148,
-     "end": 14.378
+     "start": 6.945,
+     "end": 13.495
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Hold the ball out in front at about waist height, away from your body.",
-     "start": 14.928,
-     "end": 19.697
+     "start": 14.045,
+     "end": 18.738
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Swing low to high, like a pendulum, with the paddle head below your wrist at contact.",
-     "start": 20.247,
-     "end": 26.301
+     "start": 19.288,
+     "end": 24.899
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Hit the ball below your waist and follow through toward the target.",
-     "start": 26.852,
-     "end": 31.678
+     "start": 25.449,
+     "end": 29.523
     },
     {
      "kind": "step",
      "index": 4,
      "text": "Step 5. Aim deep, about 3 ft from the opponent's baseline, near the middle or at their backhand.",
-     "start": 32.228,
-     "end": 38.796
+     "start": 30.073,
+     "end": 36.217
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Hitting the ball above the waist, which is illegal.",
-     "start": 39.346,
-     "end": 43.209
+     "start": 36.767,
+     "end": 40.501
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Trying to blast it and missing long.",
-     "start": 43.759,
-     "end": 46.751
+     "start": 41.051,
+     "end": 44.016
     },
     {
      "kind": "mistake",
      "index": 2,
      "text": "Common mistake: Serving short, which lets the returner rush the net easily.",
-     "start": 47.301,
-     "end": 52.058
+     "start": 44.566,
+     "end": 49.174
     }
    ]
   },
   "lesson:return": {
    "file": "lesson-return.mp3",
-   "duration": 42.974,
+   "duration": 38.87,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Return of Serve",
      "start": 0.0,
-     "end": 1.17
+     "end": 1.088
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Hit a deep, high return, then run to the kitchen line. The return buys you time to get there.",
-     "start": 1.72,
-     "end": 7.357
+     "start": 1.638,
+     "end": 7.142
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Stand a step or two behind your baseline so the serve doesn't jam you.",
-     "start": 7.907,
-     "end": 13.093
+     "start": 7.692,
+     "end": 12.215
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Let the serve bounce (two-bounce rule).",
-     "start": 13.643,
-     "end": 17.088
+     "start": 12.765,
+     "end": 15.495
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Hit a deep return with some height. Deep matters more than hard.",
-     "start": 17.638,
-     "end": 22.822
+     "start": 16.045,
+     "end": 20.184
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Move forward right away to the kitchen line while the ball travels.",
-     "start": 23.372,
-     "end": 28.28
+     "start": 20.734,
+     "end": 25.022
     },
     {
      "kind": "step",
      "index": 4,
      "text": "Step 5. Split step as the server's team hits their third shot.",
-     "start": 28.83,
-     "end": 33.145
+     "start": 25.572,
+     "end": 29.561
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Hitting a short, hard return that's easy to attack.",
-     "start": 33.695,
-     "end": 37.965
+     "start": 30.111,
+     "end": 34.079
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Admiring your shot instead of moving forward.",
-     "start": 38.515,
-     "end": 42.424
+     "start": 34.629,
+     "end": 38.32
     }
    ]
   },
   "lesson:split-step": {
    "file": "lesson-split-step.mp3",
-   "duration": 38.83,
+   "duration": 35.589,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Split Step",
      "start": 0.0,
-     "end": 0.937
+     "end": 0.981
     },
     {
      "kind": "summary",
      "index": null,
      "text": "A small hop timed to your opponent's contact. It loads your legs so you can push off in any direction.",
-     "start": 1.487,
-     "end": 7.777
+     "start": 1.531,
+     "end": 7.27
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. As you move forward, watch your opponent's paddle.",
-     "start": 8.327,
-     "end": 12.352
+     "start": 7.82,
+     "end": 11.02
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Just before they hit, make a small hop, only an inch or two off the ground.",
-     "start": 12.902,
-     "end": 18.449
+     "start": 11.57,
+     "end": 16.583
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Land on the balls of both feet, slightly wider than your shoulders, knees bent.",
-     "start": 18.999,
-     "end": 24.659
+     "start": 17.133,
+     "end": 22.275
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Read where the ball is going and push off toward it.",
-     "start": 25.209,
-     "end": 29.037
+     "start": 22.825,
+     "end": 26.217
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Running through your opponent's contact so you can't change direction.",
-     "start": 29.587,
-     "end": 34.413
+     "start": 26.767,
+     "end": 31.609
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Jumping too high and landing late.",
-     "start": 34.963,
-     "end": 38.28
+     "start": 32.159,
+     "end": 35.039
     }
    ]
   },
   "lesson:lateral-movement": {
    "file": "lesson-lateral-movement.mp3",
-   "duration": 43.648,
+   "duration": 40.645,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Shuffle & Crossover Steps",
      "start": 0.0,
-     "end": 1.924
+     "end": 1.579
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Shuffle for short distances and stay square to the net. Use a crossover step to cover big distances fast.",
-     "start": 2.474,
-     "end": 9.031
+     "start": 2.129,
+     "end": 8.763
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Shuffle: step out with the lead foot, then bring the trail foot toward it. Never click your heels together.",
-     "start": 9.581,
-     "end": 16.717
+     "start": 9.313,
+     "end": 16.012
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Keep your hips and shoulders facing the net while you shuffle.",
-     "start": 17.267,
-     "end": 21.607
+     "start": 16.562,
+     "end": 20.338
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Crossover: for wide balls, turn your hips and cross the trail foot in front of the lead foot to cover more ground.",
-     "start": 22.157,
-     "end": 30.336
+     "start": 20.888,
+     "end": 28.248
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Recover with shuffles back toward the middle.",
-     "start": 30.886,
-     "end": 34.25
+     "start": 28.798,
+     "end": 31.657
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Crossing your feet on short moves and getting tangled.",
-     "start": 34.8,
-     "end": 38.744
+     "start": 32.207,
+     "end": 35.961
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Reaching with your arm instead of moving your feet.",
-     "start": 39.294,
-     "end": 43.098
+     "start": 36.511,
+     "end": 40.095
     }
    ]
   },
   "lesson:groundstrokes": {
    "file": "lesson-groundstrokes.mp3",
-   "duration": 46.088,
+   "duration": 42.667,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Forehand & Backhand Groundstrokes",
      "start": 0.0,
-     "end": 2.296
+     "end": 2.091
     },
     {
      "kind": "summary",
      "index": null,
      "text": "These are smooth, compact swings from the baseline. Turn your shoulders, swing low to high, and finish toward your target.",
-     "start": 2.846,
-     "end": 10.053
+     "start": 2.641,
+     "end": 9.531
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Turn your shoulders early as the ball comes toward you.",
-     "start": 10.603,
-     "end": 14.512
+     "start": 10.081,
+     "end": 13.601
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Short backswing. Pickleball swings are smaller than tennis swings.",
-     "start": 15.062,
-     "end": 20.225
+     "start": 14.151,
+     "end": 18.567
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Contact the ball in front of your body, around knee to waist height.",
-     "start": 20.775,
-     "end": 25.855
+     "start": 19.117,
+     "end": 23.747
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Swing low to high and finish with the paddle pointing at your target.",
-     "start": 26.405,
-     "end": 30.894
+     "start": 24.297,
+     "end": 28.478
     },
     {
      "kind": "step",
      "index": 4,
      "text": "Step 5. Backhand: lead with your knuckles, keep the wrist firm, and use two hands if that helps.",
-     "start": 31.444,
-     "end": 38.105
+     "start": 29.028,
+     "end": 34.745
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Hitting late beside or behind your body.",
-     "start": 38.656,
-     "end": 41.973
+     "start": 35.295,
+     "end": 38.709
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Using too much wrist (flicking).",
-     "start": 42.523,
-     "end": 45.538
+     "start": 39.259,
+     "end": 42.117
     }
    ]
   },
   "lesson:dink": {
    "file": "lesson-dink.mp3",
-   "duration": 47.681,
+   "duration": 45.095,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "The Dink",
      "start": 0.0,
-     "end": 0.579
+     "end": 0.853
     },
     {
      "kind": "summary",
      "index": null,
      "text": "A soft shot from the kitchen line that lands in your opponent's kitchen. Because it bounces low, they can't attack it.",
-     "start": 1.129,
-     "end": 7.976
+     "start": 1.403,
+     "end": 8.038
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Stand at the kitchen line in a low, wide stance.",
-     "start": 8.526,
-     "end": 12.806
+     "start": 8.588,
+     "end": 12.044
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Paddle face slightly open, wrist firm.",
-     "start": 13.356,
-     "end": 17.069
+     "start": 12.594,
+     "end": 15.538
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Lift the ball with your shoulder like a pendulum, with no wrist flick.",
-     "start": 17.619,
-     "end": 22.397
+     "start": 16.088,
+     "end": 20.632
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Aim for the peak of the arc to be on your side of the net, so the ball drops into their kitchen.",
-     "start": 22.947,
-     "end": 28.876
+     "start": 21.182,
+     "end": 26.942
     },
     {
      "kind": "step",
      "index": 4,
      "text": "Step 5. Prefer cross-court dinks: the net is lower in the middle and you have more court to aim at.",
-     "start": 29.426,
-     "end": 35.483
+     "start": 27.492,
+     "end": 33.145
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Popping dinks up high so they get attacked.",
-     "start": 36.033,
-     "end": 39.455
+     "start": 33.695,
+     "end": 37.087
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Standing straight and reaching with your arm.",
-     "start": 40.005,
-     "end": 43.438
+     "start": 37.637,
+     "end": 40.859
     },
     {
      "kind": "mistake",
      "index": 2,
      "text": "Common mistake: Dinking into the net by swinging down.",
-     "start": 43.988,
-     "end": 47.131
+     "start": 41.409,
+     "end": 44.545
     }
    ]
   },
   "lesson:get-to-line": {
    "file": "lesson-get-to-line.mp3",
-   "duration": 46.213,
+   "duration": 43.013,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Getting to the Kitchen Line",
      "start": 0.0,
-     "end": 1.495
+     "end": 1.387
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Most points are won by the team at the kitchen line. The receiving team gets there first. The serving team has to earn it with a good third shot.",
-     "start": 2.045,
-     "end": 10.643
+     "start": 1.937,
+     "end": 10.171
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Receiving team: return deep, then both players move up to the line.",
-     "start": 11.193,
-     "end": 16.669
+     "start": 10.721,
+     "end": 15.5
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Serving team: stay back until the return bounces, then hit a third shot that lets you move forward.",
-     "start": 17.219,
-     "end": 24.055
+     "start": 16.05,
+     "end": 22.642
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Move up during the time your shot is in the air. Stop and split step when the opponent hits.",
-     "start": 24.605,
-     "end": 31.008
+     "start": 23.192,
+     "end": 29.08
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. If the ball comes at your feet in the middle of the court, reset it softly and keep moving forward.",
-     "start": 31.558,
-     "end": 38.114
+     "start": 29.63,
+     "end": 35.497
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Charging the net behind a bad shot.",
-     "start": 38.664,
-     "end": 41.993
+     "start": 36.047,
+     "end": 39.097
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Stopping halfway and staying there.",
-     "start": 42.543,
-     "end": 45.663
+     "start": 39.647,
+     "end": 42.463
     }
    ]
   },
   "lesson:partner-positioning": {
    "file": "lesson-partner-positioning.mp3",
-   "duration": 43.991,
+   "duration": 40.816,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Doubles Positioning: The Rope",
      "start": 0.0,
-     "end": 1.997
+     "end": 1.813
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Picture a 10 ft rope tied between you and your partner. Move together, so the gap in the middle stays closed.",
-     "start": 2.547,
-     "end": 9.269
+     "start": 2.363,
+     "end": 8.763
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. When the ball goes to one sideline, both players shift that way.",
-     "start": 9.819,
-     "end": 15.051
+     "start": 9.313,
+     "end": 13.708
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. The player closer to the ball covers the line. The other covers the middle.",
-     "start": 15.601,
-     "end": 20.8
+     "start": 14.258,
+     "end": 19.037
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Middle balls: the player with their forehand in the middle usually takes it. Call 'mine' or 'yours'.",
-     "start": 21.35,
-     "end": 27.95
+     "start": 19.587,
+     "end": 26.008
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Move up and back together, side by side, instead of one up and one back.",
-     "start": 28.5,
-     "end": 34.232
+     "start": 26.558,
+     "end": 31.678
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: One partner at the net and one at the baseline.",
-     "start": 34.782,
-     "end": 38.831
+     "start": 32.228,
+     "end": 36.047
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Both players going for the middle ball, or neither.",
-     "start": 39.381,
-     "end": 43.441
+     "start": 36.597,
+     "end": 40.266
     }
    ]
   },
   "lesson:third-shot-drop": {
    "file": "lesson-third-shot-drop.mp3",
-   "duration": 48.419,
+   "duration": 45.739,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Third-Shot Drop",
      "start": 0.0,
-     "end": 1.123
+     "end": 1.109
     },
     {
      "kind": "summary",
      "index": null,
      "text": "The serving team's key shot. It's a soft arc from the baseline that lands in the opponent's kitchen, which gives you time to move up.",
-     "start": 1.673,
-     "end": 9.122
+     "start": 1.659,
+     "end": 9.318
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Get behind the ball early, with your knees bent.",
-     "start": 9.672,
-     "end": 13.418
+     "start": 9.868,
+     "end": 13.239
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Open the paddle face slightly and swing low to high with your shoulder.",
-     "start": 13.968,
-     "end": 18.806
+     "start": 13.789,
+     "end": 18.226
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Aim for the peak of the arc to be a few feet above the net, on your side.",
-     "start": 19.356,
-     "end": 24.459
+     "start": 18.776,
+     "end": 23.341
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Aim cross-court or at the middle, about 1–2 ft into their kitchen.",
-     "start": 25.009,
-     "end": 30.265
+     "start": 23.891,
+     "end": 28.777
     },
     {
      "kind": "step",
      "index": 4,
      "text": "Step 5. Watch it: if it's good, move forward. If it's high, stay back and get ready to defend.",
-     "start": 30.815,
-     "end": 37.639
+     "start": 29.327,
+     "end": 35.151
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Hitting it too flat so it lands in the net or at the opponent's feet for an easy volley.",
-     "start": 38.189,
-     "end": 44.269
+     "start": 35.701,
+     "end": 41.631
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Running forward after a bad drop.",
-     "start": 44.819,
-     "end": 47.869
+     "start": 42.181,
+     "end": 45.189
     }
    ]
   },
   "lesson:volley": {
    "file": "lesson-volley.mp3",
-   "duration": 43.253,
+   "duration": 40.112,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Volleys: Block & Punch",
      "start": 0.0,
-     "end": 1.773
+     "end": 1.536
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Volleys at the line are compact. Block hard balls back softly, and punch high balls with a short forward push.",
-     "start": 2.323,
-     "end": 9.158
+     "start": 2.086,
+     "end": 8.721
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Paddle up in front. Most volleys at the line are backhands, so keep the paddle slightly toward that side.",
-     "start": 9.708,
-     "end": 17.054
+     "start": 9.271,
+     "end": 16.225
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Block: meet the ball with a firm wrist and a soft grip, with almost no swing.",
-     "start": 17.604,
-     "end": 23.278
+     "start": 16.775,
+     "end": 22.173
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Punch: a short push forward (about 6 inches) through the ball, then reset.",
-     "start": 23.828,
-     "end": 29.802
+     "start": 22.723,
+     "end": 27.843
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Hit the ball in front of your body, not beside you.",
-     "start": 30.352,
-     "end": 34.551
+     "start": 28.393,
+     "end": 31.721
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Taking a big backswing at the net.",
-     "start": 35.101,
-     "end": 38.058
+     "start": 32.271,
+     "end": 35.108
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Swinging at balls that are going out. Let them go.",
-     "start": 38.608,
-     "end": 42.703
+     "start": 35.658,
+     "end": 39.562
     }
    ]
   },
   "lesson:reset": {
    "file": "lesson-reset.mp3",
-   "duration": 38.382,
+   "duration": 35.333,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "The Reset",
      "start": 0.0,
-     "end": 0.699
+     "end": 0.875
     },
     {
      "kind": "summary",
      "index": null,
      "text": "A reset turns a hard, attacking ball into a soft one that lands in the kitchen. It neutralizes the point so you can get to the line.",
-     "start": 1.249,
-     "end": 9.314
+     "start": 1.425,
+     "end": 9.51
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Stay low and stop moving (split step) before the ball arrives.",
-     "start": 9.864,
-     "end": 14.783
+     "start": 10.06,
+     "end": 14.497
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Paddle out in front with a loose grip, face slightly open.",
-     "start": 15.333,
-     "end": 19.974
+     "start": 15.047,
+     "end": 18.973
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Absorb the pace, like catching an egg. There's almost no swing.",
-     "start": 20.524,
-     "end": 25.755
+     "start": 19.523,
+     "end": 23.768
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Aim the ball into the kitchen, then keep moving forward.",
-     "start": 26.305,
-     "end": 30.492
+     "start": 24.318,
+     "end": 28.115
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Swinging hard at a hard ball.",
-     "start": 31.042,
-     "end": 33.767
+     "start": 28.665,
+     "end": 31.375
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Resetting while still running forward.",
-     "start": 34.317,
-     "end": 37.832
+     "start": 31.925,
+     "end": 34.783
     }
    ]
   },
   "lesson:lob-overhead": {
    "file": "lesson-lob-overhead.mp3",
-   "duration": 52.238,
+   "duration": 48.342,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Lob & Overhead",
      "start": 0.0,
-     "end": 1.274
+     "end": 1.216
     },
     {
      "kind": "summary",
      "index": null,
      "text": "A good lob goes over a player at the kitchen line and lands deep. Against a lob, turn sideways, get under it, and smash it.",
-     "start": 1.824,
-     "end": 9.771
+     "start": 1.766,
+     "end": 9.169
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Offensive lob: disguise it like a dink, then lift it high over your opponent's backhand shoulder.",
-     "start": 10.321,
-     "end": 17.307
+     "start": 9.719,
+     "end": 16.247
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Lob from the kitchen line when your opponents are leaning forward. It's risky from the baseline.",
-     "start": 17.857,
-     "end": 24.228
+     "start": 16.797,
+     "end": 22.727
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Overhead: turn sideways, point at the ball with your free hand, and move back with shuffle or crossover steps.",
-     "start": 24.778,
-     "end": 33.073
+     "start": 23.277,
+     "end": 30.701
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Hit the ball in front of you at full reach and snap down toward the opponent's feet or the middle.",
-     "start": 33.623,
-     "end": 39.657
+     "start": 31.251,
+     "end": 36.926
     },
     {
      "kind": "step",
      "index": 4,
      "text": "Step 5. Never backpedal facing the net. Turn and move.",
-     "start": 40.207,
-     "end": 44.453
+     "start": 37.476,
+     "end": 41.081
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Short lobs that get smashed.",
-     "start": 45.003,
-     "end": 47.925
+     "start": 41.631,
+     "end": 44.319
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Backpedaling and falling backward.",
-     "start": 48.476,
-     "end": 51.688
+     "start": 44.869,
+     "end": 47.792
     }
    ]
   },
   "lesson:drive": {
    "file": "lesson-drive.mp3",
-   "duration": 45.832,
+   "duration": 42.219,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Drives & the Third-Shot Drive",
      "start": 0.0,
-     "end": 1.877
+     "end": 1.771
     },
     {
      "kind": "summary",
      "index": null,
      "text": "A low, fast topspin groundstroke. Use a third-shot drive to force a weak reply, then follow it with a drop.",
-     "start": 2.427,
-     "end": 9.959
+     "start": 2.321,
+     "end": 9.446
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Turn your shoulders early and take a medium backswing.",
-     "start": 10.509,
-     "end": 14.488
+     "start": 9.996,
+     "end": 13.495
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Brush low to high for topspin so the ball dips after it crosses the net.",
-     "start": 15.038,
-     "end": 20.375
+     "start": 14.045,
+     "end": 18.717
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Aim low over the net, at a player's feet or their backhand hip.",
-     "start": 20.925,
-     "end": 25.75
+     "start": 19.267,
+     "end": 23.533
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Follow up with a 5th-shot drop (or another drive if their reply pops up).",
-     "start": 26.3,
-     "end": 32.298
+     "start": 24.083,
+     "end": 29.246
     },
     {
      "kind": "step",
      "index": 4,
      "text": "Step 5. Mix drives and drops so your opponents can't predict you.",
-     "start": 32.848,
-     "end": 37.396
+     "start": 29.796,
+     "end": 33.785
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Driving every ball as hard as possible.",
-     "start": 37.946,
-     "end": 41.484
+     "start": 34.335,
+     "end": 37.919
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Driving flat balls that sail long.",
-     "start": 42.034,
-     "end": 45.282
+     "start": 38.469,
+     "end": 41.669
     }
    ]
   },
   "lesson:speed-ups": {
    "file": "lesson-speed-ups.mp3",
-   "duration": 47.259,
+   "duration": 44.246,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Speed-Ups & Counters",
      "start": 0.0,
-     "end": 1.587
+     "end": 1.408
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Attack balls that bounce above net height. Defend by keeping the paddle up and the swing compact.",
-     "start": 2.137,
-     "end": 7.544
+     "start": 1.958,
+     "end": 7.462
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Attack balls at net height or higher. Don't attack a low ball, because you'd have to hit up.",
-     "start": 8.094,
-     "end": 14.243
+     "start": 8.012,
+     "end": 13.772
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Target your opponent's paddle-side hip or shoulder. Those are the hardest spots to defend.",
-     "start": 14.794,
-     "end": 21.13
+     "start": 14.322,
+     "end": 20.21
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Speed-up: use a quick roll or punch, not a big swing.",
-     "start": 21.68,
-     "end": 26.167
+     "start": 20.76,
+     "end": 24.643
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Counter: paddle in front, block or counter-punch toward their feet.",
-     "start": 26.717,
-     "end": 31.915
+     "start": 25.193,
+     "end": 30.014
     },
     {
      "kind": "step",
      "index": 4,
      "text": "Step 5. After you attack, expect the ball to come back. Reset to the ready position.",
-     "start": 32.465,
-     "end": 38.638
+     "start": 30.564,
+     "end": 35.876
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Attacking low dinks into the net or long.",
-     "start": 39.188,
-     "end": 42.749
+     "start": 36.426,
+     "end": 39.925
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Watching your shot instead of resetting.",
-     "start": 43.299,
-     "end": 46.709
+     "start": 40.475,
+     "end": 43.696
     }
    ]
   },
   "lesson:stacking": {
    "file": "lesson-stacking.mp3",
-   "duration": 57.233,
+   "duration": 54.571,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Stacking",
      "start": 0.0,
-     "end": 0.74
+     "end": 0.917
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Stacking lets a team keep players on their preferred sides, like forehands in the middle or a lefty and righty arranged well, while still serving and receiving from the legal positions.",
-     "start": 1.29,
-     "end": 12.061
+     "start": 1.467,
+     "end": 12.326
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Both partners start on the same half of the court, behind or beside each other.",
-     "start": 12.611,
-     "end": 18.261
+     "start": 12.876,
+     "end": 18.209
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. The correct server or receiver stands in the legal spot. Their partner waits just outside the court on the same side.",
-     "start": 18.811,
-     "end": 26.645
+     "start": 18.759,
+     "end": 26.439
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. After the serve or return, the partner slides across to their preferred side.",
-     "start": 27.195,
-     "end": 32.948
+     "start": 26.989,
+     "end": 32.365
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Track who must serve and receive by score. Use a hand signal to tell your partner if you're switching.",
-     "start": 33.498,
-     "end": 40.623
+     "start": 32.915,
+     "end": 39.166
     },
     {
      "kind": "step",
      "index": 4,
      "text": "Step 5. Start with 'half stacking', where you only stack when serving, before stacking full games.",
-     "start": 41.173,
-     "end": 47.683
+     "start": 39.716,
+     "end": 45.327
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Losing track of the correct server or receiver.",
-     "start": 48.233,
-     "end": 52.259
+     "start": 45.877,
+     "end": 49.653
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Switching too slowly so the middle is left open.",
-     "start": 52.809,
-     "end": 56.683
+     "start": 50.203,
+     "end": 54.021
     }
    ]
   },
   "lesson:spin": {
    "file": "lesson-spin.mp3",
-   "duration": 47.343,
+   "duration": 44.421,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Spin: Topspin & Slice",
      "start": 0.0,
-     "end": 2.086
+     "end": 1.643
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Topspin makes the ball dip and kick forward. Slice (backspin) makes it skid and stay low. Use spin to move and pressure your opponents.",
-     "start": 2.636,
-     "end": 11.286
+     "start": 2.193,
+     "end": 10.321
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Topspin: start with the paddle below the ball and brush up and forward. Use it for drives, rolls and topspin dinks.",
-     "start": 11.836,
-     "end": 20.308
+     "start": 10.871,
+     "end": 18.785
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Slice: start above the ball with the face slightly open and brush down and forward. Use it for low skidding dinks and drops.",
-     "start": 20.858,
-     "end": 29.179
+     "start": 19.335,
+     "end": 27.634
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Spin comes from the angle of your swing path, not from more power.",
-     "start": 29.729,
-     "end": 34.647
+     "start": 28.184,
+     "end": 32.792
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Practice controlled spin in dinks before using it on drives.",
-     "start": 35.197,
-     "end": 39.999
+     "start": 33.342,
+     "end": 37.438
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Trying to add spin with your wrist.",
-     "start": 40.549,
-     "end": 43.634
+     "start": 37.988,
+     "end": 40.761
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Spin without any target.",
-     "start": 44.184,
-     "end": 46.793
+     "start": 41.311,
+     "end": 43.871
     }
    ]
   },
   "lesson:erne": {
    "file": "lesson-erne.mp3",
-   "duration": 51.822,
+   "duration": 50.155,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "The Erne",
      "start": 0.0,
-     "end": 0.553
+     "end": 0.768
     },
     {
      "kind": "summary",
      "index": null,
      "text": "An erne is a volley hit from outside the sideline, next to the net, after you jump over the kitchen corner or run around it. It catches opponents who dink down the line.",
-     "start": 1.103,
-     "end": 10.829
+     "start": 1.318,
+     "end": 11.259
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Watch for an opponent dinking down your sideline.",
-     "start": 11.379,
-     "end": 15.23
+     "start": 11.809,
+     "end": 15.18
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Move outside the sideline, either by jumping over the kitchen corner or by stepping around it outside the court.",
-     "start": 15.78,
-     "end": 23.068
+     "start": 15.73,
+     "end": 22.749
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Both feet must land outside the kitchen. Being outside the sideline and beside the net is fine.",
-     "start": 23.618,
-     "end": 30.498
+     "start": 23.299,
+     "end": 29.784
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Volley the ball before it bounces, angled down toward their feet or the open court.",
-     "start": 31.048,
-     "end": 37.07
+     "start": 30.334,
+     "end": 36.03
     },
     {
      "kind": "step",
      "index": 4,
      "text": "Step 5. Don't touch the net or cross onto their side before you hit the ball.",
-     "start": 37.62,
-     "end": 42.388
+     "start": 36.58,
+     "end": 40.975
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Landing in the kitchen, which is a fault.",
-     "start": 42.938,
-     "end": 46.151
+     "start": 41.525,
+     "end": 44.789
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Going too early so they see it coming and change direction.",
-     "start": 46.701,
-     "end": 51.272
+     "start": 45.339,
+     "end": 49.605
     }
    ]
   },
   "lesson:poaching": {
    "file": "lesson-poaching.mp3",
-   "duration": 36.492,
+   "duration": 35.12,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Poaching",
      "start": 0.0,
-     "end": 0.547
+     "end": 0.853
     },
     {
      "kind": "summary",
      "index": null,
      "text": "Poaching means crossing into your partner's half to take a ball you can attack, usually a weak middle ball or a high third shot.",
-     "start": 1.097,
-     "end": 8.202
+     "start": 1.403,
+     "end": 8.806
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Look for high, soft balls drifting toward the middle.",
-     "start": 8.752,
-     "end": 12.951
+     "start": 9.356,
+     "end": 13.132
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Move early and decisively. A half poach is the worst choice.",
-     "start": 13.501,
-     "end": 18.479
+     "start": 13.682,
+     "end": 17.991
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Call 'switch', or agree on a signal beforehand.",
-     "start": 19.029,
-     "end": 23.11
+     "start": 18.541,
+     "end": 21.976
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Your partner fills your open side right away.",
-     "start": 23.66,
-     "end": 27.348
+     "start": 22.526,
+     "end": 25.683
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Poaching low balls you can't attack.",
-     "start": 27.898,
-     "end": 30.89
+     "start": 26.233,
+     "end": 29.284
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Leaving your side open because your partner didn't know you were going.",
-     "start": 31.44,
-     "end": 35.942
+     "start": 29.834,
+     "end": 34.57
     }
    ]
   },
   "lesson:atp": {
    "file": "lesson-atp.mp3",
-   "duration": 44.656,
+   "duration": 42.416,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Around the Post (ATP)",
      "start": 0.0,
-     "end": 1.979
+     "end": 1.899
     },
     {
      "kind": "summary",
      "index": null,
      "text": "When a ball bounces wide outside the sideline, you can hit it around the outside of the net post instead of over the net. It can land low in their court.",
-     "start": 2.529,
-     "end": 11.025
+     "start": 2.449,
+     "end": 11.217
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Spot a ball bouncing wide, past the sideline, near the net.",
-     "start": 11.575,
-     "end": 16.506
+     "start": 11.767,
+     "end": 16.076
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Run outside the court along the sideline, staying on your side.",
-     "start": 17.056,
-     "end": 21.941
+     "start": 16.626,
+     "end": 20.914
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Let the ball travel past the net post, then hit it around the post with a flat or slightly topspin swing.",
-     "start": 22.491,
-     "end": 30.009
+     "start": 21.464,
+     "end": 28.397
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. The ball doesn't need to go over the net, but it must land in their court.",
-     "start": 30.559,
-     "end": 35.489
+     "start": 28.947,
+     "end": 33.449
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Hitting the ball before it's wide enough and hitting the post.",
-     "start": 36.039,
-     "end": 40.227
+     "start": 33.999,
+     "end": 37.988
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Touching the post or net during the shot.",
-     "start": 40.777,
-     "end": 44.106
+     "start": 38.538,
+     "end": 41.866
     }
    ]
   },
   "lesson:mental-game": {
    "file": "lesson-mental-game.mp3",
-   "duration": 54.118,
+   "duration": 49.771,
    "segments": [
     {
      "kind": "title",
      "index": null,
      "text": "Mental Game & Match Strategy",
      "start": 0.0,
-     "end": 2.049
+     "end": 1.963
     },
     {
      "kind": "summary",
      "index": null,
      "text": "At high levels, matches are won with patience, scouting and staying calm on big points.",
-     "start": 2.599,
-     "end": 8.028
+     "start": 2.513,
+     "end": 7.803
     },
     {
      "kind": "step",
      "index": 0,
      "text": "Step 1. Warm-up scouting: check each opponent's backhand, how they handle speed, and whether they move well.",
-     "start": 8.578,
-     "end": 15.494
+     "start": 8.353,
+     "end": 14.732
     },
     {
      "kind": "step",
      "index": 1,
      "text": "Step 2. Game plan: decide on a default (for example, dink to the weaker player and drop the 3rd shot) and a backup plan.",
-     "start": 16.044,
-     "end": 24.4
+     "start": 15.282,
+     "end": 23.047
     },
     {
      "kind": "step",
      "index": 2,
      "text": "Step 3. Between points: breathe out slowly, reset your grip, and say one cue word ('low', 'patient').",
-     "start": 24.95,
-     "end": 32.607
+     "start": 23.597,
+     "end": 29.869
     },
     {
      "kind": "step",
      "index": 3,
      "text": "Step 4. Unforced errors lose more points than winners win. Play percentage shots when the score is close.",
-     "start": 33.158,
-     "end": 40.259
+     "start": 30.419,
+     "end": 36.691
     },
     {
      "kind": "step",
      "index": 4,
      "text": "Step 5. Use time-outs to stop the other team's momentum, not only when you're tired.",
-     "start": 40.809,
-     "end": 46.576
+     "start": 37.241,
+     "end": 42.447
     },
     {
      "kind": "mistake",
      "index": 0,
      "text": "Common mistake: Going for winners from bad positions.",
-     "start": 47.126,
-     "end": 50.351
+     "start": 42.997,
+     "end": 46.197
     },
     {
      "kind": "mistake",
      "index": 1,
      "text": "Common mistake: Dwelling on the last error.",
-     "start": 50.901,
-     "end": 53.568
+     "start": 46.747,
+     "end": 49.221
     }
    ]
   }
