@@ -1,0 +1,73 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Nunito", sans-serif; }
+    .tension-row { position: absolute; left: 0; right: 120px; text-align: center; }
+    .tension-stamp { display: inline-block; padding: 18px 40px 24px; border-radius: 28px; background: #0f2a20; color: #fff; font-weight: 900; font-size: 100px; line-height: 1; letter-spacing: -0.02em; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35); white-space: nowrap; opacity: 0; }
+    .tension-stamp .acc { color: #ddf93a; }
+    #tension-r1 { top: 250px; }
+    #tension-r2 { top: 470px; }
+    #tension-r3 { top: 690px; }
+    #tension-ball { position: absolute; left: 0; top: 0; width: 64px; height: 64px; }
+    #tension-ball-in { width: 64px; height: 64px; }
+    #tension-ball svg { display: block; width: 64px; height: 64px; }
+    #tension-shadow { position: absolute; left: 0; top: 0; width: 60px; height: 20px; border-radius: 50%; background: rgba(0, 0, 0, 0.35); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="tension" data-width="1080" data-height="1920">
+    <div id="tension-r1" class="tension-row"><span id="tension-s1" class="tension-stamp">Kitchen?</span></div>
+    <div id="tension-r2" class="tension-row"><span id="tension-s2" class="tension-stamp">Two bounces?</span></div>
+    <div id="tension-r3" class="tension-row"><span id="tension-s3" class="tension-stamp">Was that <span class="acc">OUT?</span></span></div>
+    <div id="tension-shadow"></div>
+    <div id="tension-ball" data-layout-ignore>
+      <div id="tension-ball-in">
+        <svg viewBox="0 0 64 64">
+          <defs>
+            <radialGradient id="tension-ballg" cx="0.38" cy="0.35" r="0.75">
+              <stop offset="0" stop-color="#F4FF8A" /><stop offset="0.55" stop-color="#DDF93A" /><stop offset="1" stop-color="#B7D21F" />
+            </radialGradient>
+          </defs>
+          <circle cx="32" cy="32" r="30" fill="url(#tension-ballg)" />
+          <g fill="#9DB61A"><circle cx="32" cy="14" r="3.2" /><circle cx="18" cy="24" r="3.2" /><circle cx="46" cy="24" r="3.2" /><circle cx="32" cy="32" r="3.2" /><circle cx="20" cy="42" r="3.2" /><circle cx="44" cy="42" r="3.2" /><circle cx="32" cy="50" r="3.2" /></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const ball = "#tension-ball", inner = "#tension-ball-in", shadow = "#tension-shadow";
+
+    // One flight in a top-down view: x/y travel linearly, height reads as scale.
+    function flight(x, y, at, dur, peak) {
+      tl.to([ball, shadow], { x, y: (i) => (i === 0 ? y : y + 30), duration: dur, ease: "none" }, at);
+      tl.to(ball, { scale: peak, duration: dur / 2, ease: "sine.out" }, at);
+      tl.to(ball, { scale: 1, duration: dur / 2, ease: "sine.in" }, at + dur / 2);
+      tl.to(shadow, { opacity: 0.25, duration: dur / 2, ease: "sine.out" }, at);
+      tl.to(shadow, { opacity: 1, duration: dur / 2, ease: "sine.in" }, at + dur / 2);
+    }
+    function squash(at) {
+      tl.to(inner, { scaleX: 1.3, scaleY: 0.75, duration: 0.066, ease: "power2.out" }, at);
+      tl.to(inner, { scaleX: 1, scaleY: 1, duration: 0.066, ease: "power2.in" }, at + 0.066);
+    }
+    function stamp(id, at, rot) {
+      tl.fromTo(id, { opacity: 0, scale: 1.7, rotation: rot * 2 }, { opacity: 1, scale: 1, rotation: rot, duration: 0.4, ease: "back.out(1.4)" }, at);
+    }
+
+    tl.set(ball, { xPercent: -50, yPercent: -50, x: 540, y: 120, scale: 2.4 }, 0);
+    tl.set(shadow, { xPercent: -50, yPercent: -50, x: 540, y: 150 }, 0);
+    tl.set(inner, { scaleX: 1, scaleY: 1 }, 0);
+
+    tl.to(ball, { x: 780, y: 1120, scale: 1, duration: 1.05, ease: "power1.in" }, 0.15);
+    tl.to(shadow, { x: 780, y: 1150, opacity: 1, duration: 1.05, ease: "power1.in" }, 0.15);
+    squash(1.2);
+    stamp("#tension-s1", 1.2, -5);
+
+    flight(320, 760, 1.2, 0.7, 1.9);
+    squash(1.9);
+    stamp("#tension-s2", 1.9, 3);
+
+    flight(985, 1420, 1.9, 0.65, 2.0);
+    squash(2.55);
+    stamp("#tension-s3", 2.55, -2);
+
+    window.__timelines["tension"] = tl;
+  </script>
+</template>

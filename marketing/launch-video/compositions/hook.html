@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Nunito", sans-serif; }
+    #hook-title { position: absolute; left: 0; right: 0; top: 270px; text-align: center; color: #fff; font-weight: 900; font-size: 132px; line-height: 1.04; letter-spacing: -0.02em; text-shadow: 0 6px 0 rgba(15, 42, 32, 0.35); }
+    #hook-title .acc { color: #ddf93a; }
+    .hook-ball { position: absolute; left: 0; top: 0; width: 64px; height: 64px; }
+    .hook-ball svg { display: block; width: 64px; height: 64px; }
+    #hook-shadow { position: absolute; left: 0; top: 0; width: 64px; height: 22px; border-radius: 50%; background: rgba(0, 0, 0, 0.35); }
+    #hook-flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <h1 id="hook-title">New to<br /><span class="acc">pickleball?</span></h1>
+    <div id="hook-shadow"></div>
+    <div id="hook-ball" class="hook-ball" data-layout-ignore>
+      <svg viewBox="0 0 64 64">
+        <defs>
+          <radialGradient id="hook-ballg" cx="0.38" cy="0.35" r="0.75">
+            <stop offset="0" stop-color="#F4FF8A" /><stop offset="0.55" stop-color="#DDF93A" /><stop offset="1" stop-color="#B7D21F" />
+          </radialGradient>
+        </defs>
+        <circle cx="32" cy="32" r="30" fill="url(#hook-ballg)" />
+        <g fill="#9DB61A"><circle cx="32" cy="14" r="3.2" /><circle cx="18" cy="24" r="3.2" /><circle cx="46" cy="24" r="3.2" /><circle cx="32" cy="32" r="3.2" /><circle cx="20" cy="42" r="3.2" /><circle cx="44" cy="42" r="3.2" /><circle cx="32" cy="50" r="3.2" /></g>
+      </svg>
+    </div>
+    <div id="hook-flash"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Ball rests on the near baseline, then is served straight at the lens.
+    tl.set("#hook-ball", { xPercent: -50, yPercent: -50, x: 540, y: 1640, scale: 1 }, 0);
+    tl.set("#hook-shadow", { xPercent: -50, yPercent: -50, x: 540, y: 1676, opacity: 1, scale: 1 }, 0);
+    tl.set("#hook-flash", { opacity: 0 }, 0);
+    // Serve: rises up the court, growing 64 -> 220 px.
+    tl.to("#hook-ball", { y: 1060, scale: 3.44, duration: 1.1, ease: "sine.inOut" }, 0.45);
+    tl.to("#hook-shadow", { y: 1220, scale: 1.8, opacity: 0, duration: 1.1, ease: "sine.inOut" }, 0.45);
+    // Then it hits the camera.
+    tl.to("#hook-ball", { y: 900, scale: 34, duration: 0.37, ease: "power3.in" }, 1.55);
+    tl.to("#hook-flash", { opacity: 1, duration: 0.03 }, 1.92);
+    tl.set("#hook-ball", { opacity: 0 }, 1.95);
+    tl.set("#hook-title", { opacity: 0 }, 1.95);
+    tl.to("#hook-flash", { opacity: 0, duration: 0.3, ease: "power2.out" }, 2.0);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

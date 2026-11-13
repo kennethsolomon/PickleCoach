@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Nunito", sans-serif; }
+    #endcard-logo { position: absolute; left: 0; top: 0; width: 302px; height: 302px; border-radius: 68px; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35); }
+    #endcard-word { position: absolute; left: 0; right: 0; top: 625px; text-align: center; font-weight: 900; font-size: 132px; line-height: 1.1; letter-spacing: -0.02em; color: #fff; white-space: nowrap; }
+    #endcard-word .coach { color: #f08a1c; }
+    #endcard-plate { display: inline-block; padding: 4px 44px 18px; border-radius: 40px; background: #0f2a20; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35); }
+    #endcard-tag { position: absolute; left: 0; right: 0; top: 840px; text-align: center; }
+    #endcard-tag-box { display: inline-block; padding: 10px 40px 18px; border-radius: 32px; background: #0f2a20; color: #fff; font-weight: 900; font-size: 80px; line-height: 1.1; letter-spacing: -0.015em; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35); }
+    #endcard-tag .acc { color: #ddf93a; }
+    #endcard-line { position: absolute; left: 0; right: 0; top: 1076px; text-align: center; }
+    #endcard-line span { display: inline-block; padding: 10px 28px 13px; border-radius: 999px; background: #0f2a20; color: #fff; font-weight: 800; font-size: 40px; line-height: 1.1; white-space: nowrap; }
+    #endcard-ball { position: absolute; left: 0; top: 0; width: 64px; height: 64px; }
+    #endcard-ball svg { display: block; width: 64px; height: 64px; }
+  </style>
+  <div id="root" data-composition-id="endcard" data-width="1080" data-height="1920">
+    <img id="endcard-logo" src="assets/brand/logo-rounded.png" alt="PickleCoach logo" />
+    <div id="endcard-word"><span id="endcard-plate">Pickle<span class="coach">Coach</span></span></div>
+    <div id="endcard-tag"><span id="endcard-tag-box">From first serve<br />to <span class="acc">pro.</span></span></div>
+    <div id="endcard-line"><span>Rules · Technique · On-device AI coach</span></div>
+    <div id="endcard-ball" data-layout-ignore>
+      <svg viewBox="0 0 64 64">
+        <defs>
+          <radialGradient id="endcard-ballg" cx="0.38" cy="0.35" r="0.75">
+            <stop offset="0" stop-color="#F4FF8A" /><stop offset="0.55" stop-color="#DDF93A" /><stop offset="1" stop-color="#B7D21F" />
+          </radialGradient>
+        </defs>
+        <circle cx="32" cy="32" r="30" fill="url(#endcard-ballg)" />
+        <g fill="#9DB61A"><circle cx="32" cy="14" r="3.2" /><circle cx="18" cy="24" r="3.2" /><circle cx="46" cy="24" r="3.2" /><circle cx="32" cy="32" r="3.2" /><circle cx="20" cy="42" r="3.2" /><circle cx="44" cy="42" r="3.2" /><circle cx="32" cy="50" r="3.2" /></g>
+      </svg>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // The smash: the ball comes down onto the paddle mark.
+    tl.set("#endcard-ball", { xPercent: -50, yPercent: -50, x: 860, y: 1500, scale: 1, opacity: 1 }, 0);
+    tl.to("#endcard-ball", { x: 540, y: 420, duration: 0.32, ease: "none" }, 0);
+    tl.to("#endcard-ball", { scale: 3.2, duration: 0.16, ease: "sine.out" }, 0);
+    tl.to("#endcard-ball", { scale: 1.6, duration: 0.16, ease: "power2.in" }, 0.16);
+    tl.set("#endcard-ball", { opacity: 0 }, 0.32);
+    tl.set("#endcard-logo", { xPercent: -50, yPercent: -50, x: 540, y: 420 }, 0);
+    tl.fromTo("#endcard-logo", { scale: 0, rotation: -12 }, { scale: 1, rotation: 0, duration: 0.4, ease: "back.out(1.4)" }, 0.32);
+    tl.fromTo("#endcard-word", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.5, ease: "power3.inOut" }, 0.5);
+    tl.fromTo("#endcard-tag", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.4)" }, 1.2);
+    tl.fromTo("#endcard-line", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.4)" }, 1.45);
+    window.__timelines["endcard"] = tl;
+  </script>
+</template>

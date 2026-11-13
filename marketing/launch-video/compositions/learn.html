@@ -1,0 +1,38 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Nunito", sans-serif; }
+    .learn-label { position: absolute; left: 0; right: 120px; top: 178px; text-align: center; color: #fff; font-weight: 900; font-size: 88px; line-height: 1.05; letter-spacing: -0.02em; white-space: nowrap; text-shadow: 0 6px 0 rgba(15, 42, 32, 0.35); }
+    .learn-label .acc { color: #ddf93a; }
+    #learn-phone { position: absolute; left: 256px; top: 320px; width: 568px; height: 1201px; }
+    #learn-body { position: absolute; inset: 0; border-radius: 96px; background: #1b1d20; border: 3px solid #5b6066; box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45), inset 0 0 0 2px #0b0c0d; }
+    #learn-screen { position: absolute; left: 11px; top: 11px; width: 540px; height: 1173px; border-radius: 82px; overflow: hidden; background: #fff; }
+    #learn-screen video { display: block; width: 540px; height: 1173px; object-fit: cover; }
+    .learn-btn { position: absolute; width: 6px; border-radius: 3px; background: #4a4e53; }
+    
+  </style>
+  <div id="root" data-composition-id="learn" data-width="1080" data-height="1920">
+    <div id="learn-label" class="learn-label">Animated <span class="acc">lessons.</span></div>
+    <div id="learn-phone" data-layout-allow-overflow>
+      <div class="learn-btn" style="left: -7px; top: 200px; height: 60px"></div>
+      <div class="learn-btn" style="left: -7px; top: 290px; height: 100px"></div>
+      <div class="learn-btn" style="left: -7px; top: 410px; height: 100px"></div>
+      <div class="learn-btn" style="left: 569px; top: 300px; height: 150px"></div>
+      <div id="learn-body"></div>
+      <div id="learn-screen">
+        <video id="learn-rec" class="clip" src="assets/phone/learn.mp4" data-start="0" data-duration="3.8" data-track-index="0" muted playsinline></video>
+      </div>
+    </div>
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#learn-label", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.4)" }, 0.05);
+    tl.fromTo("#learn-phone", { y: 1500, rotation: 0 }, { y: 0, duration: 0.5, ease: "back.out(1.2)" }, 0.0);
+    // Punch in on the moment that matters; the label has been read and steps aside.
+    tl.fromTo("#learn-phone", { scale: 1, transformOrigin: "50% 36%" }, { scale: 1.4, duration: 0.5, ease: "power3.inOut" }, 0.7);
+    tl.to("#learn-label", { opacity: 0, y: -30, duration: 0.3, ease: "power2.in" }, 0.7);
+    
+    tl.to("#learn-phone", { y: -260, opacity: 0, duration: 0.3, ease: "power2.in" }, 3.48);
+    window.__timelines["learn"] = tl;
+  </script>
+</template>

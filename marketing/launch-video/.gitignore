@@ -1,0 +1,7 @@
+.hyperframes/
+.thumbnails/
+.waveform-cache/
+.media/
+node_modules/
+# raw screen capture exceeds GitHub 100MB file limit
+assets/tour-raw.mp4

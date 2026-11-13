@@ -1,0 +1,38 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Nunito", sans-serif; }
+    .drills-label { position: absolute; left: 0; right: 120px; top: 178px; text-align: center; color: #fff; font-weight: 900; font-size: 88px; line-height: 1.05; letter-spacing: -0.02em; white-space: nowrap; text-shadow: 0 6px 0 rgba(15, 42, 32, 0.35); }
+    .drills-label .acc { color: #ddf93a; }
+    #drills-phone { position: absolute; left: 256px; top: 320px; width: 568px; height: 1201px; }
+    #drills-body { position: absolute; inset: 0; border-radius: 96px; background: #1b1d20; border: 3px solid #5b6066; box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45), inset 0 0 0 2px #0b0c0d; }
+    #drills-screen { position: absolute; left: 11px; top: 11px; width: 540px; height: 1173px; border-radius: 82px; overflow: hidden; background: #fff; }
+    #drills-screen video { display: block; width: 540px; height: 1173px; object-fit: cover; }
+    .drills-btn { position: absolute; width: 6px; border-radius: 3px; background: #4a4e53; }
+    
+  </style>
+  <div id="root" data-composition-id="drills" data-width="1080" data-height="1920">
+    <div id="drills-label" class="drills-label">Drill <span class="acc">it.</span></div>
+    <div id="drills-phone" data-layout-allow-overflow>
+      <div class="drills-btn" style="left: -7px; top: 200px; height: 60px"></div>
+      <div class="drills-btn" style="left: -7px; top: 290px; height: 100px"></div>
+      <div class="drills-btn" style="left: -7px; top: 410px; height: 100px"></div>
+      <div class="drills-btn" style="left: 569px; top: 300px; height: 150px"></div>
+      <div id="drills-body"></div>
+      <div id="drills-screen">
+        <video id="drills-rec" class="clip" src="assets/phone/drills.mp4" data-start="0" data-duration="2.2" data-track-index="0" muted playsinline></video>
+      </div>
+    </div>
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#drills-label", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.4)" }, 0.05);
+    tl.fromTo("#drills-phone", { y: 1500, rotation: 0 }, { y: 0, duration: 0.5, ease: "back.out(1.2)" }, 0.0);
+    // Punch in on the moment that matters; the label has been read and steps aside.
+    tl.fromTo("#drills-phone", { scale: 1, transformOrigin: "50% 30%" }, { scale: 1.45, duration: 0.5, ease: "power3.inOut" }, 1.0);
+    tl.to("#drills-label", { opacity: 0, y: -30, duration: 0.3, ease: "power2.in" }, 1.0);
+    
+    tl.to("#drills-phone", { y: -260, opacity: 0, duration: 0.3, ease: "power2.in" }, 1.88);
+    window.__timelines["drills"] = tl;
+  </script>
+</template>
